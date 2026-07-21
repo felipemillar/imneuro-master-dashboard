@@ -951,6 +951,17 @@
     };
     const CFG = { responsive: true, displayModeBar: false, scrollZoom: false, doubleClick: false };
 
+    // Función canónica para bloquear el zoom de recuadro y arrastre en todas las figuras
+    function lockLayout(layout) {
+        layout.dragmode = false;
+        if (!layout.xaxis) layout.xaxis = {};
+        if (!layout.yaxis) layout.yaxis = {};
+        layout.xaxis.fixedrange = true;
+        layout.yaxis.fixedrange = true;
+        if (layout.yaxis2) layout.yaxis2.fixedrange = true;
+        return layout;
+    }
+
     /* ─── Base Canónica de Datos de Vuelo ─── */
     const D = {
         lbl: ['Preparacion','Check List','TAXING Despegue','DESPEGUE 1','VUELO 1','Aterrizaje 1','DESPEGUE 2','VUELO 2','Aterrizaje 2','DESPEGUE 3','VUELO 3','Aterrizaje 3','DESPEGUE 4','VUELO 4','Aterrizaje 4','Taxing Aterrizaje'],
@@ -1155,7 +1166,7 @@
             ]
         });
 
-        Plotly.newPlot('plotly-chart-2', data, layout, CFG);
+        Plotly.newPlot('plotly-chart-2', data, lockLayout(layout), CFG);
     }
 
     /* ═══════════════════════════════════════════════════════════
@@ -1203,7 +1214,7 @@
             ]
         });
 
-        Plotly.newPlot('plotly-chart-3', traces, layout, CFG);
+        Plotly.newPlot('plotly-chart-3', traces, lockLayout(layout), CFG);
     }
 
     /* ═══════════════════════════════════════════════════════════
@@ -1303,7 +1314,7 @@
             ]
         });
 
-        Plotly.newPlot('plotly-chart-5', [traceCEI, traceCL], layout, CFG);
+        Plotly.newPlot('plotly-chart-5', [traceCEI, traceCL], lockLayout(layout), CFG);
     }
 
     /* ═══════════════════════════════════════════════════════════
@@ -1363,7 +1374,7 @@
             yaxis: { tickfont: { size: 10 }, autorange: 'reversed', fixedrange: true }
         });
 
-        Plotly.newPlot('plotly-chart-6', [trace], layout, CFG);
+        Plotly.newPlot('plotly-chart-6', [trace], lockLayout(layout), CFG);
     }
 </script>
 
