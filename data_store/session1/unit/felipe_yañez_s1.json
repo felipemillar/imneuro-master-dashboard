@@ -1,0 +1,21 @@
+{
+  "conductor": "Felipe Yañez",
+  "terminal": "I09",
+  "driver_id": "I09-13",
+  "demographics": {
+    "age": "26",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 2.9201,
+    "peak": 4.4764,
+    "volatilidad": 0.5823,
+    "amplitud": 2.4148
+  },
+  "metrics_performance": {
+    "latencia_media_s": 9.3373,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.2959,
+    "sal_avg_ms": 5003.0
+  }
+}

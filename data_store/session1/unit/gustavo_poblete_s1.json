@@ -1,0 +1,21 @@
+{
+  "conductor": "Gustavo Poblete",
+  "terminal": "I10",
+  "driver_id": "I10-02",
+  "demographics": {
+    "age": "52",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 2.9488,
+    "peak": 3.2144,
+    "volatilidad": 0.1571,
+    "amplitud": 0.9556
+  },
+  "metrics_performance": {
+    "latencia_media_s": 7.299,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.0008,
+    "sal_avg_ms": 3776.0
+  }
+}

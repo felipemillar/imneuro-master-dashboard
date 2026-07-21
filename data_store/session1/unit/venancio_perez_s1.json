@@ -1,0 +1,21 @@
+{
+  "conductor": "Venancio Perez",
+  "terminal": "I10",
+  "driver_id": "I10-12",
+  "demographics": {
+    "age": "57",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 1.8075,
+    "peak": 1.8814,
+    "volatilidad": 0.0666,
+    "amplitud": 0.2186
+  },
+  "metrics_performance": {
+    "latencia_media_s": 24.5409,
+    "tasa_respuesta": 19.0,
+    "fix_to_click_s": 20.3115,
+    "sal_avg_ms": 6432.7778
+  }
+}

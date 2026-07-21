@@ -1,0 +1,21 @@
+{
+  "conductor": "Jose Rubina",
+  "terminal": "I09",
+  "driver_id": "I09-09",
+  "demographics": {
+    "age": "55",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 2.4121,
+    "peak": 4.4998,
+    "volatilidad": 0.8492,
+    "amplitud": 3.0263
+  },
+  "metrics_performance": {
+    "latencia_media_s": 11.0809,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 8.9851,
+    "sal_avg_ms": 9290.3
+  }
+}

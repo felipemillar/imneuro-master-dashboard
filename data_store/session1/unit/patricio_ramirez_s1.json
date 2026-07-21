@@ -1,0 +1,21 @@
+{
+  "conductor": "Patricio Ramirez",
+  "terminal": "I09",
+  "driver_id": "I09-18",
+  "demographics": {
+    "age": "54",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 1.3585,
+    "peak": 2.7139,
+    "volatilidad": 0.2997,
+    "amplitud": 1.6152
+  },
+  "metrics_performance": {
+    "latencia_media_s": 5.7577,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 3.1903,
+    "sal_avg_ms": 7075.3333
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "conductor": "Ana Millanao",
+  "terminal": "I09",
+  "driver_id": "I09-10",
+  "demographics": {
+    "age": "60",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 1.8415,
+    "peak": 2.4108,
+    "volatilidad": 0.2079,
+    "amplitud": 1.0587
+  },
+  "metrics_performance": {
+    "latencia_media_s": 17.1927,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 13.8337,
+    "sal_avg_ms": 4848.375
+  }
+}

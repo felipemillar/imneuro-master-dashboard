@@ -1,0 +1,21 @@
+{
+  "conductor": "Cesar Esveile",
+  "terminal": "I09",
+  "driver_id": "I09-06",
+  "demographics": {
+    "age": "30",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 2.0154,
+    "peak": 3.223,
+    "volatilidad": 0.4191,
+    "amplitud": 2.1249
+  },
+  "metrics_performance": {
+    "latencia_media_s": 6.4266,
+    "tasa_respuesta": 19.0,
+    "fix_to_click_s": 2.9565,
+    "sal_avg_ms": 10570.0
+  }
+}

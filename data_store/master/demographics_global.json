@@ -1,0 +1,21 @@
+{
+  "total_conductores_evaluados": 77,
+  "cohortes_ber": {
+    "1. Joven (26-45)": {
+      "n": 26,
+      "tsn_mediana": 0.107,
+      "sdrc_mediana": 29.4
+    },
+    "2. Medio (46-59)": {
+      "n": 33,
+      "tsn_mediana": 0.089,
+      "sdrc_mediana": 30.9
+    },
+    "3. Senior (60-74)": {
+      "n": 18,
+      "tsn_mediana": 0.088,
+      "sdrc_mediana": 28.2
+    }
+  },
+  "desc": "Distribución Etaria y Tasa de Siniestralidad"
+}

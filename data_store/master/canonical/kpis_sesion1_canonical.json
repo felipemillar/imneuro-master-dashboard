@@ -1,0 +1,2381 @@
+{
+  "metadata": {
+    "version": "4.0-canonical",
+    "generated_at": "2026-03-29T21:56:52.627198",
+    "description": "Base de datos canónica con 39 conductores homologados, nomenclaturas corregidas y pilares IAT clasificados.",
+    "total_drivers": 39,
+    "drivers_with_gsr": 38,
+    "drivers_with_iat": 35,
+    "drivers_with_sal": 39,
+    "drivers_complete_3modules": 34,
+    "note_missing_gsr": "Carlos Morales (I10-18) no tiene datos GSR en los Excels entregados."
+  },
+  "population_stats": {
+    "kpi1_basal": {
+      "n": 38,
+      "mean": 3.8453,
+      "std": 3.6494,
+      "min": 0.7119,
+      "max": 18.8498,
+      "median": 2.6979,
+      "q25": 1.5718,
+      "q75": 5.1905,
+      "p90": 5.9294,
+      "iqr": 3.6187,
+      "median_is_primary": true
+    },
+    "kpi2_peak": {
+      "n": 38,
+      "mean": 6.3304,
+      "std": 5.3535,
+      "min": 1.4177,
+      "max": 26.8737,
+      "median": 4.7087,
+      "q25": 2.7658,
+      "q75": 7.6448,
+      "p90": 11.7096,
+      "iqr": 4.879,
+      "median_is_primary": true
+    },
+    "kpi3_vol": {
+      "n": 38,
+      "mean": 0.8458,
+      "std": 0.7277,
+      "min": 0.0666,
+      "max": 3.4676,
+      "median": 0.6173,
+      "q25": 0.3424,
+      "q75": 1.1191,
+      "p90": 1.5629,
+      "iqr": 0.7767,
+      "median_is_primary": true
+    },
+    "kpi4_amp": {
+      "n": 38,
+      "mean": 4.0948,
+      "std": 3.3426,
+      "min": 0.2186,
+      "max": 15.419,
+      "median": 3.0534,
+      "q25": 1.9202,
+      "q75": 5.4159,
+      "p90": 8.3865,
+      "iqr": 3.4957,
+      "median_is_primary": true
+    },
+    "kpi6_lat_media": {
+      "n": 35,
+      "mean": 11.0242,
+      "std": 5.1544,
+      "min": 5.7151,
+      "max": 24.5409,
+      "median": 9.2776,
+      "q25": 7.2745,
+      "q75": 13.3417,
+      "p90": 18.929,
+      "iqr": 6.0672,
+      "median_is_primary": true
+    },
+    "kpi7_lat_max": {
+      "n": 35,
+      "mean": 37.4098,
+      "std": 22.1512,
+      "min": 11.275,
+      "max": 86.8163,
+      "median": 29.29,
+      "q25": 20.2025,
+      "q75": 50.5375,
+      "p90": 69.6336,
+      "iqr": 30.335,
+      "median_is_primary": true,
+      "winsorized_pct": 95,
+      "original_max": 162.695
+    },
+    "kpi8_tasa": {
+      "n": 35,
+      "mean": 19.5038,
+      "std": 1.3468,
+      "min": 12.6316,
+      "max": 20.0,
+      "median": 20.0,
+      "q25": 19.5,
+      "q75": 20.0,
+      "p90": 20.0,
+      "iqr": 0.5,
+      "median_is_primary": true
+    },
+    "kpi10_ftc": {
+      "n": 35,
+      "mean": 7.5166,
+      "std": 5.3881,
+      "min": 2.6858,
+      "max": 26.378,
+      "median": 5.3709,
+      "q25": 4.0562,
+      "q75": 9.5739,
+      "p90": 14.8177,
+      "iqr": 5.5177,
+      "median_is_primary": true
+    }
+  },
+  "censo": [
+    {
+      "driver_id": "I09-01",
+      "nombre": "Cindy Lopez",
+      "terminal": "I09",
+      "orden": 1,
+      "age": "38",
+      "gender": " Female",
+      "kpi1_gsr_basal": 0.7119,
+      "kpi2_gsr_peak": 1.4177,
+      "kpi3_gsr_volatilidad": 0.1792,
+      "kpi4_gsr_amplitud": 0.881,
+      "gsr_min": 0.5366,
+      "gsr_n_muestras": 21725.0,
+      "kpi6_latencia_media_s": 8.0755,
+      "kpi7_latencia_max_s": 19.809,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 3.8216,
+      "sal_avg_ms": 5519.4,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-02",
+      "nombre": "Juan Solis",
+      "terminal": "I09",
+      "orden": 2,
+      "age": "35",
+      "gender": " Male",
+      "kpi1_gsr_basal": 5.6948,
+      "kpi2_gsr_peak": 9.4148,
+      "kpi3_gsr_volatilidad": 0.9147,
+      "kpi4_gsr_amplitud": 5.2861,
+      "gsr_min": 4.1288,
+      "gsr_n_muestras": 22051.0,
+      "kpi6_latencia_media_s": 9.2776,
+      "kpi7_latencia_max_s": 33.076,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 5.7149,
+      "sal_avg_ms": 9182.0,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-03",
+      "nombre": "Pedro Contreras",
+      "terminal": "I09",
+      "orden": 3,
+      "age": "64",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.6237,
+      "kpi2_gsr_peak": 5.7374,
+      "kpi3_gsr_volatilidad": 1.1697,
+      "kpi4_gsr_amplitud": 4.6902,
+      "gsr_min": 1.0472,
+      "gsr_n_muestras": 23757.0,
+      "kpi6_latencia_media_s": null,
+      "kpi7_latencia_max_s": null,
+      "kpi8_tasa_respuesta": null,
+      "kpi10_fix_to_click_s": null,
+      "sal_avg_ms": 6268.2222,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-04",
+      "nombre": "Angela Diaz",
+      "terminal": "I09",
+      "orden": 4,
+      "age": "63",
+      "gender": " Female",
+      "kpi1_gsr_basal": 5.8293,
+      "kpi2_gsr_peak": 9.3296,
+      "kpi3_gsr_volatilidad": 1.1987,
+      "kpi4_gsr_amplitud": 6.1973,
+      "gsr_min": 3.1324,
+      "gsr_n_muestras": 22916.0,
+      "kpi6_latencia_media_s": 11.3812,
+      "kpi7_latencia_max_s": 45.313,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 8.3355,
+      "sal_avg_ms": 8557.0,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-05",
+      "nombre": "José Alvarado",
+      "terminal": "I09",
+      "orden": 5,
+      "age": "65",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.2853,
+      "kpi2_gsr_peak": 2.2208,
+      "kpi3_gsr_volatilidad": 0.2931,
+      "kpi4_gsr_amplitud": 1.502,
+      "gsr_min": 0.7188,
+      "gsr_n_muestras": 22834.0,
+      "kpi6_latencia_media_s": null,
+      "kpi7_latencia_max_s": null,
+      "kpi8_tasa_respuesta": null,
+      "kpi10_fix_to_click_s": null,
+      "sal_avg_ms": 10250.25,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I09-06",
+      "nombre": "Cesar Esveile",
+      "terminal": "I09",
+      "orden": 6,
+      "age": "30",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.0154,
+      "kpi2_gsr_peak": 3.223,
+      "kpi3_gsr_volatilidad": 0.4191,
+      "kpi4_gsr_amplitud": 2.1249,
+      "gsr_min": 1.0981,
+      "gsr_n_muestras": 23156.0,
+      "kpi6_latencia_media_s": 6.4266,
+      "kpi7_latencia_max_s": 13.292,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 2.9565,
+      "sal_avg_ms": 10570.0,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-07",
+      "nombre": "Gabriel Sanchez",
+      "terminal": "I09",
+      "orden": 7,
+      "age": "60",
+      "gender": " Male",
+      "kpi1_gsr_basal": 3.3637,
+      "kpi2_gsr_peak": 5.6281,
+      "kpi3_gsr_volatilidad": 0.6523,
+      "kpi4_gsr_amplitud": 3.389,
+      "gsr_min": 2.2391,
+      "gsr_n_muestras": 21523.0,
+      "kpi6_latencia_media_s": 7.8249,
+      "kpi7_latencia_max_s": 14.433,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.5869,
+      "sal_avg_ms": 7720.8889,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-08",
+      "nombre": "Solange Salinas",
+      "terminal": "I09",
+      "orden": 8,
+      "age": "37",
+      "gender": " Female",
+      "kpi1_gsr_basal": 10.3296,
+      "kpi2_gsr_peak": 15.8655,
+      "kpi3_gsr_volatilidad": 2.4171,
+      "kpi4_gsr_amplitud": 11.602,
+      "gsr_min": 4.2634,
+      "gsr_n_muestras": 21608.0,
+      "kpi6_latencia_media_s": 8.655,
+      "kpi7_latencia_max_s": 30.562,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 5.9134,
+      "sal_avg_ms": 5751.9,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-09",
+      "nombre": "Jose Rubina",
+      "terminal": "I09",
+      "orden": 9,
+      "age": "55",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.4121,
+      "kpi2_gsr_peak": 4.4998,
+      "kpi3_gsr_volatilidad": 0.8492,
+      "kpi4_gsr_amplitud": 3.0263,
+      "gsr_min": 1.4735,
+      "gsr_n_muestras": 22340.0,
+      "kpi6_latencia_media_s": 11.0809,
+      "kpi7_latencia_max_s": 49.898,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 8.9851,
+      "sal_avg_ms": 9290.3,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-10",
+      "nombre": "Ana Millanao",
+      "terminal": "I09",
+      "orden": 10,
+      "age": "60",
+      "gender": " Female",
+      "kpi1_gsr_basal": 1.8415,
+      "kpi2_gsr_peak": 2.4108,
+      "kpi3_gsr_volatilidad": 0.2079,
+      "kpi4_gsr_amplitud": 1.0587,
+      "gsr_min": 1.3521,
+      "gsr_n_muestras": 24235.0,
+      "kpi6_latencia_media_s": 17.1927,
+      "kpi7_latencia_max_s": 63.061,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 13.8337,
+      "sal_avg_ms": 4848.375,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I09-11",
+      "nombre": "Gisela Apablaza",
+      "terminal": "I09",
+      "orden": 11,
+      "age": "38",
+      "gender": " Female",
+      "kpi1_gsr_basal": 1.0068,
+      "kpi2_gsr_peak": 2.6291,
+      "kpi3_gsr_volatilidad": 0.3256,
+      "kpi4_gsr_amplitud": 1.8658,
+      "gsr_min": 0.7633,
+      "gsr_n_muestras": 20980.0,
+      "kpi6_latencia_media_s": 6.943,
+      "kpi7_latencia_max_s": 27.644,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 26.378,
+      "sal_avg_ms": 8469.5,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-12",
+      "nombre": "Karen Parra",
+      "terminal": "I09",
+      "orden": 12,
+      "age": "38",
+      "gender": " Female",
+      "kpi1_gsr_basal": 5.3201,
+      "kpi2_gsr_peak": 11.7085,
+      "kpi3_gsr_volatilidad": 1.334,
+      "kpi4_gsr_amplitud": 8.3201,
+      "gsr_min": 3.3883,
+      "gsr_n_muestras": 21713.0,
+      "kpi6_latencia_media_s": 7.464,
+      "kpi7_latencia_max_s": 17.486,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.3599,
+      "sal_avg_ms": 3682.0,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I09-13",
+      "nombre": "Felipe Yañez",
+      "terminal": "I09",
+      "orden": 13,
+      "age": "26",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.9201,
+      "kpi2_gsr_peak": 4.4764,
+      "kpi3_gsr_volatilidad": 0.5823,
+      "kpi4_gsr_amplitud": 2.4148,
+      "gsr_min": 2.0616,
+      "gsr_n_muestras": 21787.0,
+      "kpi6_latencia_media_s": 9.3373,
+      "kpi7_latencia_max_s": 19.432,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.2959,
+      "sal_avg_ms": 5003.0,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-14",
+      "nombre": "Hector Perez",
+      "terminal": "I09",
+      "orden": 14,
+      "age": "36",
+      "gender": " Male",
+      "kpi1_gsr_basal": 3.0801,
+      "kpi2_gsr_peak": 5.0362,
+      "kpi3_gsr_volatilidad": 0.5768,
+      "kpi4_gsr_amplitud": 3.1029,
+      "gsr_min": 1.9333,
+      "gsr_n_muestras": 21034.0,
+      "kpi6_latencia_media_s": 6.3896,
+      "kpi7_latencia_max_s": 13.178,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 2.6858,
+      "sal_avg_ms": 4334.4444,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-15",
+      "nombre": "Miguel Agurto",
+      "terminal": "I09",
+      "orden": 15,
+      "age": "59",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.4932,
+      "kpi2_gsr_peak": 3.1075,
+      "kpi3_gsr_volatilidad": 0.3529,
+      "kpi4_gsr_amplitud": 2.1845,
+      "gsr_min": 0.923,
+      "gsr_n_muestras": 20678.0,
+      "kpi6_latencia_media_s": 6.1298,
+      "kpi7_latencia_max_s": 11.275,
+      "kpi8_tasa_respuesta": 12.6316,
+      "kpi10_fix_to_click_s": 3.4842,
+      "sal_avg_ms": 11976.1111,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-16",
+      "nombre": "Carla Mora",
+      "terminal": "I09",
+      "orden": 16,
+      "age": "31",
+      "gender": " Female",
+      "kpi1_gsr_basal": 1.9328,
+      "kpi2_gsr_peak": 2.7542,
+      "kpi3_gsr_volatilidad": 0.8251,
+      "kpi4_gsr_amplitud": 2.754,
+      "gsr_min": 0.0002,
+      "gsr_n_muestras": 25797.0,
+      "kpi6_latencia_media_s": 5.7151,
+      "kpi7_latencia_max_s": 20.236,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 2.8022,
+      "sal_avg_ms": 6430.4444,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-17",
+      "nombre": "Luis Diaz",
+      "terminal": "I09",
+      "orden": 17,
+      "age": "74",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.1047,
+      "kpi2_gsr_peak": 3.6165,
+      "kpi3_gsr_volatilidad": 0.3636,
+      "kpi4_gsr_amplitud": 2.0906,
+      "gsr_min": 1.5259,
+      "gsr_n_muestras": 21133.0,
+      "kpi6_latencia_media_s": null,
+      "kpi7_latencia_max_s": null,
+      "kpi8_tasa_respuesta": null,
+      "kpi10_fix_to_click_s": null,
+      "sal_avg_ms": 4754.2,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I09-18",
+      "nombre": "Patricio Ramirez",
+      "terminal": "I09",
+      "orden": 18,
+      "age": "54",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.3585,
+      "kpi2_gsr_peak": 2.7139,
+      "kpi3_gsr_volatilidad": 0.2997,
+      "kpi4_gsr_amplitud": 1.6152,
+      "gsr_min": 1.0987,
+      "gsr_n_muestras": 20649.0,
+      "kpi6_latencia_media_s": 5.7577,
+      "kpi7_latencia_max_s": 12.6,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 3.1903,
+      "sal_avg_ms": 7075.3333,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I09-19",
+      "nombre": "Paulina Ibarra",
+      "terminal": "I09",
+      "orden": 19,
+      "age": "38",
+      "gender": " Female",
+      "kpi1_gsr_basal": 2.5975,
+      "kpi2_gsr_peak": 4.4646,
+      "kpi3_gsr_volatilidad": 0.5064,
+      "kpi4_gsr_amplitud": 2.759,
+      "gsr_min": 1.7056,
+      "gsr_n_muestras": 22521.0,
+      "kpi6_latencia_media_s": 9.8644,
+      "kpi7_latencia_max_s": 22.926,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.2559,
+      "sal_avg_ms": 7597.1111,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-01",
+      "nombre": "Patricio Caceres",
+      "terminal": "I10",
+      "orden": 1,
+      "age": "37",
+      "gender": " Male",
+      "kpi1_gsr_basal": 18.8498,
+      "kpi2_gsr_peak": 26.8737,
+      "kpi3_gsr_volatilidad": 2.5373,
+      "kpi4_gsr_amplitud": 11.78,
+      "gsr_min": 15.0937,
+      "gsr_n_muestras": 23688.0,
+      "kpi6_latencia_media_s": 16.9288,
+      "kpi7_latencia_max_s": 70.856,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 10.49,
+      "sal_avg_ms": 2959.4286,
+      "sal_n_signals": 7.0
+    },
+    {
+      "driver_id": "I10-02",
+      "nombre": "Gustavo Poblete",
+      "terminal": "I10",
+      "orden": 2,
+      "age": "52",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.9488,
+      "kpi2_gsr_peak": 3.2144,
+      "kpi3_gsr_volatilidad": 0.1571,
+      "kpi4_gsr_amplitud": 0.9556,
+      "gsr_min": 2.2589,
+      "gsr_n_muestras": 21156.0,
+      "kpi6_latencia_media_s": 7.299,
+      "kpi7_latencia_max_s": 26.482,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.0008,
+      "sal_avg_ms": 3776.0,
+      "sal_n_signals": 7.0
+    },
+    {
+      "driver_id": "I10-03",
+      "nombre": "Jaime Vasquez",
+      "terminal": "I10",
+      "orden": 3,
+      "age": "39",
+      "gender": " Male",
+      "kpi1_gsr_basal": 13.7154,
+      "kpi2_gsr_peak": 20.5472,
+      "kpi3_gsr_volatilidad": 3.4676,
+      "kpi4_gsr_amplitud": 15.419,
+      "gsr_min": 5.1283,
+      "gsr_n_muestras": 24400.0,
+      "kpi6_latencia_media_s": 15.5418,
+      "kpi7_latencia_max_s": 67.8,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 10.4024,
+      "sal_avg_ms": 4148.6667,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-04",
+      "nombre": "Sara Cartagena",
+      "terminal": "I10",
+      "orden": 4,
+      "age": "43",
+      "gender": " Female",
+      "kpi1_gsr_basal": 5.7758,
+      "kpi2_gsr_peak": 11.7123,
+      "kpi3_gsr_volatilidad": 1.5148,
+      "kpi4_gsr_amplitud": 8.5413,
+      "gsr_min": 3.171,
+      "gsr_n_muestras": 22536.0,
+      "kpi6_latencia_media_s": 10.8742,
+      "kpi7_latencia_max_s": 29.29,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 6.0671,
+      "sal_avg_ms": 6199.625,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I10-05",
+      "nombre": "Ester Rojas",
+      "terminal": "I10",
+      "orden": 5,
+      "age": "42",
+      "gender": " Female",
+      "kpi1_gsr_basal": 6.1208,
+      "kpi2_gsr_peak": 9.6454,
+      "kpi3_gsr_volatilidad": 0.9492,
+      "kpi4_gsr_amplitud": 5.8265,
+      "gsr_min": 3.8189,
+      "gsr_n_muestras": 21292.0,
+      "kpi6_latencia_media_s": 7.1265,
+      "kpi7_latencia_max_s": 34.238,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.3678,
+      "sal_avg_ms": 4165.6667,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-06",
+      "nombre": "Rene Pinto",
+      "terminal": "I10",
+      "orden": 6,
+      "age": "70",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.431,
+      "kpi2_gsr_peak": 2.1642,
+      "kpi3_gsr_volatilidad": 0.265,
+      "kpi4_gsr_amplitud": 1.1392,
+      "gsr_min": 1.025,
+      "gsr_n_muestras": 20872.0,
+      "kpi6_latencia_media_s": null,
+      "kpi7_latencia_max_s": null,
+      "kpi8_tasa_respuesta": null,
+      "kpi10_fix_to_click_s": null,
+      "sal_avg_ms": 4755.7778,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-07",
+      "nombre": "Cristian Navarrete",
+      "terminal": "I10",
+      "orden": 7,
+      "age": "47",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.7721,
+      "kpi2_gsr_peak": 4.9177,
+      "kpi3_gsr_volatilidad": 0.5594,
+      "kpi4_gsr_amplitud": 3.6408,
+      "gsr_min": 1.2769,
+      "gsr_n_muestras": 20919.0,
+      "kpi6_latencia_media_s": 6.8964,
+      "kpi7_latencia_max_s": 22.677,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 3.7141,
+      "sal_avg_ms": 3494.4444,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-08",
+      "nombre": "Antonio Martinez",
+      "terminal": "I10",
+      "orden": 8,
+      "age": "67",
+      "gender": " Male",
+      "kpi1_gsr_basal": 5.3885,
+      "kpi2_gsr_peak": 7.6899,
+      "kpi3_gsr_volatilidad": 1.467,
+      "kpi4_gsr_amplitud": 5.4592,
+      "gsr_min": 2.2308,
+      "gsr_n_muestras": 25012.0,
+      "kpi6_latencia_media_s": 20.4768,
+      "kpi7_latencia_max_s": 162.695,
+      "kpi8_tasa_respuesta": 17.0,
+      "kpi10_fix_to_click_s": 15.4736,
+      "sal_avg_ms": 5956.5,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I10-09",
+      "nombre": "Yesenia Hernandez",
+      "terminal": "I10",
+      "orden": 9,
+      "age": "37",
+      "gender": " Female",
+      "kpi1_gsr_basal": 1.2245,
+      "kpi2_gsr_peak": 3.4286,
+      "kpi3_gsr_volatilidad": 0.3946,
+      "kpi4_gsr_amplitud": 2.691,
+      "gsr_min": 0.7376,
+      "gsr_n_muestras": 21134.0,
+      "kpi6_latencia_media_s": 7.6488,
+      "kpi7_latencia_max_s": 23.813,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 3.7303,
+      "sal_avg_ms": 5980.2222,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-10",
+      "nombre": "Alexis Marin",
+      "terminal": "I10",
+      "orden": 10,
+      "age": "45",
+      "gender": " Male",
+      "kpi1_gsr_basal": 5.8473,
+      "kpi2_gsr_peak": 9.0389,
+      "kpi3_gsr_volatilidad": 0.6712,
+      "kpi4_gsr_amplitud": 4.2337,
+      "gsr_min": 4.8051,
+      "gsr_n_muestras": 21987.0,
+      "kpi6_latencia_media_s": 9.0884,
+      "kpi7_latencia_max_s": 20.169,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.389,
+      "sal_avg_ms": 4076.5,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I10-11",
+      "nombre": "Jonathan Machuca",
+      "terminal": "I10",
+      "orden": 11,
+      "age": "46",
+      "gender": " Male",
+      "kpi1_gsr_basal": 2.3448,
+      "kpi2_gsr_peak": 5.246,
+      "kpi3_gsr_volatilidad": 0.9851,
+      "kpi4_gsr_amplitud": 4.4549,
+      "gsr_min": 0.7911,
+      "gsr_n_muestras": 21020.0,
+      "kpi6_latencia_media_s": 7.2499,
+      "kpi7_latencia_max_s": 20.43,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 4.9581,
+      "sal_avg_ms": 4157.2,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I10-12",
+      "nombre": "Venancio Perez",
+      "terminal": "I10",
+      "orden": 12,
+      "age": "57",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.8075,
+      "kpi2_gsr_peak": 1.8814,
+      "kpi3_gsr_volatilidad": 0.0666,
+      "kpi4_gsr_amplitud": 0.2186,
+      "gsr_min": 1.6628,
+      "gsr_n_muestras": 429.0,
+      "kpi6_latencia_media_s": 24.5409,
+      "kpi7_latencia_max_s": 107.306,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 20.3115,
+      "sal_avg_ms": 6432.7778,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-13",
+      "nombre": "Alejandro Pizarro",
+      "terminal": "I10",
+      "orden": 13,
+      "age": "45",
+      "gender": " Male",
+      "kpi1_gsr_basal": 4.4538,
+      "kpi2_gsr_peak": 7.2752,
+      "kpi3_gsr_volatilidad": 1.0677,
+      "kpi4_gsr_amplitud": 5.4641,
+      "gsr_min": 1.8111,
+      "gsr_n_muestras": 21561.0,
+      "kpi6_latencia_media_s": 8.0386,
+      "kpi7_latencia_max_s": 29.061,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 5.4266,
+      "sal_avg_ms": 6032.8,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I10-14",
+      "nombre": "Juan Araneda",
+      "terminal": "I10",
+      "orden": 14,
+      "age": "39",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.1627,
+      "kpi2_gsr_peak": 2.2561,
+      "kpi3_gsr_volatilidad": 0.3389,
+      "kpi4_gsr_amplitud": 1.559,
+      "gsr_min": 0.6971,
+      "gsr_n_muestras": 22123.0,
+      "kpi6_latencia_media_s": 11.6168,
+      "kpi7_latencia_max_s": 48.978,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 8.1567,
+      "sal_avg_ms": 4160.875,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I10-15",
+      "nombre": "Juan Llancavil",
+      "terminal": "I10",
+      "orden": 15,
+      "age": "58",
+      "gender": " Male",
+      "kpi1_gsr_basal": 0.762,
+      "kpi2_gsr_peak": 1.6285,
+      "kpi3_gsr_volatilidad": 0.2585,
+      "kpi4_gsr_amplitud": 1.2258,
+      "gsr_min": 0.4027,
+      "gsr_n_muestras": 21778.0,
+      "kpi6_latencia_media_s": 9.7484,
+      "kpi7_latencia_max_s": 35.144,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 5.3709,
+      "sal_avg_ms": 5001.6,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I10-16",
+      "nombre": "Rene Fernandez",
+      "terminal": "I10",
+      "orden": 16,
+      "age": "56",
+      "gender": " Male",
+      "kpi1_gsr_basal": 1.1746,
+      "kpi2_gsr_peak": 2.8007,
+      "kpi3_gsr_volatilidad": 0.3838,
+      "kpi4_gsr_amplitud": 2.0834,
+      "gsr_min": 0.7173,
+      "gsr_n_muestras": 23514.0,
+      "kpi6_latencia_media_s": 15.0666,
+      "kpi7_latencia_max_s": 55.119,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 9.5747,
+      "sal_avg_ms": 4501.3,
+      "sal_n_signals": 10.0
+    },
+    {
+      "driver_id": "I10-17",
+      "nombre": "David Valdebenito",
+      "terminal": "I10",
+      "orden": 17,
+      "age": "62",
+      "gender": " Male",
+      "kpi1_gsr_basal": 4.8015,
+      "kpi2_gsr_peak": 6.8383,
+      "kpi3_gsr_volatilidad": 1.1362,
+      "kpi4_gsr_amplitud": 4.5618,
+      "gsr_min": 2.2765,
+      "gsr_n_muestras": 23717.0,
+      "kpi6_latencia_media_s": 15.3921,
+      "kpi7_latencia_max_s": 51.177,
+      "kpi8_tasa_respuesta": 19.0,
+      "kpi10_fix_to_click_s": 9.5731,
+      "sal_avg_ms": 4421.6667,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-18",
+      "nombre": "Carlos Morales",
+      "terminal": "I10",
+      "orden": 18,
+      "age": "56",
+      "gender": " Male",
+      "kpi1_gsr_basal": null,
+      "kpi2_gsr_peak": null,
+      "kpi3_gsr_volatilidad": null,
+      "kpi4_gsr_amplitud": null,
+      "gsr_min": null,
+      "gsr_n_muestras": null,
+      "kpi6_latencia_media_s": 11.4368,
+      "kpi7_latencia_max_s": 47.46,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 4.1116,
+      "sal_avg_ms": 4071.0,
+      "sal_n_signals": 8.0
+    },
+    {
+      "driver_id": "I10-19",
+      "nombre": "Fernando Riffer",
+      "terminal": "I10",
+      "orden": 19,
+      "age": "62",
+      "gender": " Male",
+      "kpi1_gsr_basal": 3.5081,
+      "kpi2_gsr_peak": 7.5095,
+      "kpi3_gsr_volatilidad": 1.6751,
+      "kpi4_gsr_amplitud": 6.4032,
+      "gsr_min": 1.1063,
+      "gsr_n_muestras": 25327.0,
+      "kpi6_latencia_media_s": 20.0865,
+      "kpi7_latencia_max_s": 60.759,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 11.5513,
+      "sal_avg_ms": 4936.2222,
+      "sal_n_signals": 9.0
+    },
+    {
+      "driver_id": "I10-20",
+      "nombre": "Guillermo Ibarra",
+      "terminal": "I10",
+      "orden": 20,
+      "age": "57",
+      "gender": " Male",
+      "kpi1_gsr_basal": 4.1113,
+      "kpi2_gsr_peak": 5.6327,
+      "kpi3_gsr_volatilidad": 0.7773,
+      "kpi4_gsr_amplitud": 3.0805,
+      "gsr_min": 2.5521,
+      "gsr_n_muestras": 26067.0,
+      "kpi6_latencia_media_s": 23.2746,
+      "kpi7_latencia_max_s": 78.035,
+      "kpi8_tasa_respuesta": 20.0,
+      "kpi10_fix_to_click_s": 15.8128,
+      "sal_avg_ms": 6163.625,
+      "sal_n_signals": 8.0
+    }
+  ],
+  "kpi5_curva_temporal": [
+    {
+      "Minuto": 0.0,
+      "GSR_Avg": 2.4,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 1.0,
+      "GSR_Avg": 2.5,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 2.0,
+      "GSR_Avg": 2.5,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 3.0,
+      "GSR_Avg": 2.4,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 4.0,
+      "GSR_Avg": 2.5,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 5.0,
+      "GSR_Avg": 2.5,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 6.0,
+      "GSR_Avg": 2.6,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 7.0,
+      "GSR_Avg": 2.6,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 8.0,
+      "GSR_Avg": 2.7,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 9.0,
+      "GSR_Avg": 2.8,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 10.0,
+      "GSR_Avg": 2.9,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 11.0,
+      "GSR_Avg": 2.9,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 12.0,
+      "GSR_Avg": 3.0,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 13.0,
+      "GSR_Avg": 3.1,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 14.0,
+      "GSR_Avg": 3.1,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 15.0,
+      "GSR_Avg": 3.2,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 16.0,
+      "GSR_Avg": 3.2,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 17.0,
+      "GSR_Avg": 3.3,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 18.0,
+      "GSR_Avg": 3.3,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 19.0,
+      "GSR_Avg": 3.5,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 20.0,
+      "GSR_Avg": 3.6,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 21.0,
+      "GSR_Avg": 3.9,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 22.0,
+      "GSR_Avg": 4.0,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 23.0,
+      "GSR_Avg": 4.3,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 24.0,
+      "GSR_Avg": 3.6,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 25.0,
+      "GSR_Avg": 3.3,
+      "Terminal": "I09"
+    },
+    {
+      "Minuto": 0.0,
+      "GSR_Avg": 3.4,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 1.0,
+      "GSR_Avg": 3.650536385,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 2.0,
+      "GSR_Avg": 3.699456161,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 3.0,
+      "GSR_Avg": 3.933428998,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 4.0,
+      "GSR_Avg": 4.055562345,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 5.0,
+      "GSR_Avg": 4.027407871,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 6.0,
+      "GSR_Avg": 4.282350404,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 7.0,
+      "GSR_Avg": 4.398612588,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 8.0,
+      "GSR_Avg": 4.513770297,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 9.0,
+      "GSR_Avg": 4.588567065,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 10.0,
+      "GSR_Avg": 4.536577514,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 11.0,
+      "GSR_Avg": 4.570904831,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 12.0,
+      "GSR_Avg": 4.633852851,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 13.0,
+      "GSR_Avg": 5.075361246,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 14.0,
+      "GSR_Avg": 4.850036801,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 15.0,
+      "GSR_Avg": 4.815888015,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 16.0,
+      "GSR_Avg": 4.851168429,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 17.0,
+      "GSR_Avg": 4.868087689,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 18.0,
+      "GSR_Avg": 4.835801543,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 19.0,
+      "GSR_Avg": 5.186084899,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 20.0,
+      "GSR_Avg": 5.420715873,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 21.0,
+      "GSR_Avg": 6.178044373,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 22.0,
+      "GSR_Avg": 6.08183622,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 23.0,
+      "GSR_Avg": 6.977395531,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 24.0,
+      "GSR_Avg": 8.120333383,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 25.0,
+      "GSR_Avg": 9.201862226,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 26.0,
+      "GSR_Avg": 9.729641187,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 27.0,
+      "GSR_Avg": 6.792324018,
+      "Terminal": "I10"
+    },
+    {
+      "Minuto": 28.0,
+      "GSR_Avg": 5.530574422,
+      "Terminal": "I10"
+    }
+  ],
+  "kpi5_gsr_peaks_by_terminal": {
+    "I09": {
+      "pic_max": 4.3,
+      "pic_min": 2.4,
+      "curva_max": 4.3,
+      "curva_min": 2.4
+    },
+    "I10": {
+      "pic_max": 19.6,
+      "pic_min": 3.7,
+      "curva_max": 9.729641187,
+      "curva_min": 3.4
+    }
+  },
+  "kpi9_friction_by_question": [
+    {
+      "Pregunta": "Que opina de la ruta que hace habitualmente",
+      "latencia_media_ms": 27342.206896551725,
+      "latencia_mediana_ms": 23785.0,
+      "latencia_std_ms": 14918.938865892454,
+      "n_respuestas": 29,
+      "latencia_min_ms": 10604.0,
+      "latencia_max_ms": 78035.0,
+      "certeza_media_ms": 22029.55172413793,
+      "certeza_mediana_ms": 20034.0,
+      "certeza_std_ms": 12352.601856018047,
+      "latencia_media_s": 27.342206896551726,
+      "certeza_media_s": 22.02955172413793,
+      "rank": 1,
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "pregunta_corta": "Opinión ruta habitual"
+    },
+    {
+      "Pregunta": "Qué tan útil considera la comunicación radial durante la jornada",
+      "latencia_media_ms": 19865.333333333332,
+      "latencia_mediana_ms": 15259.0,
+      "latencia_std_ms": 17612.392769777853,
+      "n_respuestas": 27,
+      "latencia_min_ms": 3863.0,
+      "latencia_max_ms": 63061.0,
+      "certeza_media_ms": 16750.72,
+      "certeza_mediana_ms": 13497.0,
+      "certeza_std_ms": 18358.171678483308,
+      "latencia_media_s": 19.865333333333332,
+      "certeza_media_s": 16.75072,
+      "rank": 2,
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "pregunta_corta": "Comunicación radial"
+    },
+    {
+      "Pregunta": "Que tan clara considera la planificacion trazada de su ruta actual",
+      "latencia_media_ms": 15607.757575757576,
+      "latencia_mediana_ms": 9207.0,
+      "latencia_std_ms": 15946.885607051738,
+      "n_respuestas": 33,
+      "latencia_min_ms": 2138.0,
+      "latencia_max_ms": 71732.0,
+      "certeza_media_ms": 13799.5625,
+      "certeza_mediana_ms": 9398.5,
+      "certeza_std_ms": 15635.548473286248,
+      "latencia_media_s": 15.607757575757576,
+      "certeza_media_s": 13.7995625,
+      "rank": 3,
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "pregunta_corta": "Claridad planificación ruta"
+    },
+    {
+      "Pregunta": "Que tan adecuadoconsidera el apoyo recibido por parte de su jefe",
+      "latencia_media_ms": 14063.757575757576,
+      "latencia_mediana_ms": 6766.0,
+      "latencia_std_ms": 27158.93990478815,
+      "n_respuestas": 33,
+      "latencia_min_ms": 3463.0,
+      "latencia_max_ms": 162695.0,
+      "certeza_media_ms": 9648.290322580646,
+      "certeza_mediana_ms": 3730.0,
+      "certeza_std_ms": 24426.98845702372,
+      "latencia_media_s": 14.063757575757576,
+      "certeza_media_s": 9.648290322580646,
+      "rank": 4,
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "pregunta_corta": "Apoyo del jefe"
+    },
+    {
+      "Pregunta": "Qué tan eficiente considera el proceso de asignación de buses",
+      "latencia_media_ms": 13995.914285714285,
+      "latencia_mediana_ms": 7751.0,
+      "latencia_std_ms": 20877.341065447614,
+      "n_respuestas": 35,
+      "latencia_min_ms": 4463.0,
+      "latencia_max_ms": 107306.0,
+      "certeza_media_ms": 6270.787878787879,
+      "certeza_mediana_ms": 2262.0,
+      "certeza_std_ms": 17225.127099962094,
+      "latencia_media_s": 13.995914285714285,
+      "certeza_media_s": 6.270787878787879,
+      "rank": 5,
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "pregunta_corta": "Asignación de buses"
+    },
+    {
+      "Pregunta": "Qué tan manejable considera el comportamiento habitual de los usuarios en su ruta",
+      "latencia_media_ms": 13252.685714285713,
+      "latencia_mediana_ms": 8577.0,
+      "latencia_std_ms": 13719.411393589546,
+      "n_respuestas": 35,
+      "latencia_min_ms": 1508.0,
+      "latencia_max_ms": 67800.0,
+      "certeza_media_ms": 7052.28125,
+      "certeza_mediana_ms": 2730.5,
+      "certeza_std_ms": 11706.509540765095,
+      "latencia_media_s": 13.252685714285713,
+      "certeza_media_s": 7.05228125,
+      "rank": 6,
+      "pilar": "Entorno y Pasajeros",
+      "pilar_id": 1,
+      "pregunta_corta": "Comportamiento pasajeros"
+    },
+    {
+      "Pregunta": "Que tan fluida considera la circulacion vehicular en su ruta",
+      "latencia_media_ms": 10773.970588235294,
+      "latencia_mediana_ms": 8004.0,
+      "latencia_std_ms": 8225.616147080334,
+      "n_respuestas": 34,
+      "latencia_min_ms": 1140.0,
+      "latencia_max_ms": 37768.0,
+      "certeza_media_ms": 6877.121212121212,
+      "certeza_mediana_ms": 5557.0,
+      "certeza_std_ms": 7112.928109952221,
+      "latencia_media_s": 10.773970588235294,
+      "certeza_media_s": 6.877121212121212,
+      "rank": 7,
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "pregunta_corta": "Fluidez circulación"
+    },
+    {
+      "Pregunta": "Qué tan buena considera la señalización y estado de las vías",
+      "latencia_media_ms": 10184.114285714286,
+      "latencia_mediana_ms": 7302.0,
+      "latencia_std_ms": 8905.96934239789,
+      "n_respuestas": 35,
+      "latencia_min_ms": 3641.0,
+      "latencia_max_ms": 44397.0,
+      "certeza_media_ms": 5797.30303030303,
+      "certeza_mediana_ms": 3880.0,
+      "certeza_std_ms": 7134.715439686647,
+      "latencia_media_s": 10.184114285714285,
+      "certeza_media_s": 5.79730303030303,
+      "rank": 8,
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "pregunta_corta": "Señalización vías"
+    },
+    {
+      "Pregunta": "Como evalua el estado del bus que conduce normalmente",
+      "latencia_media_ms": 10167.685714285713,
+      "latencia_mediana_ms": 6323.0,
+      "latencia_std_ms": 12945.00751771174,
+      "n_respuestas": 35,
+      "latencia_min_ms": 2387.0,
+      "latencia_max_ms": 70856.0,
+      "certeza_media_ms": 6470.205882352941,
+      "certeza_mediana_ms": 2923.5,
+      "certeza_std_ms": 11093.748064015295,
+      "latencia_media_s": 10.167685714285714,
+      "certeza_media_s": 6.470205882352942,
+      "rank": 9,
+      "pilar": "Herramientas / El Bus",
+      "pilar_id": 3,
+      "pregunta_corta": "Estado del bus"
+    },
+    {
+      "Pregunta": "Que tan conforme esta con los tiempos de descanso asignados",
+      "latencia_media_ms": 9955.470588235294,
+      "latencia_mediana_ms": 7707.0,
+      "latencia_std_ms": 8446.941405335387,
+      "n_respuestas": 34,
+      "latencia_min_ms": 3903.0,
+      "latencia_max_ms": 49898.0,
+      "certeza_media_ms": 6766.545454545455,
+      "certeza_mediana_ms": 4833.0,
+      "certeza_std_ms": 8266.121400371629,
+      "latencia_media_s": 9.955470588235293,
+      "certeza_media_s": 6.766545454545455,
+      "rank": 10,
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "pregunta_corta": "Tiempos de descanso"
+    },
+    {
+      "Pregunta": "Qué tan oportuno considera el apoyo ante incidentes o problemas",
+      "latencia_media_ms": 9790.64705882353,
+      "latencia_mediana_ms": 7791.5,
+      "latencia_std_ms": 6686.575990573828,
+      "n_respuestas": 34,
+      "latencia_min_ms": 3886.0,
+      "latencia_max_ms": 35541.0,
+      "certeza_media_ms": 5164.677419354839,
+      "certeza_mediana_ms": 2546.0,
+      "certeza_std_ms": 6410.721256286725,
+      "latencia_media_s": 9.790647058823529,
+      "certeza_media_s": 5.164677419354839,
+      "rank": 11,
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "pregunta_corta": "Apoyo ante incidentes"
+    },
+    {
+      "Pregunta": "Que tan adecuado considera el tiempo asignado para completar su recorrido",
+      "latencia_media_ms": 9333.34375,
+      "latencia_mediana_ms": 6593.0,
+      "latencia_std_ms": 7002.485404894903,
+      "n_respuestas": 32,
+      "latencia_min_ms": 3054.0,
+      "latencia_max_ms": 30437.0,
+      "certeza_media_ms": 6248.967741935484,
+      "certeza_mediana_ms": 5009.0,
+      "certeza_std_ms": 5400.78842691121,
+      "latencia_media_s": 9.33334375,
+      "certeza_media_s": 6.248967741935484,
+      "rank": 12,
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "pregunta_corta": "Tiempo asignado recorrido"
+    },
+    {
+      "Pregunta": "Qué tan seguro se siente conducir su ruta actual",
+      "latencia_media_ms": 9153.6,
+      "latencia_mediana_ms": 8057.0,
+      "latencia_std_ms": 4063.6368758568387,
+      "n_respuestas": 35,
+      "latencia_min_ms": 3806.0,
+      "latencia_max_ms": 19115.0,
+      "certeza_media_ms": 5539.84375,
+      "certeza_mediana_ms": 5110.0,
+      "certeza_std_ms": 3062.896774659202,
+      "latencia_media_s": 9.1536,
+      "certeza_media_s": 5.53984375,
+      "rank": 13,
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "pregunta_corta": "Seguridad conducción"
+    },
+    {
+      "Pregunta": "Qué tan confiable considera el funcionamiento mecánico de su bus",
+      "latencia_media_ms": 8584.028571428571,
+      "latencia_mediana_ms": 6237.0,
+      "latencia_std_ms": 8227.151338477886,
+      "n_respuestas": 35,
+      "latencia_min_ms": 3169.0,
+      "latencia_max_ms": 51177.0,
+      "certeza_media_ms": 2974.3870967741937,
+      "certeza_mediana_ms": 2094.0,
+      "certeza_std_ms": 2405.793516734404,
+      "latencia_media_s": 8.58402857142857,
+      "certeza_media_s": 2.9743870967741937,
+      "rank": 14,
+      "pilar": "Herramientas / El Bus",
+      "pilar_id": 3,
+      "pregunta_corta": "Funcionamiento mecánico"
+    },
+    {
+      "Pregunta": "Qué tan preparado se siente para enfrentar situaciones difíciles",
+      "latencia_media_ms": 8349.6,
+      "latencia_mediana_ms": 6476.0,
+      "latencia_std_ms": 6075.762064039664,
+      "n_respuestas": 35,
+      "latencia_min_ms": 1241.0,
+      "latencia_max_ms": 29175.0,
+      "certeza_media_ms": 4951.1875,
+      "certeza_mediana_ms": 1968.5,
+      "certeza_std_ms": 6371.570781351659,
+      "latencia_media_s": 8.3496,
+      "certeza_media_s": 4.9511875,
+      "rank": 15,
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "pregunta_corta": "Preparación situaciones"
+    },
+    {
+      "Pregunta": "Qué tan cómodo se siente con la carga de pasajeros que transporta",
+      "latencia_media_ms": 7906.714285714285,
+      "latencia_mediana_ms": 5581.0,
+      "latencia_std_ms": 6693.784186803142,
+      "n_respuestas": 35,
+      "latencia_min_ms": 1030.0,
+      "latencia_max_ms": 31656.0,
+      "certeza_media_ms": 3841.25,
+      "certeza_mediana_ms": 2046.0,
+      "certeza_std_ms": 4393.548253753965,
+      "latencia_media_s": 7.906714285714285,
+      "certeza_media_s": 3.84125,
+      "rank": 16,
+      "pilar": "Entorno y Pasajeros",
+      "pilar_id": 1,
+      "pregunta_corta": "Carga de pasajeros"
+    },
+    {
+      "Pregunta": "Que tan satisfecho está con la comunicación con su supervisor",
+      "latencia_media_ms": 7681.617647058823,
+      "latencia_mediana_ms": 5640.5,
+      "latencia_std_ms": 5711.34688256741,
+      "n_respuestas": 34,
+      "latencia_min_ms": 2903.0,
+      "latencia_max_ms": 27641.0,
+      "certeza_media_ms": 5418.575757575758,
+      "certeza_mediana_ms": 4055.0,
+      "certeza_std_ms": 5620.909251570775,
+      "latencia_media_s": 7.6816176470588236,
+      "certeza_media_s": 5.418575757575758,
+      "rank": 17,
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "pregunta_corta": "Comunicación supervisor"
+    },
+    {
+      "Pregunta": "Que tan conforme está con la impieza del bus antes de iniciar",
+      "latencia_media_ms": 7311.314285714286,
+      "latencia_mediana_ms": 6052.0,
+      "latencia_std_ms": 4692.299660529118,
+      "n_respuestas": 35,
+      "latencia_min_ms": 2563.0,
+      "latencia_max_ms": 28666.0,
+      "certeza_media_ms": 3867.53125,
+      "certeza_mediana_ms": 2895.5,
+      "certeza_std_ms": 3010.324577767,
+      "latencia_media_s": 7.311314285714285,
+      "certeza_media_s": 3.86753125,
+      "rank": 18,
+      "pilar": "Herramientas / El Bus",
+      "pilar_id": 3,
+      "pregunta_corta": "Limpieza del bus"
+    },
+    {
+      "Pregunta": "Qué tan satisfecho está con su experiencia general como conductor",
+      "latencia_media_ms": 7143.0,
+      "latencia_mediana_ms": 6231.0,
+      "latencia_std_ms": 3042.428722157968,
+      "n_respuestas": 35,
+      "latencia_min_ms": 3186.0,
+      "latencia_max_ms": 16532.0,
+      "certeza_media_ms": 2718.75,
+      "certeza_mediana_ms": 1984.0,
+      "certeza_std_ms": 2537.248509704952,
+      "latencia_media_s": 7.143,
+      "certeza_media_s": 2.71875,
+      "rank": 19,
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "pregunta_corta": "Satisfacción general"
+    },
+    {
+      "Pregunta": "Qué tan útiles han sido las capacitaciones recibidas para su labor",
+      "latencia_media_ms": 5802.114285714286,
+      "latencia_mediana_ms": 5345.0,
+      "latencia_std_ms": 2614.674029524956,
+      "n_respuestas": 35,
+      "latencia_min_ms": 1986.0,
+      "latencia_max_ms": 12495.0,
+      "certeza_media_ms": 1890.0,
+      "certeza_mediana_ms": 1350.0,
+      "certeza_std_ms": 2012.7037702222021,
+      "latencia_media_s": 5.802114285714286,
+      "certeza_media_s": 1.89,
+      "rank": 20,
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "pregunta_corta": "Capacitaciones recibidas"
+    }
+  ],
+  "kpi9_certeza_por_pilar": [
+    {
+      "pilar": "Auto-percepción y Capacitación",
+      "certeza_media_ms": 3789.787401574803,
+      "certeza_mediana_ms": 2207.0,
+      "latencia_media_ms": 7612.078571428571,
+      "n_respuestas": 140,
+      "certeza_media_s": 3.7897874015748028,
+      "latencia_media_s": 7.6120785714285715
+    },
+    {
+      "pilar": "Herramientas / El Bus",
+      "certeza_media_ms": 4494.371134020618,
+      "certeza_mediana_ms": 2543.0,
+      "latencia_media_ms": 8687.67619047619,
+      "n_respuestas": 105,
+      "certeza_media_s": 4.494371134020618,
+      "latencia_media_s": 8.68767619047619
+    },
+    {
+      "pilar": "Entorno y Pasajeros",
+      "certeza_media_ms": 5446.765625,
+      "certeza_mediana_ms": 2422.0,
+      "latencia_media_ms": 10579.7,
+      "n_respuestas": 70,
+      "certeza_media_s": 5.446765625,
+      "latencia_media_s": 10.5797
+    },
+    {
+      "pilar": "Gestión y Liderazgo",
+      "certeza_media_ms": 8259.601307189543,
+      "certeza_mediana_ms": 3463.0,
+      "latencia_media_ms": 12787.61963190184,
+      "n_respuestas": 163,
+      "certeza_media_s": 8.259601307189543,
+      "latencia_media_s": 12.78761963190184
+    },
+    {
+      "pilar": "Operación y Ruta",
+      "certeza_media_ms": 10029.910994764397,
+      "certeza_mediana_ms": 6404.0,
+      "latencia_media_ms": 13542.598984771574,
+      "n_respuestas": 197,
+      "certeza_media_s": 10.029910994764398,
+      "latencia_media_s": 13.542598984771574
+    }
+  ],
+  "kpi11_15_eyetracking": {
+    "by_aoi": [
+      {
+        "AOI": "Campo Visual Completo",
+        "kpi11_fixation_count": 51600,
+        "kpi12_visit_duration_s": 22441.189104,
+        "kpi13_pct_fixated": 1.0,
+        "avg_fixation_count": 2715.7894736842104,
+        "avg_visit_duration": 1181.115216,
+        "instances": 1
+      },
+      {
+        "AOI": "Autobús",
+        "kpi11_fixation_count": 2965,
+        "kpi12_visit_duration_s": 1095.838447,
+        "kpi13_pct_fixated": 0.3456521739130435,
+        "avg_fixation_count": 5.260391371891422,
+        "avg_visit_duration": 1.9163180645161288,
+        "instances": 69
+      },
+      {
+        "AOI": "Mensaje (Señalética)",
+        "kpi11_fixation_count": 733,
+        "kpi12_visit_duration_s": 173.10395499999998,
+        "kpi13_pct_fixated": 0.925,
+        "avg_fixation_count": 19.649122807017545,
+        "avg_visit_duration": 4.637941,
+        "instances": 2
+      },
+      {
+        "AOI": "Semáforo",
+        "kpi11_fixation_count": 647,
+        "kpi12_visit_duration_s": 231.03868799999998,
+        "kpi13_pct_fixated": 0.17376476906552096,
+        "avg_fixation_count": 1.5834314605147939,
+        "avg_visit_duration": 0.4789858472222222,
+        "instances": 98
+      },
+      {
+        "AOI": "Señalética (General)",
+        "kpi11_fixation_count": 330,
+        "kpi12_visit_duration_s": 86.159312,
+        "kpi13_pct_fixated": 0.10486725663716814,
+        "avg_fixation_count": 1.330655918155918,
+        "avg_visit_duration": 0.3104989696969697,
+        "instances": 113
+      },
+      {
+        "AOI": "Volqueta",
+        "kpi11_fixation_count": 195,
+        "kpi12_visit_duration_s": 61.736781,
+        "kpi13_pct_fixated": 0.9210526315789473,
+        "avg_fixation_count": 5.519607843137255,
+        "avg_visit_duration": 1.7541315,
+        "instances": 2
+      },
+      {
+        "AOI": "Cartel",
+        "kpi11_fixation_count": 191,
+        "kpi12_visit_duration_s": 58.24674,
+        "kpi13_pct_fixated": 0.11140350877192984,
+        "avg_fixation_count": 1.3488315696649031,
+        "avg_visit_duration": 0.32918183333333334,
+        "instances": 57
+      },
+      {
+        "AOI": "Señal de Tránsito",
+        "kpi11_fixation_count": 154,
+        "kpi12_visit_duration_s": 41.754669,
+        "kpi13_pct_fixated": 0.09100877192982455,
+        "avg_fixation_count": 1.478395061728395,
+        "avg_visit_duration": 0.2965388888888889,
+        "instances": 48
+      },
+      {
+        "AOI": "Camión Electricidad Estacionado",
+        "kpi11_fixation_count": 152,
+        "kpi12_visit_duration_s": 42.722714,
+        "kpi13_pct_fixated": 0.9473684210526315,
+        "avg_fixation_count": 8.444444444444445,
+        "avg_visit_duration": 2.373484,
+        "instances": 1
+      },
+      {
+        "AOI": "Tractor",
+        "kpi11_fixation_count": 144,
+        "kpi12_visit_duration_s": 78.946794,
+        "kpi13_pct_fixated": 0.9473684210526315,
+        "avg_fixation_count": 8.0,
+        "avg_visit_duration": 4.385933,
+        "instances": 1
+      },
+      {
+        "AOI": "Caseta",
+        "kpi11_fixation_count": 114,
+        "kpi12_visit_duration_s": 42.212908,
+        "kpi13_pct_fixated": 0.5263157894736842,
+        "avg_fixation_count": 4.945054945054945,
+        "avg_visit_duration": 1.7649035,
+        "instances": 2
+      },
+      {
+        "AOI": "Automóvil",
+        "kpi11_fixation_count": 100,
+        "kpi12_visit_duration_s": 31.432289,
+        "kpi13_pct_fixated": 0.04236200256739409,
+        "avg_fixation_count": 1.974206349206349,
+        "avg_visit_duration": 0.579759,
+        "instances": 41
+      },
+      {
+        "AOI": "Camión Estacionado",
+        "kpi11_fixation_count": 28,
+        "kpi12_visit_duration_s": 8.026964,
+        "kpi13_pct_fixated": 0.2807017543859649,
+        "avg_fixation_count": 1.5833333333333335,
+        "avg_visit_duration": 0.4159835,
+        "instances": 3
+      },
+      {
+        "AOI": "Muro",
+        "kpi11_fixation_count": 10,
+        "kpi12_visit_duration_s": 2.76218,
+        "kpi13_pct_fixated": 0.2631578947368421,
+        "avg_fixation_count": 2.0,
+        "avg_visit_duration": 0.552436,
+        "instances": 1
+      },
+      {
+        "AOI": "Automóvil Estacionado",
+        "kpi11_fixation_count": 6,
+        "kpi12_visit_duration_s": 1.471341,
+        "kpi13_pct_fixated": 0.3157894736842105,
+        "avg_fixation_count": 1.0,
+        "avg_visit_duration": 0.245224,
+        "instances": 1
+      },
+      {
+        "AOI": "Valla Publicitaria",
+        "kpi11_fixation_count": 5,
+        "kpi12_visit_duration_s": 0.965167,
+        "kpi13_pct_fixated": 0.017543859649122806,
+        "avg_fixation_count": 1.6666666666666667,
+        "avg_visit_duration": 0.321722,
+        "instances": 9
+      },
+      {
+        "AOI": "Senal",
+        "kpi11_fixation_count": 4,
+        "kpi12_visit_duration_s": 0.248282,
+        "kpi13_pct_fixated": 0.21052631578947367,
+        "avg_fixation_count": 1.0,
+        "avg_visit_duration": 0.06207,
+        "instances": 1
+      },
+      {
+        "AOI": "Ambulancia",
+        "kpi11_fixation_count": 4,
+        "kpi12_visit_duration_s": 0.635462,
+        "kpi13_pct_fixated": 0.07894736842105263,
+        "avg_fixation_count": 1.3333333333333333,
+        "avg_visit_duration": 0.211821,
+        "instances": 2
+      },
+      {
+        "AOI": "Pendón en Poste",
+        "kpi11_fixation_count": 1,
+        "kpi12_visit_duration_s": 0.034151,
+        "kpi13_pct_fixated": 0.05263157894736842,
+        "avg_fixation_count": 1.0,
+        "avg_visit_duration": 0.034151,
+        "instances": 1
+      },
+      {
+        "AOI": "Iglesia",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 1
+      },
+      {
+        "AOI": "Auto Parqueado",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 3
+      },
+      {
+        "AOI": "CarpaRoja ",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 1
+      },
+      {
+        "AOI": "Taxi",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 7
+      },
+      {
+        "AOI": "Camion Estacionado",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 1
+      },
+      {
+        "AOI": "Camion Cisterna Estacionado",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 1
+      },
+      {
+        "AOI": "Camion",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 1
+      },
+      {
+        "AOI": "Volqueta Estacionada",
+        "kpi11_fixation_count": 0,
+        "kpi12_visit_duration_s": 0.0,
+        "kpi13_pct_fixated": 0.0,
+        "avg_fixation_count": NaN,
+        "avg_visit_duration": NaN,
+        "instances": 2
+      }
+    ],
+    "by_terminal": [
+      {
+        "Estudio": "Buses vule-Cabina 1",
+        "Zona": "I-09",
+        "total_fixations": 53313,
+        "total_visit_dur": 23019.589833,
+        "avg_pct_fixated": 0.10867446393762183,
+        "n_aois": 25
+      },
+      {
+        "Estudio": "Buses vule-Cabina 2",
+        "Zona": "I-10",
+        "total_fixations": 4070,
+        "total_visit_dur": 1378.936115,
+        "avg_pct_fixated": 0.20216535433070867,
+        "n_aois": 5
+      }
+    ],
+    "signaletica": [
+      {
+        "AOI": "Mensaje (Señalética)",
+        "kpi11_fixation_count": 733,
+        "kpi12_visit_duration_s": 173.10395499999998,
+        "kpi13_pct_fixated": 0.925,
+        "avg_fixation_count": 19.649122807017545,
+        "avg_visit_duration": 4.637941,
+        "instances": 2,
+        "kpi14_eficacia_deteccion": 0.925,
+        "kpi15_duracion_atencion_s": 4.637941
+      },
+      {
+        "AOI": "Semáforo",
+        "kpi11_fixation_count": 647,
+        "kpi12_visit_duration_s": 231.03868799999998,
+        "kpi13_pct_fixated": 0.17376476906552096,
+        "avg_fixation_count": 1.5834314605147939,
+        "avg_visit_duration": 0.4789858472222222,
+        "instances": 98,
+        "kpi14_eficacia_deteccion": 0.17376476906552096,
+        "kpi15_duracion_atencion_s": 0.4789858472222222
+      },
+      {
+        "AOI": "Señalética (General)",
+        "kpi11_fixation_count": 330,
+        "kpi12_visit_duration_s": 86.159312,
+        "kpi13_pct_fixated": 0.10486725663716814,
+        "avg_fixation_count": 1.330655918155918,
+        "avg_visit_duration": 0.3104989696969697,
+        "instances": 113,
+        "kpi14_eficacia_deteccion": 0.10486725663716814,
+        "kpi15_duracion_atencion_s": 0.3104989696969697
+      },
+      {
+        "AOI": "Cartel",
+        "kpi11_fixation_count": 191,
+        "kpi12_visit_duration_s": 58.24674,
+        "kpi13_pct_fixated": 0.11140350877192984,
+        "avg_fixation_count": 1.3488315696649031,
+        "avg_visit_duration": 0.32918183333333334,
+        "instances": 57,
+        "kpi14_eficacia_deteccion": 0.11140350877192984,
+        "kpi15_duracion_atencion_s": 0.32918183333333334
+      },
+      {
+        "AOI": "Señal de Tránsito",
+        "kpi11_fixation_count": 154,
+        "kpi12_visit_duration_s": 41.754669,
+        "kpi13_pct_fixated": 0.09100877192982455,
+        "avg_fixation_count": 1.478395061728395,
+        "avg_visit_duration": 0.2965388888888889,
+        "instances": 48,
+        "kpi14_eficacia_deteccion": 0.09100877192982455,
+        "kpi15_duracion_atencion_s": 0.2965388888888889
+      },
+      {
+        "AOI": "Valla Publicitaria",
+        "kpi11_fixation_count": 5,
+        "kpi12_visit_duration_s": 0.965167,
+        "kpi13_pct_fixated": 0.017543859649122806,
+        "avg_fixation_count": 1.6666666666666667,
+        "avg_visit_duration": 0.321722,
+        "instances": 9,
+        "kpi14_eficacia_deteccion": 0.017543859649122806,
+        "kpi15_duracion_atencion_s": 0.321722
+      },
+      {
+        "AOI": "Pendón en Poste",
+        "kpi11_fixation_count": 1,
+        "kpi12_visit_duration_s": 0.034151,
+        "kpi13_pct_fixated": 0.05263157894736842,
+        "avg_fixation_count": 1.0,
+        "avg_visit_duration": 0.034151,
+        "instances": 1,
+        "kpi14_eficacia_deteccion": 0.05263157894736842,
+        "kpi15_duracion_atencion_s": 0.034151
+      }
+    ]
+  },
+  "kpi16_18_saliencia": {
+    "by_signal": [
+      {
+        "Signal": "Crossing",
+        "kpi16_avg_ms": 7885.914285714286,
+        "kpi18_std_ms": 2547.593147537132,
+        "median_ms": 7304.0,
+        "min_ms": 1150,
+        "max_ms": 12012,
+        "n_participants": 35,
+        "es_control": false,
+        "kpi17_rank": 1.0
+      },
+      {
+        "Signal": "Maximum Speed",
+        "kpi16_avg_ms": 7752.878787878788,
+        "kpi18_std_ms": 2297.688169083978,
+        "median_ms": 7089.0,
+        "min_ms": 3814,
+        "max_ms": 11970,
+        "n_participants": 33,
+        "es_control": false,
+        "kpi17_rank": 2.0
+      },
+      {
+        "Signal": "Pedestrian Crossing",
+        "kpi16_avg_ms": 7461.107142857143,
+        "kpi18_std_ms": 3036.867286204842,
+        "median_ms": 7031.5,
+        "min_ms": 3206,
+        "max_ms": 12012,
+        "n_participants": 28,
+        "es_control": false,
+        "kpi17_rank": 3.0
+      },
+      {
+        "Signal": "2 way street",
+        "kpi16_avg_ms": 7440.818181818182,
+        "kpi18_std_ms": 2572.3642269144334,
+        "median_ms": 6784.0,
+        "min_ms": 3660,
+        "max_ms": 12012,
+        "n_participants": 33,
+        "es_control": false,
+        "kpi17_rank": 4.0
+      },
+      {
+        "Signal": "Curve Ahead",
+        "kpi16_avg_ms": 6294.6,
+        "kpi18_std_ms": 3007.141220036295,
+        "median_ms": 5188.0,
+        "min_ms": 1857,
+        "max_ms": 11980,
+        "n_participants": 30,
+        "es_control": false,
+        "kpi17_rank": 5.0
+      },
+      {
+        "Signal": "Bump ahead",
+        "kpi16_avg_ms": 5935.0526315789475,
+        "kpi18_std_ms": 3346.79057191964,
+        "median_ms": 5135.5,
+        "min_ms": 1881,
+        "max_ms": 11980,
+        "n_participants": 38,
+        "es_control": false,
+        "kpi17_rank": 6.0
+      },
+      {
+        "Signal": "Coca Cola Training",
+        "kpi16_avg_ms": 5826.923076923077,
+        "kpi18_std_ms": 2662.7787759625467,
+        "median_ms": 5388.0,
+        "min_ms": 527,
+        "max_ms": 11965,
+        "n_participants": 39,
+        "es_control": true,
+        "kpi17_rank": NaN
+      },
+      {
+        "Signal": "Stop",
+        "kpi16_avg_ms": 4490.410256410257,
+        "kpi18_std_ms": 2289.006779759897,
+        "median_ms": 4516.0,
+        "min_ms": 1343,
+        "max_ms": 11976,
+        "n_participants": 39,
+        "es_control": false,
+        "kpi17_rank": 7.0
+      },
+      {
+        "Signal": "Yield",
+        "kpi16_avg_ms": 4343.5675675675675,
+        "kpi18_std_ms": 2954.2908299298847,
+        "median_ms": 3027.0,
+        "min_ms": 1665,
+        "max_ms": 12012,
+        "n_participants": 37,
+        "es_control": false,
+        "kpi17_rank": 8.0
+      },
+      {
+        "Signal": "Do not park",
+        "kpi16_avg_ms": 3895.4358974358975,
+        "kpi18_std_ms": 2593.6615633103047,
+        "median_ms": 2646.0,
+        "min_ms": 1610,
+        "max_ms": 11964,
+        "n_participants": 39,
+        "es_control": false,
+        "kpi17_rank": 9.0
+      }
+    ]
+  },
+  "canonical_drivers": {
+    "I09-01": {
+      "canonical": "Cindy Lopez",
+      "terminal": "I09",
+      "order": 1
+    },
+    "I09-02": {
+      "canonical": "Juan Solis",
+      "terminal": "I09",
+      "order": 2
+    },
+    "I09-03": {
+      "canonical": "Pedro Contreras",
+      "terminal": "I09",
+      "order": 3
+    },
+    "I09-04": {
+      "canonical": "Angela Diaz",
+      "terminal": "I09",
+      "order": 4
+    },
+    "I09-05": {
+      "canonical": "José Alvarado",
+      "terminal": "I09",
+      "order": 5
+    },
+    "I09-06": {
+      "canonical": "Cesar Esveile",
+      "terminal": "I09",
+      "order": 6
+    },
+    "I09-07": {
+      "canonical": "Gabriel Sanchez",
+      "terminal": "I09",
+      "order": 7
+    },
+    "I09-08": {
+      "canonical": "Solange Salinas",
+      "terminal": "I09",
+      "order": 8
+    },
+    "I09-09": {
+      "canonical": "Jose Rubina",
+      "terminal": "I09",
+      "order": 9
+    },
+    "I09-10": {
+      "canonical": "Ana Millanao",
+      "terminal": "I09",
+      "order": 10
+    },
+    "I09-11": {
+      "canonical": "Gisela Apablaza",
+      "terminal": "I09",
+      "order": 11
+    },
+    "I09-12": {
+      "canonical": "Karen Parra",
+      "terminal": "I09",
+      "order": 12
+    },
+    "I09-13": {
+      "canonical": "Felipe Yañez",
+      "terminal": "I09",
+      "order": 13
+    },
+    "I09-14": {
+      "canonical": "Hector Perez",
+      "terminal": "I09",
+      "order": 14
+    },
+    "I09-15": {
+      "canonical": "Miguel Agurto",
+      "terminal": "I09",
+      "order": 15
+    },
+    "I09-16": {
+      "canonical": "Carla Mora",
+      "terminal": "I09",
+      "order": 16
+    },
+    "I09-17": {
+      "canonical": "Luis Diaz",
+      "terminal": "I09",
+      "order": 17
+    },
+    "I09-18": {
+      "canonical": "Patricio Ramirez",
+      "terminal": "I09",
+      "order": 18
+    },
+    "I09-19": {
+      "canonical": "Paulina Ibarra",
+      "terminal": "I09",
+      "order": 19
+    },
+    "I10-01": {
+      "canonical": "Patricio Caceres",
+      "terminal": "I10",
+      "order": 1
+    },
+    "I10-02": {
+      "canonical": "Gustavo Poblete",
+      "terminal": "I10",
+      "order": 2
+    },
+    "I10-03": {
+      "canonical": "Jaime Vasquez",
+      "terminal": "I10",
+      "order": 3
+    },
+    "I10-04": {
+      "canonical": "Sara Cartagena",
+      "terminal": "I10",
+      "order": 4
+    },
+    "I10-05": {
+      "canonical": "Ester Rojas",
+      "terminal": "I10",
+      "order": 5
+    },
+    "I10-06": {
+      "canonical": "Rene Pinto",
+      "terminal": "I10",
+      "order": 6
+    },
+    "I10-07": {
+      "canonical": "Cristian Navarrete",
+      "terminal": "I10",
+      "order": 7
+    },
+    "I10-08": {
+      "canonical": "Antonio Martinez",
+      "terminal": "I10",
+      "order": 8
+    },
+    "I10-09": {
+      "canonical": "Yesenia Hernandez",
+      "terminal": "I10",
+      "order": 9
+    },
+    "I10-10": {
+      "canonical": "Alexis Marin",
+      "terminal": "I10",
+      "order": 10
+    },
+    "I10-11": {
+      "canonical": "Jonathan Machuca",
+      "terminal": "I10",
+      "order": 11
+    },
+    "I10-12": {
+      "canonical": "Venancio Perez",
+      "terminal": "I10",
+      "order": 12
+    },
+    "I10-13": {
+      "canonical": "Alejandro Pizarro",
+      "terminal": "I10",
+      "order": 13
+    },
+    "I10-14": {
+      "canonical": "Juan Araneda",
+      "terminal": "I10",
+      "order": 14
+    },
+    "I10-15": {
+      "canonical": "Juan Llancavil",
+      "terminal": "I10",
+      "order": 15
+    },
+    "I10-16": {
+      "canonical": "Rene Fernandez",
+      "terminal": "I10",
+      "order": 16
+    },
+    "I10-17": {
+      "canonical": "David Valdebenito",
+      "terminal": "I10",
+      "order": 17
+    },
+    "I10-18": {
+      "canonical": "Carlos Morales",
+      "terminal": "I10",
+      "order": 18
+    },
+    "I10-19": {
+      "canonical": "Fernando Riffer",
+      "terminal": "I10",
+      "order": 19
+    },
+    "I10-20": {
+      "canonical": "Guillermo Ibarra",
+      "terminal": "I10",
+      "order": 20
+    }
+  },
+  "iat_question_categories": {
+    "Que opina de la ruta que hace habitualmente": {
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "short": "Opinión ruta habitual"
+    },
+    "Que tan clara considera la planificacion trazada de su ruta actual": {
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "short": "Claridad planificación ruta"
+    },
+    "Que tan adecuado considera el tiempo asignado para completar su recorrido": {
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "short": "Tiempo asignado recorrido"
+    },
+    "Que tan fluida considera la circulacion vehicular en su ruta": {
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "short": "Fluidez circulación"
+    },
+    "Que tan conforme esta con los tiempos de descanso asignados": {
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "short": "Tiempos de descanso"
+    },
+    "Que tan adecuadoconsidera el apoyo recibido por parte de su jefe": {
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "short": "Apoyo del jefe"
+    },
+    "Que tan satisfecho está con la comunicación con su supervisor": {
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "short": "Comunicación supervisor"
+    },
+    "Como evalua el estado del bus que conduce normalmente": {
+      "pilar": "Herramientas / El Bus",
+      "pilar_id": 3,
+      "short": "Estado del bus"
+    },
+    "Que tan conforme está con la impieza del bus antes de iniciar": {
+      "pilar": "Herramientas / El Bus",
+      "pilar_id": 3,
+      "short": "Limpieza del bus"
+    },
+    "Qué tan confiable considera el funcionamiento mecánico de su bus": {
+      "pilar": "Herramientas / El Bus",
+      "pilar_id": 3,
+      "short": "Funcionamiento mecánico"
+    },
+    "Qué tan seguro se siente conducir su ruta actual": {
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "short": "Seguridad conducción"
+    },
+    "Qué tan buena considera la señalización y estado de las vías": {
+      "pilar": "Operación y Ruta",
+      "pilar_id": 5,
+      "short": "Señalización vías"
+    },
+    "Qué tan eficiente considera el proceso de asignación de buses": {
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "short": "Asignación de buses"
+    },
+    "Qué tan oportuno considera el apoyo ante incidentes o problemas": {
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "short": "Apoyo ante incidentes"
+    },
+    "Qué tan útil considera la comunicación radial durante la jornada": {
+      "pilar": "Gestión y Liderazgo",
+      "pilar_id": 4,
+      "short": "Comunicación radial"
+    },
+    "Qué tan útiles han sido las capacitaciones recibidas para su labor": {
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "short": "Capacitaciones recibidas"
+    },
+    "Qué tan preparado se siente para enfrentar situaciones difíciles": {
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "short": "Preparación situaciones"
+    },
+    "Qué tan manejable considera el comportamiento habitual de los usuarios en su ruta": {
+      "pilar": "Entorno y Pasajeros",
+      "pilar_id": 1,
+      "short": "Comportamiento pasajeros"
+    },
+    "Qué tan cómodo se siente con la carga de pasajeros que transporta": {
+      "pilar": "Entorno y Pasajeros",
+      "pilar_id": 1,
+      "short": "Carga de pasajeros"
+    },
+    "Qué tan satisfecho está con su experiencia general como conductor": {
+      "pilar": "Auto-percepción y Capacitación",
+      "pilar_id": 2,
+      "short": "Satisfacción general"
+    }
+  },
+  "aoi_rename_map": {
+    "Full": "Campo Visual Completo",
+    "Autobus": "Autobús",
+    "Mensaje": "Mensaje (Señalética)",
+    "Semaforo": "Semáforo",
+    "Senaletica": "Señalética (General)",
+    "Volqueta": "Volqueta",
+    "Cartel": "Cartel",
+    "Camion Electricidad Estacionado": "Camión Electricidad Estacionado",
+    "Senal Transito": "Señal de Tránsito",
+    "Tractor": "Tractor",
+    "Caseta": "Caseta",
+    "Auto": "Automóvil",
+    "Camion Parqueado": "Camión Estacionado",
+    "Muro": "Muro",
+    "Carro Parqueado": "Automóvil Estacionado",
+    "Senal transito": "Señal de Tránsito",
+    "Señal": "Señal",
+    "Valla Publicitaria": "Valla Publicitaria",
+    "Pendon En Poste": "Pendón en Poste"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "conductor": "Gabriel Sanchez",
+  "terminal": "I09",
+  "driver_id": "I09-07",
+  "demographics": {
+    "age": "60",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 3.3637,
+    "peak": 5.6281,
+    "volatilidad": 0.6523,
+    "amplitud": 3.389
+  },
+  "metrics_performance": {
+    "latencia_media_s": 7.8249,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.5869,
+    "sal_avg_ms": 7720.8889
+  }
+}

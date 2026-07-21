@@ -1,0 +1,21 @@
+{
+  "conductor": "Hector Perez",
+  "terminal": "I09",
+  "driver_id": "I09-14",
+  "demographics": {
+    "age": "36",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 3.0801,
+    "peak": 5.0362,
+    "volatilidad": 0.5768,
+    "amplitud": 3.1029
+  },
+  "metrics_performance": {
+    "latencia_media_s": 6.3896,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 2.6858,
+    "sal_avg_ms": 4334.4444
+  }
+}

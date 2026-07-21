@@ -1,0 +1,21 @@
+{
+  "conductor": "Ester Rojas",
+  "terminal": "I10",
+  "driver_id": "I10-05",
+  "demographics": {
+    "age": "42",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 6.1208,
+    "peak": 9.6454,
+    "volatilidad": 0.9492,
+    "amplitud": 5.8265
+  },
+  "metrics_performance": {
+    "latencia_media_s": 7.1265,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.3678,
+    "sal_avg_ms": 4165.6667
+  }
+}

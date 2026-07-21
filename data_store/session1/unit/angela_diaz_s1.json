@@ -1,0 +1,21 @@
+{
+  "conductor": "Angela Diaz",
+  "terminal": "I09",
+  "driver_id": "I09-04",
+  "demographics": {
+    "age": "63",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 5.8293,
+    "peak": 9.3296,
+    "volatilidad": 1.1987,
+    "amplitud": 6.1973
+  },
+  "metrics_performance": {
+    "latencia_media_s": 11.3812,
+    "tasa_respuesta": 19.0,
+    "fix_to_click_s": 8.3355,
+    "sal_avg_ms": 8557.0
+  }
+}

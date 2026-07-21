@@ -1,0 +1,21 @@
+{
+  "conductor": "Miguel Agurto",
+  "terminal": "I09",
+  "driver_id": "I09-15",
+  "demographics": {
+    "age": "59",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 1.4932,
+    "peak": 3.1075,
+    "volatilidad": 0.3529,
+    "amplitud": 2.1845
+  },
+  "metrics_performance": {
+    "latencia_media_s": 6.1298,
+    "tasa_respuesta": 12.6316,
+    "fix_to_click_s": 3.4842,
+    "sal_avg_ms": 11976.1111
+  }
+}

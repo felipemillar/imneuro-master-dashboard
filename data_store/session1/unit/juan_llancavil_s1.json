@@ -1,0 +1,21 @@
+{
+  "conductor": "Juan Llancavil",
+  "terminal": "I10",
+  "driver_id": "I10-15",
+  "demographics": {
+    "age": "58",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 0.762,
+    "peak": 1.6285,
+    "volatilidad": 0.2585,
+    "amplitud": 1.2258
+  },
+  "metrics_performance": {
+    "latencia_media_s": 9.7484,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 5.3709,
+    "sal_avg_ms": 5001.6
+  }
+}

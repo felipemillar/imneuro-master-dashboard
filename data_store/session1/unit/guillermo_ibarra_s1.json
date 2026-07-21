@@ -1,0 +1,21 @@
+{
+  "conductor": "Guillermo Ibarra",
+  "terminal": "I10",
+  "driver_id": "I10-20",
+  "demographics": {
+    "age": "57",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 4.1113,
+    "peak": 5.6327,
+    "volatilidad": 0.7773,
+    "amplitud": 3.0805
+  },
+  "metrics_performance": {
+    "latencia_media_s": 23.2746,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 15.8128,
+    "sal_avg_ms": 6163.625
+  }
+}

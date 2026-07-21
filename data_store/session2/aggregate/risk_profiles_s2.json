@@ -1,0 +1,543 @@
+{
+  "riesgos_individuales": [
+    {
+      "conductor": "Carla Mora",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 67.08064516129032,
+      "tsn": 7.5
+    },
+    {
+      "conductor": "Machuca Cuevas Jonathan Erwin",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 65.8876811594203,
+      "tsn": 5.0
+    },
+    {
+      "conductor": "Jonathan Machuca",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 65.8876811594203,
+      "tsn": 5.0
+    },
+    {
+      "conductor": "Fernando Riffer",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 56.93010752688171,
+      "tsn": 5.0
+    },
+    {
+      "conductor": "Riffo Meza Fernando Alberto",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 56.93010752688171,
+      "tsn": 5.0
+    },
+    {
+      "conductor": "Venancio Perez",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 47.27511961722488,
+      "tsn": 1.3636363636363635
+    },
+    {
+      "conductor": "Sara Cartagena",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 42.32613510520487,
+      "tsn": 1.4285714285714286
+    },
+    {
+      "conductor": "Sandra Toledo",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 41.24582027168234,
+      "tsn": 0.4545454545454545
+    },
+    {
+      "conductor": "Ester Rojas",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 38.99206349206349,
+      "tsn": 0.9523809523809524
+    },
+    {
+      "conductor": "Ruiz Perez Sergio Antonio",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 38.88566827697262,
+      "tsn": 1.111111111111111
+    },
+    {
+      "conductor": "Rodriguez Venegas Roberto Aurelio",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 38.74770114942528,
+      "tsn": 0.6896551724137931
+    },
+    {
+      "conductor": "Jaime Vasquez",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 37.21153846153846,
+      "tsn": 0.9375
+    },
+    {
+      "conductor": "Cindy Lopez",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 36.81241565452091,
+      "tsn": 0.7692307692307692
+    },
+    {
+      "conductor": "Luis Diaz",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 35.947447447447445,
+      "tsn": 0.0833333333333333
+    },
+    {
+      "conductor": "Patricio Ramirez",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 35.81481481481481,
+      "tsn": 2.2222222222222223
+    },
+    {
+      "conductor": "Gustavo Poblete",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 35.41346153846153,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Rene Fernandez",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 34.747481684981686,
+      "tsn": 1.5384615384615383
+    },
+    {
+      "conductor": "Fernandez Rodriguez Rene Esteban",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 34.747481684981686,
+      "tsn": 1.5384615384615383
+    },
+    {
+      "conductor": "Contreras Bustamante Franco Paolo",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 34.70677361853832,
+      "tsn": 1.1764705882352942
+    },
+    {
+      "conductor": "Juan Amacio",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 34.4811320754717,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Luis Alberto",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 34.38805970149254,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Pamela Quiroz",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 34.171834625322994,
+      "tsn": 0.8333333333333334
+    },
+    {
+      "conductor": "Patricio Caceres",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 33.17567567567567,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Juan Poblete",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 32.87639090469279,
+      "tsn": 0.1923076923076923
+    },
+    {
+      "conductor": "Solange Salinas",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 32.689189189189186,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Cristian Navarrete",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 32.6063829787234,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Medina Tapia Jose Del Carmen",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 32.56249999999999,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Edith Vargas",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 32.383720930232556,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Leiva Naminao Juan Esteban",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 32.28125,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Gisela Apablaza",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 32.27631578947368,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Gisela Apablaza",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 32.27631578947368,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Alejandro Huera",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 31.254716981132074,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "José Alvarado",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 31.075268817204304,
+      "tsn": 0.1612903225806451
+    },
+    {
+      "conductor": "Yesenia Hernandez",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 30.986486486486488,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Pino Vargas Andres Rodrigo",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 30.87149859943977,
+      "tsn": 0.2941176470588235
+    },
+    {
+      "conductor": "Antonio Martinez",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 30.70175438596491,
+      "tsn": 0.1052631578947368
+    },
+    {
+      "conductor": "Boris Esquivel",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 30.537634408602155,
+      "tsn": 0.0806451612903225
+    },
+    {
+      "conductor": "Rene Pinto",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 30.000000000000004,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Angela Diaz",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 28.663561076604555,
+      "tsn": 0.2173913043478261
+    },
+    {
+      "conductor": "Carlos Morales",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 28.174603174603178,
+      "tsn": 0.4761904761904761
+    },
+    {
+      "conductor": "Juan Llancavil",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 28.051724137931032,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Jonathan Reyes",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 27.719696969696965,
+      "tsn": 0.3125
+    },
+    {
+      "conductor": "Orrego Guzman Marco Antonio",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 27.666666666666668,
+      "tsn": 0.4
+    },
+    {
+      "conductor": "Paulina Ibarra",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 27.657894736842103,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Jacob Miralles",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 27.49775601795185,
+      "tsn": 0.2325581395348837
+    },
+    {
+      "conductor": "Cayun Huenchuleo Patricio Jesus",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 26.698513800424628,
+      "tsn": 0.2547770700636942
+    },
+    {
+      "conductor": "Hector Perez",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 26.625,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Luis Mesa",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 26.326923076923077,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Alejandro Pizarro",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 25.8,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Garcia Aliaga Miguel Angel",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 25.595238095238095,
+      "tsn": 0.0892857142857142
+    },
+    {
+      "conductor": "Pedro Contreras",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 25.589970501474923,
+      "tsn": 0.0884955752212389
+    },
+    {
+      "conductor": "Gabriel Sanchez",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 25.57715053763441,
+      "tsn": 1.2903225806451613
+    },
+    {
+      "conductor": "Hector Plaza",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 25.537634408602152,
+      "tsn": 0.0806451612903225
+    },
+    {
+      "conductor": "Ana Millanao",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 25.0,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "David Valdebenito",
+      "sesion": "S1",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 25.0,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "José Contreras",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 25.0,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Ana Milaneo",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 25.0,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Felipe Yañez",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 24.44692903995229,
+      "tsn": 0.4651162790697674
+    },
+    {
+      "conductor": "Puentes Gutierrez Hernan Humberto",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 24.42444590020745,
+      "tsn": 0.2816901408450704
+    },
+    {
+      "conductor": "Patricio Millao",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 24.30868329195005,
+      "tsn": 0.2547770700636942
+    },
+    {
+      "conductor": "Karen Parra",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 24.00434253951711,
+      "tsn": 0.198019801980198
+    },
+    {
+      "conductor": "Miguel Agurto",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 23.906779661016948,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Perez Figueroa Claudio Maximo",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 23.882599580712785,
+      "tsn": 0.3333333333333333
+    },
+    {
+      "conductor": "Dante Troncoso",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 23.416040100250623,
+      "tsn": 0.1052631578947368
+    },
+    {
+      "conductor": "Juan Solis",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 23.17142857142857,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Claudio Vasquez",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 22.170212765957448,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Hugo Sandoval",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 21.91509433962264,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Miguel Jara",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 21.605238095238093,
+      "tsn": 0.0892857142857142
+    },
+    {
+      "conductor": "Juan Araneda",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 21.500000000000004,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Jose Rubina",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 21.42727272727273,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Alexis Marin",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 20.666666666666668,
+      "tsn": 0.1
+    },
+    {
+      "conductor": "Pacheco Aguilar Mario Leonardo",
+      "sesion": "S2",
+      "banda_etaria": "3. Senior (60-74)",
+      "sdrc": 17.653846153846157,
+      "tsn": NaN
+    },
+    {
+      "conductor": "Claudio Figueroa",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 17.437015232221288,
+      "tsn": 0.1149425287356322
+    },
+    {
+      "conductor": "Cesar Esveile",
+      "sesion": "S1",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 17.083333333333332,
+      "tsn": 0.3125
+    },
+    {
+      "conductor": "Jaña Zuñiga Mathias Fabian",
+      "sesion": "S2",
+      "banda_etaria": "1. Joven (26-45)",
+      "sdrc": 15.338709677419352,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Lopez Avila Elias Adolfo",
+      "sesion": "S2",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 13.418367346938776,
+      "tsn": 0.0
+    },
+    {
+      "conductor": "Guillermo Ibarra",
+      "sesion": "S1",
+      "banda_etaria": "2. Medio (46-59)",
+      "sdrc": 10.0,
+      "tsn": 0.0
+    }
+  ]
+}

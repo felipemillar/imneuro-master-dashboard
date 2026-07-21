@@ -1,0 +1,54 @@
+{
+  "kpi4_transfer": [
+    {
+      "conductor": "Gisela Apablaza",
+      "gsr_vol": 0.3255915710589075,
+      "pct_gsr": 23.684210526315788,
+      "risk_score": 0.7480992965683159,
+      "pct_risk": 31.57894736842105,
+      "transfer_gsr_risk": 7.894736842105264
+    },
+    {
+      "conductor": "Jonathan Machuca",
+      "gsr_vol": 0.9851040205794231,
+      "pct_gsr": 71.05263157894737,
+      "risk_score": 2.078770668241252,
+      "pct_risk": 60.526315789473685,
+      "transfer_gsr_risk": 10.526315789473685
+    },
+    {
+      "conductor": "Rene Fernandez",
+      "gsr_vol": 0.3837826060126061,
+      "pct_gsr": 34.21052631578947,
+      "risk_score": 3.2947216773128543,
+      "pct_risk": 76.31578947368422,
+      "transfer_gsr_risk": 42.10526315789475
+    }
+  ],
+  "kpi5_regression": {
+    "n": 74,
+    "pseudo_r2": 0.0042,
+    "betas": {
+      "const": {
+        "beta": 0.1209,
+        "p": 0.8257
+      },
+      "edad": {
+        "beta": -0.0042,
+        "p": 0.7547
+      },
+      "antiguedad": {
+        "beta": 0.0266,
+        "p": 0.3628
+      },
+      "biometria_z": {
+        "beta": 0.0341,
+        "p": 0.7676
+      },
+      "exp_licencia": {
+        "beta": 0.0005,
+        "p": 0.9732
+      }
+    }
+  }
+}

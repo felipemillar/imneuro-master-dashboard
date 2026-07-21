@@ -1,0 +1,21 @@
+{
+  "conductor": "Sara Cartagena",
+  "terminal": "I10",
+  "driver_id": "I10-04",
+  "demographics": {
+    "age": "43",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 5.7758,
+    "peak": 11.7123,
+    "volatilidad": 1.5148,
+    "amplitud": 8.5413
+  },
+  "metrics_performance": {
+    "latencia_media_s": 10.8742,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 6.0671,
+    "sal_avg_ms": 6199.625
+  }
+}

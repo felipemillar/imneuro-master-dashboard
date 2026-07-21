@@ -1,0 +1,21 @@
+{
+  "conductor": "Antonio Martinez",
+  "terminal": "I10",
+  "driver_id": "I10-08",
+  "demographics": {
+    "age": "67",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 5.3885,
+    "peak": 7.6899,
+    "volatilidad": 1.467,
+    "amplitud": 5.4592
+  },
+  "metrics_performance": {
+    "latencia_media_s": 20.4768,
+    "tasa_respuesta": 17.0,
+    "fix_to_click_s": 15.4736,
+    "sal_avg_ms": 5956.5
+  }
+}

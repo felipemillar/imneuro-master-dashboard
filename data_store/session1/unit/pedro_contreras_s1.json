@@ -1,0 +1,21 @@
+{
+  "conductor": "Pedro Contreras",
+  "terminal": "I09",
+  "driver_id": "I09-03",
+  "demographics": {
+    "age": "64",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 2.6237,
+    "peak": 5.7374,
+    "volatilidad": 1.1697,
+    "amplitud": 4.6902
+  },
+  "metrics_performance": {
+    "latencia_media_s": null,
+    "tasa_respuesta": null,
+    "fix_to_click_s": null,
+    "sal_avg_ms": 6268.2222
+  }
+}

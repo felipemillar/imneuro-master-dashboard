@@ -1,0 +1,21 @@
+{
+  "conductor": "Alexis Marin",
+  "terminal": "I10",
+  "driver_id": "I10-10",
+  "demographics": {
+    "age": "45",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 5.8473,
+    "peak": 9.0389,
+    "volatilidad": 0.6712,
+    "amplitud": 4.2337
+  },
+  "metrics_performance": {
+    "latencia_media_s": 9.0884,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.389,
+    "sal_avg_ms": 4076.5
+  }
+}

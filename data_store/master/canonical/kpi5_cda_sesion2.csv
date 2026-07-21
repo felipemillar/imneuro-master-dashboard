@@ -1,0 +1,39 @@
+folder,conductor,terminal,edad,banda,duracion_min,cl_primer_tercio,cl_segundo_tercio,cl_ultimo_tercio,cda,n_muestras
+I09_Alejandro Huera,Alejandro Huera,I09,53.0,Senior (50-64),135.9,0.342,0.377,0.379,1.106,1286032
+I09_Ana Milaneo,Ana Milaneo,I09,59.0,Senior (50-64),151.1,0.393,0.389,0.394,1.001,1752789
+I09_Boris Esquivel,Boris Esquivel,I09,68.0,Veterano (≥65),130.8,0.406,0.43,0.43,1.059,1147042
+I09_Claudio Figueroa,Claudio Figueroa,I09,41.0,Medio (35-49),126.5,0.363,0.397,0.364,1.002,1359750
+I09_Dante Troncoso,Dante Troncoso,I09,63.0,Senior (50-64),126.8,0.402,0.366,0.378,0.939,1390114
+I09_Edith Vargas,Edith Vargas,I09,43.0,Medio (35-49),143.3,0.363,0.318,0.288,0.793,1584314
+I09_Gisela Apablaza,Gisela Apablaza,I09,38.0,Medio (35-49),135.3,0.363,0.305,0.331,0.914,1502207
+I09_Hector Plaza,Hector Plaza,I09,62.0,Senior (50-64),134.5,0.384,0.412,0.413,1.078,1248390
+I09_Hugo Sandoval,Hugo Sandoval,I09,53.0,Senior (50-64),120.5,0.369,0.389,0.377,1.021,1159933
+I09_Jacob Miralles,Jacob Miralles,I09,57.0,Senior (50-64),130.1,0.477,0.444,0.414,0.867,1490387
+I09_Jonathan Reyes,Jonathan Reyes,I09,33.0,Joven (<35),116.7,0.332,0.349,0.337,1.014,1136563
+I09_José Contreras,José Contreras,I09,64.0,Senior (50-64),142.4,0.358,0.358,0.362,1.01,1571884
+I09_Juan Amacio,Juan Poblete,I09,53.0,Senior (50-64),126.9,0.363,0.355,0.375,1.035,1495909
+I09_Juan Poblete,Juan Poblete,I09,53.0,Senior (50-64),105.4,0.366,0.434,0.408,1.115,1149440
+I09_Luis Alberto,Luis Alberto,I09,67.0,Veterano (≥65),137.8,0.335,0.352,0.349,1.04,1595776
+I09_Luis Mesa,Luis Alberto,I09,67.0,Veterano (≥65),121.5,0.393,0.38,0.355,0.905,1185429
+I09_Miguel Jara,Miguel Jara,I09,50.0,Senior (50-64),144.0,0.344,0.352,0.348,1.01,1693714
+I09_Pamela Quiroz,Pamela Quiroz,I09,43.0,Medio (35-49),149.4,0.342,0.383,0.389,1.136,1679391
+I09_Patricio Millao,Patricio Millao,I09,59.0,Senior (50-64),130.3,0.46,0.34,0.383,0.832,1438798
+I09_Sandra Toledo,Sandra Toledo,I09,58.0,Senior (50-64),106.7,0.35,0.347,0.373,1.066,1262267
+I10_Claudio Vasquez,Claudio Figueroa,I10,41.0,Medio (35-49),74.4,0.328,0.472,0.345,1.051,682119
+I10_P03,I10_P03,I10,,Desconocido,147.6,0.371,0.366,0.366,0.986,992842
+I10_P05,I10_P05,I10,,Desconocido,135.4,0.431,0.411,0.368,0.854,692669
+I10_P06,I10_P06,I10,,Desconocido,166.4,0.35,0.383,0.391,1.118,1913915
+I10_P07,I10_P07,I10,,Desconocido,158.4,0.342,0.338,0.354,1.035,1637452
+I10_P08,I10_P08,I10,,Desconocido,159.0,0.41,0.384,0.403,0.982,1527777
+I10_P09,I10_P09,I10,,Desconocido,85.6,0.454,0.459,0.377,0.83,785301
+I10_P10,I10_P10,I10,,Desconocido,152.8,0.397,0.388,0.369,0.93,1703265
+I10_P11,I10_P11,I10,,Desconocido,153.4,0.341,0.395,0.411,1.207,899731
+I10_P12,I10_P12,I10,,Desconocido,165.0,0.368,0.35,0.362,0.985,1416655
+I10_P13,I10_P13,I10,,Desconocido,172.1,0.37,0.378,0.376,1.015,1584014
+I10_P14,I10_P14,I10,,Desconocido,167.7,0.347,0.374,0.36,1.039,1898150
+I10_P15,I10_P15,I10,,Desconocido,92.4,0.344,0.394,0.36,1.046,965826
+I10_P16,I10_P16,I10,,Desconocido,139.3,0.47,0.412,0.394,0.838,847561
+I10_P17,I10_P17,I10,,Desconocido,128.8,0.339,0.383,0.426,1.257,957315
+I10_P18,I10_P18,I10,,Desconocido,112.8,0.349,0.294,0.266,0.761,1161847
+I10_P19,I10_P19,I10,,Desconocido,162.5,0.406,0.409,0.375,0.925,1472401
+I10_P20,I10_P20,I10,,Desconocido,133.2,0.407,0.407,0.428,1.052,1220741

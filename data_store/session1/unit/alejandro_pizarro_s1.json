@@ -1,0 +1,21 @@
+{
+  "conductor": "Alejandro Pizarro",
+  "terminal": "I10",
+  "driver_id": "I10-13",
+  "demographics": {
+    "age": "45",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 4.4538,
+    "peak": 7.2752,
+    "volatilidad": 1.0677,
+    "amplitud": 5.4641
+  },
+  "metrics_performance": {
+    "latencia_media_s": 8.0386,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 5.4266,
+    "sal_avg_ms": 6032.8
+  }
+}

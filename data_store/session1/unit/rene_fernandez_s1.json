@@ -1,0 +1,21 @@
+{
+  "conductor": "Rene Fernandez",
+  "terminal": "I10",
+  "driver_id": "I10-16",
+  "demographics": {
+    "age": "56",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 1.1746,
+    "peak": 2.8007,
+    "volatilidad": 0.3838,
+    "amplitud": 2.0834
+  },
+  "metrics_performance": {
+    "latencia_media_s": 15.0666,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 9.5747,
+    "sal_avg_ms": 4501.3
+  }
+}

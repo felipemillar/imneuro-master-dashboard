@@ -1,0 +1,21 @@
+{
+  "conductor": "Cindy Lopez",
+  "terminal": "I09",
+  "driver_id": "I09-01",
+  "demographics": {
+    "age": "38",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 0.7119,
+    "peak": 1.4177,
+    "volatilidad": 0.1792,
+    "amplitud": 0.881
+  },
+  "metrics_performance": {
+    "latencia_media_s": 8.0755,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 3.8216,
+    "sal_avg_ms": 5519.4
+  }
+}

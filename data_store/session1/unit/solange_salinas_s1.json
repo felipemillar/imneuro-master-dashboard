@@ -1,0 +1,21 @@
+{
+  "conductor": "Solange Salinas",
+  "terminal": "I09",
+  "driver_id": "I09-08",
+  "demographics": {
+    "age": "37",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 10.3296,
+    "peak": 15.8655,
+    "volatilidad": 2.4171,
+    "amplitud": 11.602
+  },
+  "metrics_performance": {
+    "latencia_media_s": 8.655,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 5.9134,
+    "sal_avg_ms": 5751.9
+  }
+}

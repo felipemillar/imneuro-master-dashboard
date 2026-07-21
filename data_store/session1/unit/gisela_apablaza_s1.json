@@ -1,0 +1,21 @@
+{
+  "conductor": "Gisela Apablaza",
+  "terminal": "I09",
+  "driver_id": "I09-11",
+  "demographics": {
+    "age": "38",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 1.0068,
+    "peak": 2.6291,
+    "volatilidad": 0.3256,
+    "amplitud": 1.8658
+  },
+  "metrics_performance": {
+    "latencia_media_s": 6.943,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 26.378,
+    "sal_avg_ms": 8469.5
+  }
+}

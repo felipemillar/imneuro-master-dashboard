@@ -1,0 +1,21 @@
+{
+  "conductor": "Jaime Vasquez",
+  "terminal": "I10",
+  "driver_id": "I10-03",
+  "demographics": {
+    "age": "39",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 13.7154,
+    "peak": 20.5472,
+    "volatilidad": 3.4676,
+    "amplitud": 15.419
+  },
+  "metrics_performance": {
+    "latencia_media_s": 15.5418,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 10.4024,
+    "sal_avg_ms": 4148.6667
+  }
+}

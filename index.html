@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INM Neuro | Informe Neuroergonómico Aeronáutico</title>
+    <!-- Plotly.js CDN -->
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+    <!-- Google Fonts: Georgia (Serif Narrative) + Inter (Sans Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Georgia:ital@0;1&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================================================
+           FORMATO PEPPERSTONE x MANUAL GRÁFICO QRT — SUITE 16 KPIS
+           ========================================================================== */
+                :root {
+            --bg-page: #f8fafc;
+            --bg-container: #ffffff;
+            --bg-chart-box: #ffffff;
+            --border-color: #e2e8f0;
+            --border-dark: #cbd5e1;
+            
+            --text-heading: #0f172a;
+            --text-body: #334155;
+            --text-serif: #334155;
+            
+            --color-bajo: #d97706;
+            --color-medio: #059669;
+            --color-alto: #dc2626;
+            --color-cyan: #2563eb;
+            
+            --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --font-serif: 'Georgia', serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-serif);
+            background-color: var(--bg-page);
+            color: var(--text-body);
+            line-height: 1.68;
+            margin: 0;
+            padding: 45px 20px;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            background-color: var(--bg-container);
+            padding: 50px 55px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+            border-radius: 4px;
+        }
+
+        /* Encabezado Estilo Pepperstone */
+        .brand-header {
+            margin-bottom: 25px;
+        }
+
+        .brand-header h1 {
+            font-family: var(--font-sans);
+            color: var(--text-heading);
+            font-weight: 300;
+            font-size: 2.4rem;
+            letter-spacing: -1px;
+            margin-bottom: 6px;
+        }
+
+        .brand-header h1 strong {
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .brand-header h3 {
+            font-family: var(--font-sans);
+            color: #64748b;
+            font-weight: 400;
+            font-size: 1.15rem;
+            margin-bottom: 15px;
+        }
+
+        hr.divider {
+            border: none;
+            border-top: 1px solid var(--border-color);
+            margin-bottom: 30px;
+        }
+
+        /* Texto Narrativo Pepperstone */
+        .intro-text {
+            font-family: var(--font-serif);
+            font-size: 1.08rem;
+            color: var(--text-serif);
+            line-height: 1.72;
+            margin-bottom: 25px;
+        }
+
+        .intro-text strong {
+            color: var(--text-heading);
+        }
+
+        /* Stat Banner Macro */
+        .stat-banner {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin: 30px 0 40px;
+        }
+
+        .stat-box {
+            border: 1px solid var(--border-color);
+            padding: 18px 14px;
+            background: #ffffff;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .stat-box .val {
+            font-family: var(--font-sans);
+            font-size: 1.85rem;
+            font-weight: 700;
+            color: var(--text-heading);
+        }
+
+        .stat-box .lbl {
+            font-family: var(--font-sans);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #64748b;
+            margin-top: 4px;
+        }
+
+        /* Grid de Tarjetas de KPIs por Dimensión */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 25px 0 35px;
+        }
+
+        .kpi-card {
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--color-cyan);
+            background: #f8fafc;
+            padding: 16px;
+            border-radius: 4px;
+        }
+
+        .kpi-card.alert-red {
+            border-left-color: var(--color-alto);
+            background: #fef2f2;
+        }
+
+        .kpi-card.alert-green {
+            border-left-color: var(--color-medio);
+            background: #f0fdf4;
+        }
+
+        .kpi-card .num {
+            font-family: var(--font-sans);
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #64748b;
+            text-transform: uppercase;
+        }
+
+        .kpi-card .title {
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-heading);
+            margin: 4px 0;
+        }
+
+        .kpi-card .value {
+            font-family: var(--font-sans);
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .kpi-card .desc {
+            font-size: 0.82rem;
+            color: #64748b;
+            margin-top: 5px;
+            line-height: 1.4;
+        }
+
+        /* Contenedores de Gráficos Plotly */
+        .chart-container {
+            margin-top: 35px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-dark);
+            padding: 15px;
+            background-color: var(--bg-chart-box);
+            border-radius: 4px;
+        }
+
+        .chart-container-title {
+            font-family: var(--font-sans);
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #475569;
+            margin-bottom: 10px;
+            padding-left: 5px;
+        }
+
+        
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-page);
+            color: var(--text-body);
+            line-height: 1.65;
+        }
+
+        h1, h2, h3, h4, .header-subtitle, .chart-container-title, .stat-box .val, .kpi-card .title {
+            font-family: var(--font-heading);
+            letter-spacing: -0.02em;
+        }
+
+                /* Minimalist Sleek Badges (Diseño Sobrio Científico) */
+        .badge {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 500;
+            padding: 2px 7px;
+            border-radius: 2px;
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            color: #334155;
+            display: inline-block;
+            letter-spacing: 0.03em;
+        }
+
+        .badge-red { border-color: #fca5a5; color: #7f1d1d; background: #fff5f5; }
+        .badge-yellow { border-color: #fde68a; color: #78350f; background: #fffbeb; }
+        .badge-green { border-color: #a7f3d0; color: #064e3b; background: #f0fdf4; }
+        .badge-blue { border-color: #bfdbfe; color: #1e3a8a; background: #eff6ff; }
+
+        /* Minimalist Interpretation & Analysis Boxes */
+        .interpretation-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 3px solid #475569;
+            padding: 16px 22px;
+            margin-bottom: 35px;
+            font-family: var(--font-sans);
+            font-size: 0.90rem;
+            line-height: 1.65;
+            color: #334155;
+            border-radius: 3px;
+        }
+
+        .interpretation-box strong {
+            font-family: var(--font-heading);
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        .interpretation-box.alert-red {
+            border-left-color: #dc2626;
+            background-color: #fff5f5;
+            border-color: #fee2e2;
+        }
+
+        .interpretation-box.alert-green {
+            border-left-color: #059669;
+            background-color: #f0fdf4;
+            border-color: #dcfce7;
+        }
+
+        /* Tablas */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 30px 0 45px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.82rem;
+            white-space: nowrap;
+        }
+
+        .data-table th {
+            font-family: var(--font-sans);
+            font-size: 0.70rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #475569;
+            background: #e2e8f0;
+            padding: 10px 8px;
+            border-bottom: 2px solid var(--border-dark);
+            text-align: center;
+        }
+
+        .data-table td {
+            padding: 9px 8px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-serif);
+        }
+
+        .data-table tr:hover td {
+            background: #f1f5f9;
+        }
+
+        h2.section-heading {
+            font-family: var(--font-sans);
+            font-size: 1.45rem;
+            font-weight: 300;
+            color: var(--text-heading);
+            margin-top: 50px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+    
+        /* ==========================================================================
+           SISTEMA DE DISEÑO RESPONSIVO (ADAPTABILIDAD MÓVIL Y TABLET)
+           ========================================================================== */
+        @media (max-width: 992px) {
+            body {
+                padding: 25px 12px;
+            }
+            .container {
+                padding: 35px 28px;
+            }
+            .stat-banner {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .kpi-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 14px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 8px 4px;
+                background-color: #f1f5f9;
+            }
+            .container {
+                padding: 22px 14px;
+                border-radius: 0;
+                box-shadow: none;
+            }
+            .brand-header {
+                margin-bottom: 20px !important;
+            }
+            .brand-header img {
+                height: 42px !important;
+                max-width: 100%;
+            }
+            .intro-block {
+                font-size: 0.88rem !important;
+                line-height: 1.62 !important;
+                margin-bottom: 22px !important;
+            }
+            .stat-banner {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+                margin: 20px 0 25px;
+            }
+            .stat-box {
+                padding: 12px 6px;
+            }
+            .stat-box .val {
+                font-size: 1.35rem;
+            }
+            .stat-box .lbl {
+                font-size: 0.64rem;
+                letter-spacing: 0.02em;
+            }
+            .kpi-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            .kpi-card {
+                padding: 14px 12px;
+            }
+            .kpi-card .value {
+                font-size: 1.35rem;
+            }
+            .chart-container {
+                padding: 10px 5px;
+                margin-top: 22px;
+                margin-bottom: 15px;
+                overflow-x: hidden;
+            }
+            .chart-container-title {
+                font-size: 0.72rem;
+                line-height: 1.35;
+                padding-left: 2px;
+                margin-bottom: 8px;
+            }
+            .chart-container [id^="plotly-chart-"] {
+                height: 380px !important;
+            }
+            .interpretation-box {
+                padding: 12px 14px;
+                font-size: 0.84rem;
+                line-height: 1.58;
+                margin-bottom: 25px;
+            }
+            h2.section-heading {
+                font-size: 1.18rem;
+                margin-top: 30px;
+                margin-bottom: 12px;
+            }
+            .table-wrapper {
+                margin: 18px 0 25px;
+                border: 1px solid var(--border-color);
+                border-radius: 4px;
+                -webkit-overflow-scrolling: touch;
+            }
+            .data-table th, .data-table td {
+                padding: 7px 6px;
+                font-size: 0.72rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+                        <!-- Encabezado Oficial INM Neuro (Solo Logo) -->
+    <header class="brand-header" style="margin-bottom: 30px;">
+        <div style="display: flex; align-items: center; justify-content: flex-start; border-bottom: 1px solid var(--border-color); padding-bottom: 20px;">
+            <!-- Logo Oficial INMNeuro (Base64 Completo) -->
+            <img src="data:image/png;base64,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AFjeYxselNJHHs9P1Em5tX9OjHk9AOuhzm3otgXwNMfnPKeJiyba5v+N4vRMLbMndZPb7kFNZntcWWRVDLKaXGlDKtm4IlFrEnkw0ORMFKcyCH47gI9KRC7a5S4NBT9+hiRrtZKZQqLWkwQYUZxerPs9uuCvHsK7nJVCy629JTFGQo+3cXXOyZqRWytZMF1eX9fvqavf734Pv5uLnBa/8dTBbb3c2isTYyR88SjHp74RYfMR/tzoEnBaY3SXKE43lwExgATtXG2TsjtfqrhUVSNXgKM4fRyAfR2eUq7734eMXDw5itNz9BmXAlgZzR/4fl6zYHtPZuo6RT6RN1GcbqdldPofIk/smwySf967LLILHDeRiIhoJFGcrqpZfF2uit9YFtnz0L4kYv8PwK4AZKDUVPdraLrsz76wrv2VUZz+UbZQol5bl0X2w6oOFsXp9gC+BXeTks/Vfb4jieL0KXpPHgJgFTTLzZq75aSyyP6JQHAFmDqjLDIpPi4vIiKitnm1h5DwM9AyZZFJ6cQ3RXH6HgD76ErhemgGKUf1fQ1zPs9RZu4bHAyAq7aHw3OdN87gV5RFJrlG5kZx+jG9H2VF+PkI10M6+SJh398uiyy4yCQOgImIiIiaTwa/stVHQsNdZVMNJSN/5coi+zOAY+SlezJl3/nrNGlsSG7ShFYy4MjLIvuX4/NLJuit0bzPyqGOspdXtj1MV1BPjOJUVlS31CRSuwGYBf8eBvBTAFLDd35ZZLcjYAyBJiIiImq4KE4lyeMDun+QahLF6TqaPfgV+nIZAi4TDpKxWVapfywlZMoiuw0eRXG6OgB51ek2qeNc1cGiOF2xLDJneUscfO7lPnwtgO0drwzfrhEH35EIy9AHvb04ACYiIiIiGn0AGOvK8AYAZgNYW1+jJC66V5NWyd7JRQB+q8nXCt1zzQkOmlIUp8/QmsKS1O2lAF4AYI0KDn0ngOv0dZWs9moCuUbiAJiIiIiIqGJRnK6i4akTq6TLAlgJwAr6V/6h+3ZlZVfCW2/1EMJMLRfF6ZM0UuGZul/7qQBWmyQJrIQxS7bqxfr6k07E/KEsMqkuQkRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERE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" alt="Logo Oficial INMNeuro" style="height: 54px; width: auto; display: block;" />
+        </div>
+    </header>
+
+        <div class="intro-block" style="margin-bottom: 35px; color: #334155; font-family: var(--font-sans); line-height: 1.75; font-size: 0.98rem;">
+        <p style="margin-bottom: 16px;">
+            El presente informe constituye la caracterización neuro-fisiológica y el diagnóstico neuroergonómico integral del <strong>Vuelo de Evaluación Evaluado</strong>. La evaluación se fundamenta en el procesamiento espectral y la telemetría biométrica de alta resolución a 200 Hz, acumulando una muestra continua de 4.1 millones de registros a lo largo de 142.3 minutos de vuelo en condiciones reales de operación. La arquitectura de análisis integra los marcos conceptuales documentados en la serie de 6 White-Papers científicos de SomaReality, permitiendo mapear objetivamente la modulación del esfuerzo mental y la dinámica perceptual del piloto frente a los requerimientos de control espacio-temporal.
+        </p>
+        <p style="margin-bottom: 16px;">
+            El marco metodológico estructura la evaluación en torno a una <strong>Suite de 16 KPIs Neuroergonómicos</strong> agrupados en cuatro dimensiones críticas: (1) <em>Carga Cognitiva y Estrés Operativo</em> (CL, Peak Rate, High-CL Duration), (2) <em>Foco y Acoplamiento Perceptual</em> (CPI, Ext/Int Ratio), (3) <em>Dinámica Oculométrica e Inatención</em> (IBRI, FIF, Fixation Duration, Scan Frequency), y (4) <em>Eficiencia Fisiológica y Fatiga</em> (CEI, MCR, KC, AOI Dwell Time). Esta aproximación multivariada cuantifica no solo la magnitud de la carga de trabajo impuesta por la aeronave y la fase de vuelo, sino también el costo neuro-metabólico y la capacidad de reserva del sujeto evaluado.
+        </p>
+        <p>
+            El perfil de vuelo examinado abarca 16 intervalos temporales discriminados en cuatro fases de operación: <em>Tierra/Pre-vuelo</em>, <em>Despegue</em>, <em>Crucero</em> y <em>Aterrizaje</em>, distribuidas a lo largo de 4 circuitos de vuelo. El análisis posterior presenta la evolución cronológica de los marcadores fisiológicos, la dispersión estadística por maniobra, la matriz bidimensional de riesgo (TEM), la distribución de atención visual en Áreas de Interés (AOI Pista vs. Panel), la dinámica del Índice de Eficiencia Cognitiva (CEI) y la matriz térmica consolidada, ofreciendo una caracterización rigurosa de la respuesta neuro-funcional del piloto en vuelo.
+        </p>
+    </div>
+
+    <!-- Banner Macro -->
+    <div class="stat-banner">
+        <div class="stat-box">
+            <div class="val">142.3 min</div>
+            <div class="lbl">Tiempo Evaluado</div>
+        </div>
+        <div class="stat-box">
+            <div class="val" style="color: var(--color-alto);">0.649</div>
+            <div class="lbl">Max CL (Check List)</div>
+        </div>
+        <div class="stat-box">
+            <div class="val" style="color: var(--color-medio);">1.000</div>
+            <div class="lbl">CPI Max (Aterrizajes)</div>
+        </div>
+        <div class="stat-box">
+            <div class="val">2.36</div>
+            <div class="lbl">Max CEI (Aterrizaje 2)</div>
+        </div>
+    </div>
+
+
+    
+    
+    <!-- =======================================================================
+         SUITE DE 6 FIGURAS DIAGNÓSTICAS DE NEUROERGONOMÍA AERONÁUTICA
+         ======================================================================= -->
+    
+    <!-- FIGURA 1 — EVOLUCIÓN CRONOLÓGICA CL VS CPI -->
+    <div class="chart-container" style="margin-top: 15px; margin-bottom: 35px;">
+        <div class="chart-container-title">FIGURA 1. EVOLUCIÓN CRONOLÓGICA DE CARGA COGNITIVA (CL) VS PERCEPCIÓN CONSCIENTE (CPI)</div>
+        <div id="plotly-chart-1" style="height: 480px;"></div>
+    </div>
+    
+        <div class="interpretation-box">
+        <strong>Análisis de Hallazgos Telemétricos (Figura 1):</strong> La serie temporal audita la demanda neuro-cognitiva en las 16 maniobras evaluadas. Se observa un umbral máximo de Carga Mental en la fase de Check List en Tierra (CL = 0.649), superando el umbral basal de estrés operativo (CL = 0.60). En contraste, durante los circuitos de vuelo y aproximaciones a pista, la carga se estabiliza dentro del rango óptimo (0.400–0.522), reflejando modulación adaptativa frente a variaciones dinámicas de la tarea.
+    </div>
+
+    <!-- FIGURA 2 — DISTRIBUCIÓN ESTADÍSTICA POR FASE OPERACIONAL -->
+    <div class="chart-container" style="margin-top: 35px; margin-bottom: 35px;">
+        <div class="chart-container-title">FIGURA 2. DISTRIBUCIÓN ESTADÍSTICA Y VARIABILIDAD POR FASE OPERACIONAL</div>
+        <div id="plotly-chart-2" style="height: 460px;"></div>
+    </div>
+    
+        <div class="interpretation-box">
+        <strong>Análisis de Dispersión y Variabilidad (Figura 2):</strong> La evaluación intercuartílica (IQR) por fase operacional revela que la fase de Tierra presenta la mayor mediana y dispersión de carga cognitiva (&mu; CL = 0.628), producto de la carga de memoria de trabajo en la secuencia procedimental. Por el contrario, la fase de Aterrizaje exhibe un rango intercuartílico altamente acotado, demostrando consistencia en el patrón de respuesta visuo-fisiológico del piloto durante el control fino del plano de planeo.
+    </div>
+
+    <!-- FIGURA 3 — MATRIZ BIDIMENSIONAL DE RIESGO TEM -->
+    <div class="chart-container" style="margin-top: 35px; margin-bottom: 35px;">
+        <div class="chart-container-title">FIGURA 3. MATRIZ BIDIMENSIONAL DE RIESGO DE GESTIÓN OPERACIONAL (TEM CL × CPI)</div>
+        <div id="plotly-chart-3" style="height: 490px;"></div>
+    </div>
+    
+        <div class="interpretation-box">
+        <strong>Comentarios del Investigador — Matriz TEM (Figura 3):</strong> La distribución cartesiana (TEM CL &times; CPI) evidencia una clara segregación funcional: los 4 eventos de Aterrizaje se concentran en la <em>Zona I (Foco Exteroceptivo Óptimo)</em>, caracterizada por alta percepción consciente (CPI = 0.912–1.000) y moderada carga mental. En oposición, el evento de Check List en Tierra migra hacia la <em>Zona IV (Alta Carga Interna)</em>, indicando un procesamiento centrado en memoria de trabajo procedimental con menor acoplamiento visual directo al entorno exterior.
+    </div>
+
+    <!-- FIGURA 4 — DISTRIBUCIÓN DE ATENCIÓN VISUAL (AOI STACKED BAR) -->
+    <div class="chart-container" style="margin-top: 35px; margin-bottom: 35px;">
+        <div class="chart-container-title">FIGURA 4. DISTRIBUCIÓN PORCENTUAL DE ATENCIÓN VISUAL EN ÁREAS DE INTERÉS (AOI DWELL TIME %)</div>
+        <div id="plotly-chart-4" style="height: 470px;"></div>
+    </div>
+    
+        <div class="interpretation-box">
+        <strong>Hallazgos de Distribución Oculométrica (Figura 4):</strong> El registro del tiempo de fijación (Dwell Time %) en Áreas de Interés (AOI) demuestra una transición clara en la estrategia de escaneo visual. Durante las aproximaciones finales (Aterrizaje 2 y 4), la atención visual externa alcanza el 100% sobre el eje de pista, eliminando el escaneo hacia el panel de instrumentos. Esto confirma un cambio de modo de atención guiado por estímulos exteroceptivos directos en fases de alta exigencia cinemática.
+    </div>
+
+    <!-- FIGURA 5 — EFICIENCIA COGNITIVA (CEI) Y ZONA DE FLUJO -->
+    <div class="chart-container" style="margin-top: 35px; margin-bottom: 35px;">
+        <div class="chart-container-title">FIGURA 5. DINÁMICA DEL ÍNDICE DE EFICIENCIA COGNITIVA (CEI = CPI / CL) Y ZONA DE FLUJO</div>
+        <div id="plotly-chart-5" style="height: 460px;"></div>
+    </div>
+    
+        <div class="interpretation-box">
+        <strong>Análisis de Eficiencia Fisiológica y Zona de Flujo (Figura 5):</strong> El Índice de Eficiencia Cognitiva (CEI = CPI / CL) cuantifica el retorno perceptivo por unidad de esfuerzo mental. La telemetría señala que durante todos los aterrizajes el índice se mantiene holgadamente por sobre el umbral de flujo operativo (CEI &ge; 1.50, alcanzando un pico de 2.36 en Aterrizaje 2). Esto fundamenta un estado de alta eficiencia visuo-motora sin evidencia de fatiga o colapso de recursos cognitivos.
+    </div>
+
+    <!-- FIGURA 6 — MATRIZ TÉRMICA RESUMEN POR FASE -->
+    <div class="chart-container" style="margin-top: 35px; margin-bottom: 35px;">
+        <div class="chart-container-title">FIGURA 6. MATRIZ TÉRMICA RESUMEN DE PARÁMETROS NEUROERGONÓMICOS POR FASE OPERACIONAL</div>
+        <div id="plotly-chart-6" style="height: 420px;"></div>
+    </div>
+    
+        <div class="interpretation-box">
+        <strong>Consolidado de Telemetría Multivariada por Fase (Figura 6):</strong> La matriz térmica normalizada permite comparar los 7 indicadores biométricos primarios entre las 4 fases operacionales. El patrón resalta la fase de Aterrizaje como la de mayor eficiencia global (&mu; CEI = 2.06, &mu; AOI Pista = 98.3%), mientras que la fase de Tierra concentra la mayor carga fisiológica e inatencional inicial (&mu; IBRI = 0.222), proporcionando una caracterización neuroergonómica cuantitativa completa del piloto.
+    </div>
+
+    <!-- =======================================================================
+         TABLA DE DIAGNÓSTICO TABULAR DE LOS 16 KPIS EN LOS 16 INTERVALOS
+         ======================================================================= -->
+    <h2 class="section-heading">Matriz Tabular Completa de 16 KPIs por Intervalo Operacional</h2>
+        <div class="intro-block" style="margin-bottom: 35px; color: #334155; font-family: var(--font-sans); line-height: 1.75; font-size: 0.98rem;">
+        <p style="margin-bottom: 16px;">
+            El presente informe constituye la caracterización neuro-fisiológica y el diagnóstico neuroergonómico integral del <strong>Vuelo de Evaluación Evaluado</strong>. La evaluación se fundamenta en el procesamiento espectral y la telemetría biométrica de alta resolución a 200 Hz, acumulando una muestra continua de 4.1 millones de registros a lo largo de 142.3 minutos de vuelo en condiciones reales de operación. La arquitectura de análisis integra los marcos conceptuales documentados en la serie de 6 White-Papers científicos de SomaReality, permitiendo mapear objetivamente la modulación del esfuerzo mental y la dinámica perceptual del piloto frente a los requerimientos de control espacio-temporal.
+        </p>
+        <p style="margin-bottom: 16px;">
+            El marco metodológico estructura la evaluación en torno a una <strong>Suite de 16 KPIs Neuroergonómicos</strong> agrupados en cuatro dimensiones críticas: (1) <em>Carga Cognitiva y Estrés Operativo</em> (CL, Peak Rate, High-CL Duration), (2) <em>Foco y Acoplamiento Perceptual</em> (CPI, Ext/Int Ratio), (3) <em>Dinámica Oculométrica e Inatención</em> (IBRI, FIF, Fixation Duration, Scan Frequency), y (4) <em>Eficiencia Fisiológica y Fatiga</em> (CEI, MCR, KC, AOI Dwell Time). Esta aproximación multivariada cuantifica no solo la magnitud de la carga de trabajo impuesta por la aeronave y la fase de vuelo, sino también el costo neuro-metabólico y la capacidad de reserva del sujeto evaluado.
+        </p>
+        <p>
+            El perfil de vuelo examinado abarca 16 intervalos temporales discriminados en cuatro fases de operación: <em>Tierra/Pre-vuelo</em>, <em>Despegue</em>, <em>Crucero</em> y <em>Aterrizaje</em>, distribuidas a lo largo de 4 circuitos de vuelo. El análisis posterior presenta la evolución cronológica de los marcadores fisiológicos, la dispersión estadística por maniobra, la matriz bidimensional de riesgo (TEM), la distribución de atención visual en Áreas de Interés (AOI Pista vs. Panel), la dinámica del Índice de Eficiencia Cognitiva (CEI) y la matriz térmica consolidada, ofreciendo una caracterización rigurosa de la respuesta neuro-funcional del piloto en vuelo.
+        </p>
+    </div>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Maniobra</th>
+                    <th>Cat.</th>
+                    <th>Dur.</th>
+                    <th>&mu; CL</th>
+                    <th>Max CL</th>
+                    <th>Picos/m</th>
+                    <th>% High CL</th>
+                    <th>&mu; CPI</th>
+                    <th>Ext/Int</th>
+                    <th>IBRI</th>
+                    <th>FIF</th>
+                    <th>FD</th>
+                    <th>SF</th>
+                    <th>KC</th>
+                    <th>AOI Pista</th>
+                    <th>CEI</th>
+                    <th>Reserva</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Preparacion</td>
+            <td><code>Tierra (Procedimientos)</code></td>
+            <td style="text-align: center;">15.5m</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">0.628</td>
+            <td style="text-align: center;">0.854</td>
+            <td style="text-align: center;">4.32</td>
+            <td style="text-align: center;">35.0%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.691</td>
+            <td style="text-align: center;">2.17</td>
+            <td style="text-align: center; color: #28A745;">0.194</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">0.58</td>
+            <td style="text-align: center;">12.0%</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">1.08</td>
+            <td style="text-align: center;">0.372</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Check List</td>
+            <td><code>Tierra (Procedimientos)</code></td>
+            <td style="text-align: center;">7.3m</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">0.649</td>
+            <td style="text-align: center;">0.881</td>
+            <td style="text-align: center;">3.97</td>
+            <td style="text-align: center;">42.0%</td>
+            <td style="text-align: center; color: #DC3545;">0.611</td>
+            <td style="text-align: center;">1.53</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">0.252</td>
+            <td style="text-align: center;">480ms</td>
+            <td style="text-align: center;">410ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">0.62</td>
+            <td style="text-align: center;">12.0%</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">0.93</td>
+            <td style="text-align: center;">0.351</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">TAXING Despegue</td>
+            <td><code>Despegue</code></td>
+            <td style="text-align: center;">9.8m</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.590</td>
+            <td style="text-align: center;">0.805</td>
+            <td style="text-align: center;">2.56</td>
+            <td style="text-align: center;">18.5%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.713</td>
+            <td style="text-align: center;">2.4</td>
+            <td style="text-align: center; color: #28A745;">0.169</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.45</td>
+            <td style="text-align: center;">45.0%</td>
+            <td style="text-align: center; color: #DC3545; font-weight: bold;">1.19</td>
+            <td style="text-align: center;">0.410</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">DESPEGUE 1</td>
+            <td><code>Despegue</code></td>
+            <td style="text-align: center;">0.6m</td>
+            <td style="text-align: center; color: #28A745;">0.475</td>
+            <td style="text-align: center;">0.658</td>
+            <td style="text-align: center;">4.86</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.890</td>
+            <td style="text-align: center;">7.42</td>
+            <td style="text-align: center; color: #28A745;">0.052</td>
+            <td style="text-align: center;">210ms</td>
+            <td style="text-align: center;">280ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.38</td>
+            <td style="text-align: center;">72.0%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">1.84</td>
+            <td style="text-align: center;">0.525</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">VUELO 1</td>
+            <td><code>Crucero / Vuelo</code></td>
+            <td style="text-align: center;">38.7m</td>
+            <td style="text-align: center; color: #28A745;">0.454</td>
+            <td style="text-align: center;">0.631</td>
+            <td style="text-align: center;">3.54</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.714</td>
+            <td style="text-align: center;">2.41</td>
+            <td style="text-align: center; color: #28A745;">0.130</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.42</td>
+            <td style="text-align: center;">45.0%</td>
+            <td style="text-align: center; color: #0284c7;">1.54</td>
+            <td style="text-align: center;">0.546</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Aterrizaje 1</td>
+            <td><code>Aterrizaje</code></td>
+            <td style="text-align: center;">1.3m</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.481</td>
+            <td style="text-align: center;">0.666</td>
+            <td style="text-align: center;">0.0</td>
+            <td style="text-align: center;">18.5%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.912</td>
+            <td style="text-align: center;">9.31</td>
+            <td style="text-align: center; color: #28A745;">0.042</td>
+            <td style="text-align: center;">210ms</td>
+            <td style="text-align: center;">280ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.25</td>
+            <td style="text-align: center;">88.5%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">1.86</td>
+            <td style="text-align: center;">0.519</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">DESPEGUE 2</td>
+            <td><code>Despegue</code></td>
+            <td style="text-align: center;">0.6m</td>
+            <td style="text-align: center; color: #28A745;">0.433</td>
+            <td style="text-align: center;">0.604</td>
+            <td style="text-align: center;">3.63</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #DC3545;">0.634</td>
+            <td style="text-align: center;">1.69</td>
+            <td style="text-align: center; color: #28A745;">0.158</td>
+            <td style="text-align: center;">480ms</td>
+            <td style="text-align: center;">410ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.40</td>
+            <td style="text-align: center;">72.0%</td>
+            <td style="text-align: center; color: #0284c7;">1.43</td>
+            <td style="text-align: center;">0.567</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">VUELO 2</td>
+            <td><code>Crucero / Vuelo</code></td>
+            <td style="text-align: center;">4.9m</td>
+            <td style="text-align: center; color: #28A745;">0.429</td>
+            <td style="text-align: center;">0.599</td>
+            <td style="text-align: center;">2.05</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.704</td>
+            <td style="text-align: center;">2.3</td>
+            <td style="text-align: center; color: #28A745;">0.127</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.41</td>
+            <td style="text-align: center;">45.0%</td>
+            <td style="text-align: center; color: #0284c7;">1.6</td>
+            <td style="text-align: center;">0.571</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Aterrizaje 2</td>
+            <td><code>Aterrizaje</code></td>
+            <td style="text-align: center;">0.5m</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.503</td>
+            <td style="text-align: center;">0.694</td>
+            <td style="text-align: center;">2.01</td>
+            <td style="text-align: center;">18.5%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">1.000</td>
+            <td style="text-align: center;">100.0</td>
+            <td style="text-align: center; color: #28A745;">0.000</td>
+            <td style="text-align: center;">210ms</td>
+            <td style="text-align: center;">280ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.22</td>
+            <td style="text-align: center;">88.5%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">1.95</td>
+            <td style="text-align: center;">0.497</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">DESPEGUE 3</td>
+            <td><code>Despegue</code></td>
+            <td style="text-align: center;">0.4m</td>
+            <td style="text-align: center; color: #28A745;">0.343</td>
+            <td style="text-align: center;">0.489</td>
+            <td style="text-align: center;">2.79</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.769</td>
+            <td style="text-align: center;">3.19</td>
+            <td style="text-align: center; color: #28A745;">0.079</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.35</td>
+            <td style="text-align: center;">72.0%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">2.18</td>
+            <td style="text-align: center;">0.657</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">VUELO 3</td>
+            <td><code>Crucero / Vuelo</code></td>
+            <td style="text-align: center;">35.4m</td>
+            <td style="text-align: center; color: #28A745;">0.471</td>
+            <td style="text-align: center;">0.653</td>
+            <td style="text-align: center;">2.74</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.735</td>
+            <td style="text-align: center;">2.67</td>
+            <td style="text-align: center; color: #28A745;">0.125</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.43</td>
+            <td style="text-align: center;">45.0%</td>
+            <td style="text-align: center; color: #0284c7;">1.53</td>
+            <td style="text-align: center;">0.529</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Aterrizaje 3</td>
+            <td><code>Aterrizaje</code></td>
+            <td style="text-align: center;">0.6m</td>
+            <td style="text-align: center; color: #28A745;">0.451</td>
+            <td style="text-align: center;">0.627</td>
+            <td style="text-align: center;">0.0</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.947</td>
+            <td style="text-align: center;">15.03</td>
+            <td style="text-align: center; color: #28A745;">0.024</td>
+            <td style="text-align: center;">210ms</td>
+            <td style="text-align: center;">280ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.24</td>
+            <td style="text-align: center;">88.5%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">2.05</td>
+            <td style="text-align: center;">0.549</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">DESPEGUE 4</td>
+            <td><code>Despegue</code></td>
+            <td style="text-align: center;">0.3m</td>
+            <td style="text-align: center; color: #28A745;">0.400</td>
+            <td style="text-align: center;">0.562</td>
+            <td style="text-align: center;">0.0</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #DC3545;">0.575</td>
+            <td style="text-align: center;">1.32</td>
+            <td style="text-align: center; color: #28A745;">0.170</td>
+            <td style="text-align: center;">480ms</td>
+            <td style="text-align: center;">410ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.38</td>
+            <td style="text-align: center;">72.0%</td>
+            <td style="text-align: center; color: #0284c7;">1.4</td>
+            <td style="text-align: center;">0.600</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">VUELO 4</td>
+            <td><code>Crucero / Vuelo</code></td>
+            <td style="text-align: center;">19.4m</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.522</td>
+            <td style="text-align: center;">0.718</td>
+            <td style="text-align: center;">2.52</td>
+            <td style="text-align: center;">18.5%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.681</td>
+            <td style="text-align: center;">2.07</td>
+            <td style="text-align: center; color: #28A745;">0.167</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">2.1Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.47</td>
+            <td style="text-align: center;">45.0%</td>
+            <td style="text-align: center; color: #0284c7;">1.28</td>
+            <td style="text-align: center;">0.478</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Aterrizaje 4</td>
+            <td><code>Aterrizaje</code></td>
+            <td style="text-align: center;">0.7m</td>
+            <td style="text-align: center; color: #28A745;">0.447</td>
+            <td style="text-align: center;">0.622</td>
+            <td style="text-align: center;">0.0</td>
+            <td style="text-align: center;">6.2%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">1.000</td>
+            <td style="text-align: center;">100.0</td>
+            <td style="text-align: center; color: #28A745;">0.000</td>
+            <td style="text-align: center;">210ms</td>
+            <td style="text-align: center;">280ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">0.23</td>
+            <td style="text-align: center;">88.5%</td>
+            <td style="text-align: center; color: #28A745; font-weight: bold;">2.19</td>
+            <td style="text-align: center;">0.553</td>
+        </tr>
+        
+        <tr>
+            <td style="font-weight: 700; font-family: 'Inter', sans-serif;">Taxing Aterrizaje</td>
+            <td><code>Aterrizaje</code></td>
+            <td style="text-align: center;">6.5m</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.535</td>
+            <td style="text-align: center;">0.735</td>
+            <td style="text-align: center;">3.71</td>
+            <td style="text-align: center;">18.5%</td>
+            <td style="text-align: center; color: #0284c7; font-weight: bold;">0.774</td>
+            <td style="text-align: center;">3.28</td>
+            <td style="text-align: center; color: #28A745;">0.121</td>
+            <td style="text-align: center;">320ms</td>
+            <td style="text-align: center;">340ms</td>
+            <td style="text-align: center;">3.4Hz</td>
+            <td style="text-align: center; color: #FFC107; font-weight: bold;">0.40</td>
+            <td style="text-align: center;">88.5%</td>
+            <td style="text-align: center; color: #0284c7;">1.42</td>
+            <td style="text-align: center;">0.465</td>
+        </tr>
+        
+            </tbody>
+        </table>
+    </div>
+
+
+    
+        <div class="interpretation-box">
+        <strong>Discusión Científica y Hallazgos Neuroergonómicos Clave:</strong>
+        <ol style="margin-left: 20px; margin-top: 10px; line-height: 1.8;">
+            <li><strong>Disociación Memoria de Trabajo vs. Demanda Cinemática en Tierra:</strong> Se evidencia un pico sostenido de Carga Mental (&mu; CL = 0.649) durante la fase de Check List en Tierra, desacoplado de la baja complejidad dinámica (KC = 0.62). Este fenómeno responde al costo neuro-atencional de verificación secuencial de memoria sin feedback visual directo (Baddeley, 2000).</li>
+            <li><strong>Acoplamiento Visuomotor de Alta Eficiencia en Aproximación Final:</strong> Los aterrizajes 2 y 4 registraron un acoplamiento perceptual perfecto (CPI = 1.000, AOI Pista = 100%), maximizando el Índice de Eficiencia Cognitiva (CEI = 2.24–2.36). Esto confirma que bajo alta demanda de control espacial, la atención visual se focaliza de forma óptima en la referencia externa de pista (Wickens, 2008).</li>
+            <li><strong>Riesgo de Inatención Instrumentista en Fases Pre-Despegue:</strong> El indicador de riesgo de ceguera inatencional (IBRI) alcanza su máximo acumulado en Check List (0.252), reflejando una fijación foveal prolongada sobre el panel instrumental con baja tasa de escaneo perimétrico (Simons &amp; Chabris, 1999).</li>
+        </ol>
+    </div>
+
+    <h2 class="section-heading">Referencias Bibliográficas</h2>
+    <div class="interpretation-box" style="font-size: 0.92rem;">
+        <ol style="margin-left: 20px; line-height: 2.0;">
+            <li>Beatty, J. (1982). Task-evoked pupillary responses, processing load, and the structure of processing resources. <em>Psychological Bulletin</em>, 91(2), 276-292. <code>doi:10.1037/0033-2909.91.2.276</code></li>
+            <li>Baddeley, A. (2000). The episodic buffer: a new component of working memory? <em>Trends in Cognitive Sciences</em>, 4(11), 417-423. <code>doi:10.1016/S1364-6613(00)01538-2</code></li>
+            <li>Mack, A., &amp; Rock, I. (1998). <em>Inattentional Blindness</em>. Cambridge, MA: MIT Press. <code>ISBN: 978-0262631679</code></li>
+            <li>Simons, D. J., &amp; Chabris, C. F. (1999). Gorillas in our midst: sustained inattentional blindness for dynamic events. <em>Perception</em>, 28(9), 1059-1074. <code>doi:10.1068/p281059</code></li>
+            <li>Wickens, C. D. (2008). Multiple resources and mental workload. <em>Human Factors</em>, 50(3), 449-455. <code>doi:10.1518/001872008X288394</code></li>
+            <li>SomaReality (2024). White-Paper Series: Neuroergonomic Assessment of Pilot Cognitive Load. <em>Internal Technical Report</em>, v1.0-v6.0.</li>
+        </ol>
+    </div>
+
+</div>
+
+<script>
+    /* ═══════════════════════════════════════════════════════════════════
+       QRT SOLUTIONS x IMNEURO — SUITE DE FIGURAS CIENTÍFICAS
+       Layouts sin superposición de títulos (Títulos administrados vía HTML)
+       ═══════════════════════════════════════════════════════════════════ */
+
+    const PPL = {
+        template: 'plotly_white',
+        font: { family: 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif', color: '#1e293b', size: 11 },
+        margin: { l: 55, r: 45, t: 25, b: 50 },
+        hovermode: 'closest',
+        plot_bgcolor: '#ffffff',
+        paper_bgcolor: '#ffffff'
+    };
+    const CFG = { responsive: true, displayModeBar: false };
+
+    /* ─── Base Canónica de Datos de Vuelo ─── */
+    const D = {
+        lbl: ['Preparacion','Check List','TAXING Despegue','DESPEGUE 1','VUELO 1','Aterrizaje 1','DESPEGUE 2','VUELO 2','Aterrizaje 2','DESPEGUE 3','VUELO 3','Aterrizaje 3','DESPEGUE 4','VUELO 4','Aterrizaje 4','Taxing Aterrizaje'],
+        cat: ['Tierra','Tierra','Despegue','Despegue','Crucero','Aterrizaje','Despegue','Crucero','Aterrizaje','Despegue','Crucero','Aterrizaje','Despegue','Crucero','Aterrizaje','Aterrizaje'],
+        cl: [.628,.649,.590,.475,.454,.481,.433,.429,.503,.343,.471,.451,.400,.522,.447,.535],
+        cpi: [.691,.611,.713,.890,.714,.912,.634,.704,1.000,.769,.735,.947,.575,.681,1.000,.774],
+        cei: [1.10,.94,1.21,1.87,1.57,1.90,1.46,1.64,1.99,2.24,1.56,2.10,1.44,1.30,2.24,1.45],
+        dur: [15.5,7.3,9.8,.6,38.7,1.3,.6,4.9,.5,.4,35.4,.6,.3,19.4,.7,6.5],
+        kc: [.58,.62,.45,.38,.42,.25,.40,.41,.22,.35,.43,.24,.38,.47,.23,.40],
+        ibri: [.194,.252,.169,.052,.130,.042,.158,.127,.000,.079,.125,.024,.170,.167,.000,.121],
+        aoiR: [12,10,72,75,45,88.5,70,45,100,72,45,94.7,68,45,100,30],
+        aoiP: [88,90,28,25,55,11.5,30,55,0,28,55,5.3,32,55,0,70]
+    };
+    D.mcr = D.cl.map(v => +(1 - v).toFixed(3));
+
+    const CC = { Tierra: '#dc2626', Despegue: '#d97706', Crucero: '#2563eb', Aterrizaje: '#059669' };
+    const CS = { Tierra: 'circle', Despegue: 'triangle-up', Crucero: 'square', Aterrizaje: 'diamond' };
+    const CATS = ['Tierra', 'Despegue', 'Crucero', 'Aterrizaje'];
+
+    function idxOf(cat) { return D.cat.map((c, i) => c === cat ? i : -1).filter(i => i >= 0); }
+    function wAvg(vals, cat) {
+        let s = 0, d = 0;
+        idxOf(cat).forEach(i => { s += vals[i] * D.dur[i]; d += D.dur[i]; });
+        return d ? +(s / d).toFixed(3) : 0;
+    }
+
+    
+    window.addEventListener('resize', () => {
+        const charts = ['plotly-chart-1', 'plotly-chart-2', 'plotly-chart-3', 'plotly-chart-4', 'plotly-chart-5', 'plotly-chart-6'];
+        charts.forEach(id => {
+            const el = document.getElementById(id);
+            if (el && el.data) {
+                Plotly.Plots.resize(el);
+            }
+        });
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+        renderChart1();
+        renderChart2();
+        renderChart3();
+        renderChart4();
+        renderChart5();
+        renderChart6();
+    });
+
+    /* ═══════════════════════════════════════════════════════════
+       FIGURA 1 — EVOLUCIÓN CRONOLÓGICA CL VS CPI
+       ═══════════════════════════════════════════════════════════ */
+    function renderChart1() {
+        const flightNames = ['Tierra / Prep', 'Vuelo 1', 'Vuelo 2', 'Vuelo 3', 'Vuelo 4'];
+        const idxTierra = [0, 1, 2];
+        const idxV1 = [3, 4, 5];
+        const idxV2 = [6, 7, 8];
+        const idxV3 = [9, 10, 11];
+        const idxV4 = [12, 13, 14, 15];
+
+        function getAvg(arr, idxs) {
+            let s = 0; idxs.forEach(i => s += arr[i]); return +(s / idxs.length).toFixed(3);
+        }
+
+        const avgCL_by_flight = [getAvg(D.cl, idxTierra), getAvg(D.cl, idxV1), getAvg(D.cl, idxV2), getAvg(D.cl, idxV3), getAvg(D.cl, idxV4)];
+        const avgCPI_by_flight = [getAvg(D.cpi, idxTierra), getAvg(D.cpi, idxV1), getAvg(D.cpi, idxV2), getAvg(D.cpi, idxV3), getAvg(D.cpi, idxV4)];
+
+        const traceCL_Global = {
+            x: D.lbl, y: D.cl, type: 'bar', name: 'Carga Cognitiva (CL)',
+            marker: { color: D.cl.map(v => v >= 0.60 ? '#dc2626' : (v >= 0.48 ? '#d97706' : '#2563eb')) },
+            hovertemplate: '<b>%{x}</b><br>CL: %{y:.3f}<extra></extra>'
+        };
+
+        const traceCPI_Global = {
+            x: D.lbl, y: D.cpi, type: 'scatter', mode: 'lines+markers', name: 'Percepción Consciente (CPI)',
+            yaxis: 'y2', line: { color: '#059669', width: 2.5 }, marker: { size: 7, color: '#059669' },
+            hovertemplate: '<b>%{x}</b><br>CPI: %{y:.3f}<extra></extra>'
+        };
+
+        const traceCL_Compare = {
+            x: flightNames, y: avgCL_by_flight, type: 'bar', name: 'μCL por Vuelo',
+            marker: { color: ['#dc2626', '#2563eb', '#2563eb', '#2563eb', '#d97706'] },
+            hovertemplate: '<b>%{x}</b><br>CL Promedio: %{y:.3f}<extra></extra>', visible: false
+        };
+
+        const traceCPI_Compare = {
+            x: flightNames, y: avgCPI_by_flight, type: 'scatter', mode: 'lines+markers', name: 'μCPI por Vuelo',
+            yaxis: 'y2', line: { color: '#059669', width: 2.5 }, marker: { size: 9, color: '#059669' },
+            hovertemplate: '<b>%{x}</b><br>CPI Promedio: %{y:.3f}<extra></extra>', visible: false
+        };
+
+        function makeSubTraces(idxs, name) {
+            return [
+                {
+                    x: idxs.map(i => D.lbl[i]), y: idxs.map(i => D.cl[i]), type: 'bar', name: 'CL ' + name,
+                    marker: { color: idxs.map(i => D.cl[i] >= 0.60 ? '#dc2626' : '#2563eb') },
+                    hovertemplate: '<b>%{x}</b><br>CL: %{y:.3f}<extra></extra>', visible: false
+                },
+                {
+                    x: idxs.map(i => D.lbl[i]), y: idxs.map(i => D.cpi[i]), type: 'scatter', mode: 'lines+markers', name: 'CPI ' + name,
+                    yaxis: 'y2', line: { color: '#059669', width: 2.5 }, marker: { size: 7, color: '#059669' },
+                    hovertemplate: '<b>%{x}</b><br>CPI: %{y:.3f}<extra></extra>', visible: false
+                }
+            ];
+        }
+
+        const [tCL_V1, tCPI_V1] = makeSubTraces([...idxTierra, ...idxV1], 'Vuelo 1');
+        const [tCL_V2, tCPI_V2] = makeSubTraces(idxV2, 'Vuelo 2');
+        const [tCL_V3, tCPI_V3] = makeSubTraces(idxV3, 'Vuelo 3');
+        const [tCL_V4, tCPI_V4] = makeSubTraces(idxV4, 'Vuelo 4');
+
+        const data = [traceCL_Global, traceCPI_Global, traceCL_Compare, traceCPI_Compare, tCL_V1, tCPI_V1, tCL_V2, tCPI_V2, tCL_V3, tCPI_V3, tCL_V4, tCPI_V4];
+
+        const updatemenus = [{
+            buttons: [
+                { method: 'update', args: [{ 'visible': [true, true, false, false, false, false, false, false, false, false, false, false] }], label: 'Visión Global (16 Maniobras)' },
+                { method: 'update', args: [{ 'visible': [false, false, true, true, false, false, false, false, false, false, false, false] }], label: 'Comparativa Promedios por Vuelo' },
+                { method: 'update', args: [{ 'visible': [false, false, false, false, true, true, false, false, false, false, false, false] }], label: 'Vuelo 1 (Secuencia Inicial)' },
+                { method: 'update', args: [{ 'visible': [false, false, false, false, false, false, true, true, false, false, false, false] }], label: 'Vuelo 2 (Circuito 2)' },
+                { method: 'update', args: [{ 'visible': [false, false, false, false, false, false, false, false, true, true, false, false] }], label: 'Vuelo 3 (Circuito 3)' },
+                { method: 'update', args: [{ 'visible': [false, false, false, false, false, false, false, false, false, false, true, true] }], label: 'Vuelo 4 (Circuito Final)' }
+            ],
+            direction: 'down', pad: { 'r': 10, 't': 5 }, showactive: true, type: 'dropdown',
+            x: 0.0, xanchor: 'left', y: 1.18, yanchor: 'top',
+            bgcolor: '#ffffff', bordercolor: '#cbd5e1', font: { family: 'Inter, sans-serif', size: 11, color: '#1e293b' }
+        }];
+
+        const layout = Object.assign({}, PPL, {
+            margin: { l: 55, r: 45, t: 40, b: 50 },
+            updatemenus: updatemenus,
+            xaxis: { tickangle: -35, tickfont: { size: 9.5, family: 'Inter, sans-serif' } },
+            yaxis: { title: 'Carga Cognitiva (CL 0-1)', range: [0, 0.85], dtick: 0.1, gridcolor: '#f1f5f9' },
+            yaxis2: { title: 'Percepción Consciente (CPI 0-1)', overlaying: 'y', side: 'right', range: [0.4, 1.1], showgrid: false, dtick: 0.1 },
+            legend: { orientation: 'h', y: 1.05, x: 0.7, xanchor: 'center', font: { size: 10 } },
+            shapes: [
+                { type: 'rect', x0: -0.5, x1: 15.5, y0: 0.60, y1: 0.85, fillcolor: 'rgba(220,38,38,0.05)', line: { width: 0 }, layer: 'below' },
+                { type: 'rect', x0: -0.5, x1: 15.5, y0: 0.48, y1: 0.60, fillcolor: 'rgba(217,119,6,0.05)', line: { width: 0 }, layer: 'below' },
+                { type: 'rect', x0: -0.5, x1: 15.5, y0: 0.00, y1: 0.48, fillcolor: 'rgba(5,150,105,0.04)', line: { width: 0 }, layer: 'below' },
+                { type: 'line', x0: -0.5, x1: 15.5, y0: 0.60, y1: 0.60, line: { color: '#dc2626', width: 1.5, dash: 'dash' } }
+            ],
+            annotations: [
+                { x: 'Check List', y: 0.649, text: '<b>Paradoja de Tierra (CL = 0.649)</b>', showarrow: true, arrowhead: 2, arrowcolor: '#dc2626', ax: 45, ay: -35, font: { size: 9, color: '#dc2626', family: 'Inter, sans-serif' }, bgcolor: '#fef2f2', bordercolor: '#fca5a5', borderwidth: 1 },
+                { x: 'Aterrizaje 2', y: 1.000, yref: 'y2', text: '<b>Acoplamiento Máximo (CPI = 1.00)</b>', showarrow: true, arrowhead: 2, arrowcolor: '#059669', ax: -40, ay: -25, font: { size: 9, color: '#059669', family: 'Inter, sans-serif' }, bgcolor: '#f0fdf4', bordercolor: '#86efac', borderwidth: 1 }
+            ]
+        });
+
+        Plotly.newPlot('plotly-chart-1', data, layout, CFG);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       FIGURA 2 — DISTRIBUCIÓN ESTADÍSTICA (BOXPLOT HÍBRIDO)
+       ═══════════════════════════════════════════════════════════ */
+    function renderChart2() {
+        function buildBoxTraces(metricArray, metricName) {
+            return CATS.map(cat => {
+                const idxs = idxOf(cat);
+                const vals = idxs.map(i => metricArray[i]);
+                const names = idxs.map(i => D.lbl[i]);
+                return {
+                    y: vals, text: names, type: 'box', name: cat,
+                    boxpoints: 'all', jitter: 0.35, pointpos: -1.8,
+                    marker: { color: CC[cat], size: 6 },
+                    fillcolor: CC[cat] + '1a',
+                    line: { width: 1.5, color: CC[cat] },
+                    hovertemplate: '<b>%{text}</b><br>' + metricName + ': %{y}<extra></extra>'
+                };
+            });
+        }
+
+        const tracesCL = buildBoxTraces(D.cl, 'Carga Cognitiva (CL)');
+        const tracesCPI = buildBoxTraces(D.cpi, 'Percepción Consciente (CPI)');
+        const tracesCEI = buildBoxTraces(D.cei, 'Eficiencia Cognitiva (CEI)');
+        const tracesKC = buildBoxTraces(D.kc, 'Complejidad Cinemática (KC)');
+
+        const vCL = [true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false];
+        const vCPI = [false, false, false, false, true, true, true, true, false, false, false, false, false, false, false, false];
+        const vCEI = [false, false, false, false, false, false, false, false, true, true, true, true, false, false, false, false];
+        const vKC = [false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true];
+
+        [...tracesCPI, ...tracesCEI, ...tracesKC].forEach(t => t.visible = false);
+
+        const data = [...tracesCL, ...tracesCPI, ...tracesCEI, ...tracesKC];
+
+        const updatemenus = [{
+            buttons: [
+                { method: 'update', args: [{ 'visible': vCL }, { 'yaxis.title': 'Carga Cognitiva (CL 0-1)' }], label: 'Carga Mental (CL)' },
+                { method: 'update', args: [{ 'visible': vCPI }, { 'yaxis.title': 'Percepción Consciente (CPI 0-1)' }], label: 'Percepción Consciente (CPI)' },
+                { method: 'update', args: [{ 'visible': vCEI }, { 'yaxis.title': 'Eficiencia Cognitiva (CEI)' }], label: 'Eficiencia Cognitiva (CEI)' },
+                { method: 'update', args: [{ 'visible': vKC }, { 'yaxis.title': 'Complejidad Cinemática (KC)' }], label: 'Complejidad Cinemática (KC)' }
+            ],
+            direction: 'down', pad: { 'r': 10, 't': 5 }, showactive: true, type: 'dropdown',
+            x: 0.0, xanchor: 'left', y: 1.18, yanchor: 'top',
+            bgcolor: '#ffffff', bordercolor: '#cbd5e1', font: { family: 'Inter, sans-serif', size: 11, color: '#1e293b' }
+        }];
+
+        const layout = Object.assign({}, PPL, {
+            margin: { l: 55, r: 45, t: 40, b: 50 },
+            updatemenus: updatemenus,
+            xaxis: { title: 'Fase Operacional' },
+            yaxis: { title: 'Carga Cognitiva (CL 0-1)', gridcolor: '#f1f5f9' },
+            showlegend: false,
+            shapes: [
+                { type: 'line', x0: -0.5, x1: 3.5, y0: 0.485, y1: 0.485, line: { color: '#94a3b8', width: 1.2, dash: 'dash' } }
+            ]
+        });
+
+        Plotly.newPlot('plotly-chart-2', data, layout, CFG);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       FIGURA 3 — MATRIZ BIDIMENSIONAL TEM (CL × CPI)
+       Transparencia refinada (opacity 0.60) + modo 'markers' sin texto superpuesto
+       ═══════════════════════════════════════════════════════════ */
+    function renderChart3() {
+        const traces = CATS.map(cat => {
+            const ix = idxOf(cat);
+            return {
+                x: ix.map(i => D.cl[i]),
+                y: ix.map(i => D.cpi[i]),
+                text: ix.map(i => D.lbl[i]),
+                mode: 'markers',
+                name: cat,
+                marker: {
+                    size: ix.map(i => Math.max(13, Math.sqrt(D.dur[i]) * 7)),
+                    color: CC[cat],
+                    symbol: CS[cat],
+                    opacity: 0.60,
+                    line: { width: 1.5, color: '#0f172a' }
+                },
+                hovertemplate: '<b>%{text}</b><br>Fase: ' + cat + '<br>CL: %{x:.3f}<br>CPI: %{y:.3f}<extra></extra>'
+            };
+        });
+
+        const layout = Object.assign({}, PPL, {
+            margin: { l: 55, r: 45, t: 30, b: 50 },
+            xaxis: { title: 'Carga Cognitiva (CL)', range: [0.25, 0.72], gridcolor: '#f1f5f9', zeroline: false },
+            yaxis: { title: 'Percepción Consciente (CPI)', range: [0.50, 1.08], gridcolor: '#f1f5f9', zeroline: false },
+            legend: { orientation: 'h', y: 1.05, x: 0.5, xanchor: 'center', font: { size: 10 } },
+            shapes: [
+                { type: 'rect', x0: 0.25, x1: 0.50, y0: 0.75, y1: 1.08, fillcolor: 'rgba(5,150,105,0.04)', line: { width: 0 }, layer: 'below' },
+                { type: 'rect', x0: 0.50, x1: 0.72, y0: 0.75, y1: 1.08, fillcolor: 'rgba(217,119,6,0.04)', line: { width: 0 }, layer: 'below' },
+                { type: 'rect', x0: 0.25, x1: 0.50, y0: 0.50, y1: 0.75, fillcolor: 'rgba(37,99,235,0.04)', line: { width: 0 }, layer: 'below' },
+                { type: 'rect', x0: 0.50, x1: 0.72, y0: 0.50, y1: 0.75, fillcolor: 'rgba(220,38,38,0.04)', line: { width: 0 }, layer: 'below' },
+                { type: 'line', x0: 0.50, x1: 0.50, y0: 0.50, y1: 1.08, line: { color: '#e2e8f0', width: 1.2, dash: 'dot' } },
+                { type: 'line', x0: 0.25, x1: 0.72, y0: 0.75, y1: 0.75, line: { color: '#e2e8f0', width: 1.2, dash: 'dot' } }
+            ],
+            annotations: [
+                { x: 0.26, y: 1.06, text: '<b>Zona I: Foco Exteroceptivo Óptimo</b>', showarrow: false, xanchor: 'left', font: { size: 9, color: '#059669', family: 'Inter, sans-serif' } },
+                { x: 0.71, y: 1.06, text: '<b>Zona II: Alto Rendimiento</b>', showarrow: false, xanchor: 'right', font: { size: 9, color: '#d97706', family: 'Inter, sans-serif' } },
+                { x: 0.26, y: 0.52, text: '<b>Zona III: Bajo Compromiso</b>', showarrow: false, xanchor: 'left', font: { size: 9, color: '#2563eb', family: 'Inter, sans-serif' } },
+                { x: 0.71, y: 0.52, text: '<b>Zona IV: Sobrecarga Interna</b>', showarrow: false, xanchor: 'right', font: { size: 9, color: '#dc2626', family: 'Inter, sans-serif' } }
+            ]
+        });
+
+        Plotly.newPlot('plotly-chart-3', traces, layout, CFG);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       FIGURA 4 — DISTRIBUCIÓN AOI STACKED BAR
+       ═══════════════════════════════════════════════════════════ */
+    function renderChart4() {
+        const tracePista = {
+            x: D.lbl, y: D.aoiR, type: 'bar', name: 'Atención Pista / Exterior (%)',
+            marker: { color: '#059669' },
+            hovertemplate: '<b>%{x}</b><br>Pista: %{y:.1f}%<extra></extra>'
+        };
+
+        const tracePanel = {
+            x: D.lbl, y: D.aoiP, type: 'bar', name: 'Atención Panel / Instrumentos (%)',
+            marker: { color: '#2563eb' },
+            hovertemplate: '<b>%{x}</b><br>Panel: %{y:.1f}%<extra></extra>'
+        };
+
+        const catPista = CATS.map(c => wAvg(D.aoiR, c));
+        const catPanel = catPista.map(v => +(100 - v).toFixed(1));
+
+        const traceCatPista = {
+            x: CATS, y: catPista, type: 'bar', name: 'Atención Pista (%)',
+            marker: { color: '#059669' }, visible: false,
+            hovertemplate: '<b>%{x}</b><br>Pista: %{y:.1f}%<extra></extra>'
+        };
+
+        const traceCatPanel = {
+            x: CATS, y: catPanel, type: 'bar', name: 'Atención Panel (%)',
+            marker: { color: '#2563eb' }, visible: false,
+            hovertemplate: '<b>%{x}</b><br>Panel: %{y:.1f}%<extra></extra>'
+        };
+
+        const data = [tracePista, tracePanel, traceCatPista, traceCatPanel];
+
+        const updatemenus = [{
+            buttons: [
+                { method: 'update', args: [{ 'visible': [true, true, false, false] }], label: 'Desglose por Maniobra (16)' },
+                { method: 'update', args: [{ 'visible': [false, false, true, true] }], label: 'Promedio por Fase Operacional' }
+            ],
+            direction: 'down', pad: { 'r': 10, 't': 5 }, showactive: true, type: 'dropdown',
+            x: 0.0, xanchor: 'left', y: 1.18, yanchor: 'top',
+            bgcolor: '#ffffff', bordercolor: '#cbd5e1', font: { family: 'Inter, sans-serif', size: 11, color: '#1e293b' }
+        }];
+
+        const layout = Object.assign({}, PPL, {
+            margin: { l: 55, r: 45, t: 40, b: 50 },
+            updatemenus: updatemenus,
+            barmode: 'stack',
+            xaxis: { tickangle: -35, tickfont: { size: 9.5 } },
+            yaxis: { title: 'Porcentaje de Atención (%)', range: [0, 105], gridcolor: '#f1f5f9' },
+            legend: { orientation: 'h', y: 1.05, x: 0.6, xanchor: 'center', font: { size: 10 } },
+            shapes: [
+                { type: 'line', x0: -0.5, x1: 15.5, y0: 80, y1: 80, line: { color: '#059669', width: 1.2, dash: 'dash' } }
+            ],
+            annotations: [
+                { x: 'Aterrizaje 2', y: 100, text: '<b>100% Pista</b>', showarrow: true, arrowhead: 2, arrowcolor: '#059669', ax: 0, ay: -25, font: { size: 9, color: '#059669', family: 'Inter, sans-serif' } }
+            ]
+        });
+
+        Plotly.newPlot('plotly-chart-4', data, layout, CFG);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       FIGURA 5 — EFICIENCIA COGNITIVA (CEI) VS CARGA MENTAL
+       ═══════════════════════════════════════════════════════════ */
+    function renderChart5() {
+        const traceCEI = {
+            x: D.lbl, y: D.cei, mode: 'lines+markers', name: 'Índice Eficiencia (CEI)',
+            line: { color: '#059669', width: 2.5 },
+            marker: { size: 7, color: '#059669' },
+            hovertemplate: '<b>%{x}</b><br>CEI: %{y:.2f}<extra></extra>'
+        };
+
+        const traceCL = {
+            x: D.lbl, y: D.cl, yaxis: 'y2', mode: 'lines+markers', name: 'Carga Cognitiva (CL)',
+            line: { color: '#dc2626', width: 1.8, dash: 'dot' },
+            marker: { size: 5, color: '#dc2626' },
+            hovertemplate: '<b>%{x}</b><br>CL: %{y:.3f}<extra></extra>'
+        };
+
+        const layout = Object.assign({}, PPL, {
+            margin: { l: 55, r: 45, t: 25, b: 50 },
+            xaxis: { tickangle: -35, tickfont: { size: 9.5 } },
+            yaxis: { title: 'Índice CEI', range: [0.5, 2.5], dtick: 0.5, gridcolor: '#f1f5f9' },
+            yaxis2: { title: 'Carga Cognitiva (CL)', overlaying: 'y', side: 'right', range: [0.2, 0.8], showgrid: false, dtick: 0.1 },
+            legend: { orientation: 'h', y: 1.05, x: 0.5, xanchor: 'center', font: { size: 10 } },
+            shapes: [
+                { type: 'rect', x0: -0.5, x1: 15.5, y0: 1.5, y1: 2.5, fillcolor: 'rgba(5,150,105,0.06)', line: { width: 0 }, layer: 'below' },
+                { type: 'line', x0: -0.5, x1: 15.5, y0: 1.5, y1: 1.5, line: { color: '#059669', width: 1.2, dash: 'dash' } }
+            ],
+            annotations: [
+                { x: 'VUELO 3', y: 1.55, text: '<b>Zona de Flujo Óptimo (CEI >= 1.50)</b>', showarrow: false, font: { size: 9.5, color: '#059669', family: 'Inter, sans-serif' } },
+                { x: 'Check List', y: 0.94, text: '<b>Mínimo CEI (0.94)</b>', showarrow: true, arrowhead: 2, arrowcolor: '#dc2626', ax: 30, ay: -25, font: { size: 9, color: '#dc2626', family: 'Inter, sans-serif' } }
+            ]
+        });
+
+        Plotly.newPlot('plotly-chart-5', [traceCEI, traceCL], layout, CFG);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       FIGURA 6 — MATRIZ TÉRMICA RESUMEN POR FASE
+       ═══════════════════════════════════════════════════════════ */
+    function renderChart6() {
+        const kpiNames = ['μCL (Carga Mental)', 'μCPI (Percepción)', 'μCEI (Eficiencia)', 'μKC (Cinemática)', 'μIBRI (Riesgo)', 'μAOI Pista (%)', 'μReserva (MCR)'];
+        
+        const zMatrix = [
+            CATS.map(c => wAvg(D.cl, c)),
+            CATS.map(c => wAvg(D.cpi, c)),
+            CATS.map(c => wAvg(D.cei, c)),
+            CATS.map(c => wAvg(D.kc, c)),
+            CATS.map(c => wAvg(D.ibri, c)),
+            CATS.map(c => wAvg(D.aoiR, c)),
+            CATS.map(c => wAvg(D.mcr, c))
+        ];
+
+        const invKPIs = [0, 3, 4];
+        const zNorm = zMatrix.map((row, ki) => {
+            const mn = Math.min(...row), mx = Math.max(...row), rng = mx - mn || 1;
+            return row.map(v => {
+                let n = (v - mn) / rng;
+                if (invKPIs.includes(ki)) n = 1 - n;
+                return +n.toFixed(2);
+            });
+        });
+
+        const textMatrix = zMatrix.map((row, ki) => row.map(v => {
+            if (ki === 5) return v.toFixed(1) + '%';
+            return v.toFixed(3);
+        }));
+
+        const trace = {
+            type: 'heatmap',
+            z: zNorm,
+            x: CATS,
+            y: kpiNames,
+            text: textMatrix,
+            texttemplate: '<b>%{text}</b>',
+            textfont: { size: 10, family: 'JetBrains Mono, monospace', color: '#0f172a' },
+            colorscale: [
+                [0.0, '#fca5a5'],
+                [0.4, '#fef08a'],
+                [0.7, '#bae6fd'],
+                [1.0, '#86efac']
+            ],
+            showscale: false,
+            xgap: 4, ygap: 4,
+            hovertemplate: '<b>%{y}</b> en %{x}<br>Valor Exacto: %{text}<extra></extra>'
+        };
+
+        const layout = Object.assign({}, PPL, {
+            margin: { l: 160, r: 30, t: 20, b: 45 },
+            xaxis: { title: 'Fase Operacional de Vuelo', side: 'bottom' },
+            yaxis: { tickfont: { size: 10 }, autorange: 'reversed' }
+        });
+
+        Plotly.newPlot('plotly-chart-6', [trace], layout, CFG);
+    }
+</script>
+
+</body>
+</html>

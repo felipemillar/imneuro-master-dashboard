@@ -1,0 +1,21 @@
+{
+  "conductor": "Juan Araneda",
+  "terminal": "I10",
+  "driver_id": "I10-14",
+  "demographics": {
+    "age": "39",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 1.1627,
+    "peak": 2.2561,
+    "volatilidad": 0.3389,
+    "amplitud": 1.559
+  },
+  "metrics_performance": {
+    "latencia_media_s": 11.6168,
+    "tasa_respuesta": 19.0,
+    "fix_to_click_s": 8.1567,
+    "sal_avg_ms": 4160.875
+  }
+}

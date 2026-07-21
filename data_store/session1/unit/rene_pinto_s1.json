@@ -1,0 +1,21 @@
+{
+  "conductor": "Rene Pinto",
+  "terminal": "I10",
+  "driver_id": "I10-06",
+  "demographics": {
+    "age": "70",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 1.431,
+    "peak": 2.1642,
+    "volatilidad": 0.265,
+    "amplitud": 1.1392
+  },
+  "metrics_performance": {
+    "latencia_media_s": null,
+    "tasa_respuesta": null,
+    "fix_to_click_s": null,
+    "sal_avg_ms": 4755.7778
+  }
+}

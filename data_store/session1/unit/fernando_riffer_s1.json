@@ -1,0 +1,21 @@
+{
+  "conductor": "Fernando Riffer",
+  "terminal": "I10",
+  "driver_id": "I10-19",
+  "demographics": {
+    "age": "62",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 3.5081,
+    "peak": 7.5095,
+    "volatilidad": 1.6751,
+    "amplitud": 6.4032
+  },
+  "metrics_performance": {
+    "latencia_media_s": 20.0865,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 11.5513,
+    "sal_avg_ms": 4936.2222
+  }
+}

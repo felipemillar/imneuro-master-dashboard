@@ -1,0 +1,21 @@
+{
+  "conductor": "Paulina Ibarra",
+  "terminal": "I09",
+  "driver_id": "I09-19",
+  "demographics": {
+    "age": "38",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 2.5975,
+    "peak": 4.4646,
+    "volatilidad": 0.5064,
+    "amplitud": 2.759
+  },
+  "metrics_performance": {
+    "latencia_media_s": 9.8644,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.2559,
+    "sal_avg_ms": 7597.1111
+  }
+}

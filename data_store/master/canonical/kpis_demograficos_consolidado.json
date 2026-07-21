@@ -1,0 +1,69 @@
+{
+  "total_conductores": 77,
+  "sesion_1": 39,
+  "sesion_2": 38,
+  "kpi_1_vps": {
+    "s2": {
+      "rho": 0.0113,
+      "p": 0.9486,
+      "n": 35
+    },
+    "s1": {
+      "rho": 0.0898,
+      "p": 0.5918,
+      "n": 38
+    }
+  },
+  "kpi_2_tsn": {
+    "mediana": 0.095,
+    "max": 7.5,
+    "top_riesgo": [
+      {
+        "conductor": "Carla Mora",
+        "sesion": "S1",
+        "tsn": 7.5
+      },
+      {
+        "conductor": "Riffo Meza Fernando Alberto",
+        "sesion": "S2",
+        "tsn": 5.0
+      },
+      {
+        "conductor": "Machuca Cuevas Jonathan Erwin",
+        "sesion": "S2",
+        "tsn": 5.0
+      },
+      {
+        "conductor": "Jonathan Machuca",
+        "sesion": "S1",
+        "tsn": 5.0
+      },
+      {
+        "conductor": "Fernando Riffer",
+        "sesion": "S1",
+        "tsn": 5.0
+      }
+    ]
+  },
+  "kpi_4_ber": {
+    "1. Joven (26-45)": {
+      "n": 26,
+      "tsn_mediana": 0.107,
+      "sdrc_mediana": 29.4
+    },
+    "2. Medio (46-59)": {
+      "n": 33,
+      "tsn_mediana": 0.089,
+      "sdrc_mediana": 30.9
+    },
+    "3. Senior (60-74)": {
+      "n": 18,
+      "tsn_mediana": 0.088,
+      "sdrc_mediana": 28.2
+    }
+  },
+  "kpi_5_cda": {
+    "mediana": 1.012,
+    "degradacion_gt_10pct": 6
+  }
+}

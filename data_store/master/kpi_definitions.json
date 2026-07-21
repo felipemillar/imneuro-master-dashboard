@@ -1,0 +1,460 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generated_from": ["Analisis_NeuroBiometrico_Sesion1_v7.html", "Analisis_NeuroCognitivo_Sesion2_v10.html"],
+    "purpose": "Diccionario maestro de KPIs para popups explicativos del Dashboard IMNeuro VULE",
+    "layers": {
+      "L1_number": "El dato crudo con semáforo (2 segundos de lectura)",
+      "L2_popup": "Explicación ejecutiva en lenguaje gerencial (30 segundos)",
+      "L3_scientific": "Ficha completa: fórmula, referencia académica, umbrales clínicos (2 minutos)"
+    }
+  },
+
+  "session1": {
+    "module_a_gsr": {
+      "module_name": "Estrés Fisiológico (GSR)",
+      "module_icon": "⚡",
+      "module_description": "Mide la activación del sistema nervioso simpático a través de la conductancia eléctrica de la piel. Cuando el conductor siente estrés, miedo o sorpresa, sus glándulas sudoríparas se activan y la conductancia aumenta.",
+      "instrument": "Shimmer3 GSR+",
+      "sampling_rate": "128 Hz",
+      "session": "Sesión 1 — Cabina Controlada (Simulador)",
+      "population": "N=38 (de 39 totales; Carlos Morales sin datos GSR)",
+      "kpis": {
+        "kpi1_gsr_basal": {
+          "id": "KPI-1",
+          "name": "Activación Basal",
+          "unit": "µS (microsiemens)",
+          "json_key": "kpi1_gsr_basal",
+          "L1_label": "Nivel base de estrés",
+          "L2_popup": "Mide el nivel de nerviosismo o activación física del conductor ANTES de empezar la prueba. Es como tomarle el pulso emocional en reposo. Un valor alto puede significar que el conductor llegó estresado o ansioso al examen.",
+          "L3_scientific": {
+            "definition": "Nivel tónico de conductancia electrodérmica (SCL) promediado durante la línea base de la sesión. Refleja el arousal simpático basal del conductor antes de la exposición a estímulos.",
+            "formula": "Basal = promedio(GSR[t₀:t₁]) donde [t₀, t₁] corresponde a la fase de reposo inicial",
+            "interpretation": "Valores elevados (>5 µS) pueden indicar estrés anticipatorio, ansiedad pre-tarea o alta reactividad simpática constitucional. Valores bajos (<1 µS) pueden sugerir deshidratación, desenganche emocional o artefacto de contacto del sensor.",
+            "distribution": "Log-normal con asimetría positiva (skewness=2.59, Shapiro-Wilk p<0.001). Se usa Mediana como estimador central primario.",
+            "references": ["Boucsein, W. (2012). Electrodermal Activity. Springer.", "Dawson, M.E., Schell, A.M. & Filion, D.L. (2017). The Electrodermal System."]
+          },
+          "thresholds": {
+            "green": {"max": 3.0, "label": "Normal"},
+            "yellow": {"min": 3.0, "max": 5.0, "label": "Elevado"},
+            "red": {"min": 5.0, "label": "Alto estrés basal"}
+          },
+          "population_stats": {"median": 2.698, "mean": 3.845, "iqr": 3.619, "q25": 1.572, "q75": 5.191}
+        },
+        "kpi2_gsr_peak": {
+          "id": "KPI-2",
+          "name": "Pico Máximo de Estrés",
+          "unit": "µS",
+          "json_key": "kpi2_gsr_peak",
+          "L1_label": "Máxima activación registrada",
+          "L2_popup": "Es el momento de mayor estrés físico que experimentó el conductor durante toda la prueba. Como una fotografía del instante de máxima tensión. Cuanto más alto, más intensa fue la reacción.",
+          "L3_scientific": {
+            "definition": "Valor máximo de conductancia registrado durante toda la sesión. Captura el momento de máxima activación simpática individual.",
+            "formula": "Peak = max(GSR[toda la sesión])",
+            "interpretation": "Peaks por encima de 10 µS indican una respuesta fisiológica extrema ante un estímulo del escenario. Peaks individuales por terminal: I09=4.3 µS, I10=19.6 µS.",
+            "references": ["Healey, J. & Picard, R.W. (2005). Detecting Stress During Real-World Driving Tasks. IEEE Trans. ITS.", "Mehler, B. et al. (2012). Sensitivity of Physiological Measures. Transportation Research Part F."]
+          },
+          "thresholds": {
+            "green": {"max": 5.0, "label": "Normal"},
+            "yellow": {"min": 5.0, "max": 10.0, "label": "Reactivo"},
+            "red": {"min": 10.0, "label": "Hiper-reactivo"}
+          },
+          "population_stats": {"median": 4.709, "mean": 6.330, "iqr": 4.879}
+        },
+        "kpi3_gsr_volatilidad": {
+          "id": "KPI-3",
+          "name": "Variabilidad Electrodérmica",
+          "unit": "σ µS",
+          "json_key": "kpi3_gsr_volatilidad",
+          "L1_label": "Estabilidad nerviosa",
+          "L2_popup": "Mide cuánto 'sube y baja' la señal de estrés del conductor durante la prueba. Alta variabilidad significa un sistema nervioso muy reactivo que responde a muchos estímulos. Baja variabilidad indica un perfil estable y controlado.",
+          "L3_scientific": {
+            "definition": "Desviación estándar de la señal GSR durante la sesión. Cuantifica la inestabilidad o reactividad del sistema simpático.",
+            "formula": "σ_GSR = std(GSR[toda la sesión])",
+            "interpretation": "Alta variabilidad indica un sistema nervioso reactivo con múltiples respuestas fásicas; baja variabilidad sugiere un perfil de activación estable y monótono.",
+            "references": ["Boucsein (2012)"]
+          },
+          "thresholds": {
+            "green": {"max": 0.6, "label": "Estable"},
+            "yellow": {"min": 0.6, "max": 1.2, "label": "Moderado"},
+            "red": {"min": 1.2, "label": "Muy reactivo"}
+          },
+          "population_stats": {"median": 0.617, "mean": 0.846, "iqr": 0.777}
+        },
+        "kpi4_gsr_amplitud": {
+          "id": "KPI-4",
+          "name": "Amplitud de Arousal",
+          "unit": "µS",
+          "json_key": "kpi4_gsr_amplitud",
+          "L1_label": "Rango emocional",
+          "L2_popup": "Es la diferencia entre el momento de mayor y menor estrés durante la sesión. Un rango amplio indica que el conductor experimentó tanto calma profunda como tensión intensa. Un rango estrecho indica estabilidad emocional sostenida.",
+          "L3_scientific": {
+            "definition": "Rango dinámico de la señal GSR, calculado como la diferencia entre el pico máximo y el mínimo.",
+            "formula": "Amplitud = max(GSR) − min(GSR)",
+            "interpretation": "Una amplitud elevada indica que el conductor experimentó tanto estados de alta como de baja activación durante la sesión, lo que puede reflejar un perfil de respuesta emocional más reactivo.",
+            "references": ["Boucsein (2012)", "Dawson et al. (2017)"]
+          },
+          "population_stats": {"median": 3.053, "mean": 4.095}
+        }
+      }
+    },
+
+    "module_b_iat": {
+      "module_name": "Fricción Cognitiva (Latencia de Respuesta)",
+      "module_icon": "🧠",
+      "module_description": "Mide el tiempo que tarda un conductor en tomar una decisión frente a preguntas operacionales. Tiempos largos revelan duda, conflicto cognitivo o incomodidad con el tema.",
+      "instrument": "Software custom + Tobii Pro Nano (60 Hz)",
+      "session": "Sesión 1 — Cabina Controlada",
+      "population": "N=35",
+      "important_note": "Este instrumento NO es un Test de Asociación Implícita (IAT) clásico. Las latencias observadas (mediana ~9.3s) son un orden de magnitud superiores al IAT clásico (<1.5s), confirmando la naturaleza explícita y deliberativa del proceso evaluado.",
+      "kpis": {
+        "kpi6_latencia_media_s": {
+          "id": "KPI-6",
+          "name": "Latencia Media de Decisión",
+          "unit": "segundos",
+          "json_key": "kpi6_latencia_media_s",
+          "L1_label": "Velocidad de decisión",
+          "L2_popup": "¿Cuánto tarda el conductor en responder cada pregunta del cuestionario? Valores altos (>15s) indican que le cuesta decidir, tiene dudas o conflictos internos con los temas laborales. Valores bajos (<7s) sugieren respuestas automáticas y seguras.",
+          "L3_scientific": {
+            "definition": "Tiempo promedio entre la presentación de cada pregunta y la emisión de la respuesta, promediado sobre las 20 preguntas del cuestionario.",
+            "formula": "Lat_media = mean(RT₁, RT₂, ..., RT₂₀)",
+            "interpretation": "Valores altos (>15 s) sugieren un patrón generalizado de duda o conflicto cognitivo. Valores bajos (<7 s) pueden indicar respuestas automatizadas o desenganche.",
+            "references": ["Donders, F.C. (1868/1969). On the speed of mental processes.", "Sternberg, S. (1969). Memory-scanning."]
+          },
+          "thresholds": {
+            "green": {"max": 9.0, "label": "Ágil"},
+            "yellow": {"min": 9.0, "max": 15.0, "label": "Moderado"},
+            "red": {"min": 15.0, "label": "Alto conflicto"}
+          },
+          "population_stats": {"median": 9.278, "mean": 11.024}
+        },
+        "kpi8_tasa_respuesta": {
+          "id": "KPI-8",
+          "name": "Tasa de Respuesta",
+          "unit": "%",
+          "json_key": "kpi8_tasa_respuesta",
+          "L1_label": "Completitud del cuestionario",
+          "L2_popup": "¿Qué porcentaje de las 20 preguntas logró responder el conductor? Una tasa menor al 100% indica que abandonó preguntas, ya sea por fatiga, desinterés o dificultad con la interfaz.",
+          "L3_scientific": {
+            "definition": "Porcentaje de preguntas respondidas sobre el total presentado (20).",
+            "formula": "Tasa = (preguntas_respondidas / 20) × 100"
+          },
+          "population_stats": {"median": 20.0, "mean": 19.504}
+        },
+        "kpi10_fix_to_click_s": {
+          "id": "KPI-10",
+          "name": "Latencia Fijación→Click",
+          "unit": "segundos",
+          "json_key": "kpi10_fix_to_click_s",
+          "L1_label": "Certeza cognitiva",
+          "L2_popup": "Mide cuánto tiempo pasa desde que el ojo del conductor VE la respuesta hasta que la SELECCIONA con el mouse. Un tiempo corto = alta seguridad en su decisión. Un tiempo largo = duda, vacilación o análisis adicional antes de comprometerse.",
+          "L3_scientific": {
+            "definition": "Tiempo entre la primera fijación visual en la opción de respuesta y el click de confirmación. Proxy de certeza cognitiva.",
+            "formula": "FtC = Time_mouse_click − Time_first_fixation (por pregunta, promediado por conductor)",
+            "interpretation": "Un ratio fix→click/latencia total cercano a 1 indica que casi todo el tiempo de respuesta se consume después de percibir la opción (deliberación). Un ratio bajo indica que la búsqueda visual domina."
+          },
+          "population_stats": {"median": 5.371, "mean": 7.517}
+        }
+      },
+      "pilares_operativos": {
+        "description": "Las 20 preguntas se clasifican en 5 pilares que agrupan dominios funcionales del trabajo del conductor. Esto permite identificar QUÉ TEMAS generan mayor conflicto.",
+        "pilares": [
+          {"id": 1, "name": "Auto-percepción y Capacitación", "certeza_media_s": 3.79, "latencia_media_s": 7.61, "n_respuestas": 140},
+          {"id": 2, "name": "Herramientas / El Bus", "certeza_media_s": 4.49, "latencia_media_s": 8.69, "n_respuestas": 105},
+          {"id": 3, "name": "Entorno y Pasajeros", "certeza_media_s": 5.45, "latencia_media_s": 10.58, "n_respuestas": 70},
+          {"id": 4, "name": "Gestión y Liderazgo", "certeza_media_s": 8.26, "latencia_media_s": 12.79, "n_respuestas": 163},
+          {"id": 5, "name": "Operación y Ruta", "certeza_media_s": 10.03, "latencia_media_s": 13.54, "n_respuestas": 197}
+        ],
+        "insight": "Los conductores muestran mínimo conflicto con su auto-percepción profesional (3.8s) pero máxima fricción con temas de Operación y Ruta (10.0s) y Gestión/Liderazgo (8.3s). Esto sugiere que las mayores tensiones laborales provienen de la organización del trabajo, no de la capacidad individual."
+      }
+    },
+
+    "module_c_eyetracking": {
+      "module_name": "Atención Visual (Eye-Tracking)",
+      "module_icon": "👁️",
+      "module_description": "Rastrea exactamente DÓNDE mira el conductor en la cabina de conducción: ¿Al volante? ¿A los espejos? ¿A la señalética? Permite saber qué elementos capturan su atención y cuáles ignora por completo.",
+      "instrument": "Tobii Pro Nano (60 Hz, precisión angular 0.3°)",
+      "session": "Sesión 1 — Cabina Controlada",
+      "total_aois": 27,
+      "kpis": {
+        "kpi11_fixation_count": {
+          "id": "KPI-11", "name": "Fijaciones Totales por AOI",
+          "L2_popup": "Número de veces que los conductores posaron la mirada en cada zona de interés de la cabina. Más fijaciones = más relevancia visual o mayor demanda atencional de esa zona."
+        },
+        "kpi12_visit_duration_s": {
+          "id": "KPI-12", "name": "Duración Total de Visita por AOI",
+          "unit": "segundos",
+          "L2_popup": "Tiempo acumulado que la mirada permaneció en cada zona. No es solo cuántas veces miraron, sino CUÁNTO TIEMPO estuvieron mirando."
+        },
+        "kpi13_pct_fixated": {
+          "id": "KPI-13", "name": "Tasa de Fijación",
+          "unit": "%",
+          "L2_popup": "¿Qué porcentaje de los conductores evaluados miró al menos una vez esta zona? Si una señal tiene baja tasa de fijación significa que muchos conductores ni la detectaron."
+        },
+        "kpi14_eficacia_deteccion": {
+          "id": "KPI-14", "name": "Eficacia de Detección de Señalética",
+          "unit": "%",
+          "L2_popup": "De todos los conductores, ¿cuántos detectaron la señalética vial? Evalúa si las señales de tránsito de la cabina son lo suficientemente visibles para captar la atención."
+        },
+        "kpi15_duracion_atencion_s": {
+          "id": "KPI-15", "name": "Duración de Atención a Señalética",
+          "unit": "segundos",
+          "L2_popup": "Entre quienes SÍ detectaron la señal, ¿cuánto tiempo le dedicaron? Mide la profundidad de procesamiento visual, o sea, si realmente 'leyeron' la señal o solo la vieron de reojo."
+        }
+      }
+    },
+
+    "module_d_saliencia": {
+      "module_name": "Saliencia Perceptual de Señalética",
+      "module_icon": "🚦",
+      "module_description": "Evalúa la velocidad con que cada conductor reconoce e identifica señales de tránsito. Una señal que tarda mucho en ser reconocida indica baja familiaridad o automatización deficiente, lo que en ruta real podría significar una reacción tardía ante señalética crítica.",
+      "instrument": "Test visual computarizado (10 señales: 9 reales + 1 control calibración)",
+      "session": "Sesión 1 — Cabina Controlada",
+      "population": "N=39",
+      "kpis": {
+        "kpi16_avg_ms": {
+          "id": "KPI-16", "name": "Tiempo de Reconocimiento por Señal",
+          "unit": "milisegundos",
+          "L2_popup": "¿Cuántos milisegundos tarda el conductor en identificar cada señal de tránsito? Un tiempo alto revela que la señal no está automatizada en su esquema mental. En ruta real, esos milisegundos de más pueden implicar un frenazo tardío.",
+          "L3_scientific": {
+            "definition": "Tiempo de reconocimiento promedio de cada señal de tránsito, promediado sobre todos los conductores evaluados.",
+            "references": ["Itti, L. & Koch, C. (2001). Computational modelling of visual attention. Nature Reviews Neuroscience."]
+          }
+        },
+        "kpi17_rank": {
+          "id": "KPI-17", "name": "Ranking de Señales por Dificultad",
+          "L2_popup": "Ordenamiento de las 10 señales de la más lenta de reconocer a la más rápida. Las señales lentas necesitan refuerzo en capacitación."
+        }
+      }
+    },
+
+    "module_e_facereader": {
+      "module_name": "Perfil Emocional (FaceReader)",
+      "module_icon": "😐",
+      "module_description": "Reconoce automáticamente las expresiones faciales del conductor usando inteligencia artificial (Noldus FaceReader), clasificando sus emociones según el modelo universalista de Ekman: felicidad, tristeza, enojo, sorpresa, miedo, asco y neutro.",
+      "instrument": "Noldus FaceReader v8.1 (30 fps)",
+      "session": "Sesión 1 — Cabina Controlada",
+      "kpis": {
+        "kpi19_emociones": {
+          "id": "KPI-19", "name": "Distribución Emocional",
+          "L2_popup": "¿Qué emociones mostró el conductor durante la prueba? La mayoría presenta un estado predominantemente NEUTRO (concentración, no estrés extremo), lo cual es el perfil ideal para un operador de transporte.",
+          "L3_scientific": {
+            "model": "Modelo de Ekman (6+1): Felicidad, Tristeza, Enojo, Sorpresa, Miedo, Asco y Neutro.",
+            "references": ["Ekman, P. & Friesen, W.V. (1978). Facial Action Coding System (FACS)."]
+          }
+        },
+        "kpi20_arousal_valence": {
+          "id": "KPI-20", "name": "Modelo Circunflejo Arousal-Valencia",
+          "L2_popup": "Ubica el estado emocional del conductor en un mapa bidimensional: ¿Está alerta y contento? ¿Calmado pero aburrido? ¿Tenso y disgustado? El cuadrante ideal es 'Activación Moderada + Valencia Neutra-Positiva' (concentración sin estrés).",
+          "L3_scientific": {
+            "model": "Modelo Circunflejo de Russell (1980). Ejes: Valencia (placer-displacer) × Activación (alerta-somnolencia). 4 cuadrantes: Active/Pleasant (entusiasmo), Active/Unpleasant (estrés), Passive/Pleasant (relajación), Passive/Unpleasant (aburrimiento).",
+            "sub_metrics": ["Estimulación Cognitiva: interés − aburrimiento", "Involucramiento Emocional: engagement durante la sesión", "Comprensión Emocional: balance confusión − interés"],
+            "references": ["Russell, J.A. (1980). A circumplex model of affect. Journal of Personality and Social Psychology."]
+          }
+        }
+      }
+    }
+  },
+
+  "session2": {
+    "module_f_cognitive_load": {
+      "module_name": "Carga Cognitiva (Cognitive Load)",
+      "module_icon": "🧠",
+      "module_description": "Mide cuánto esfuerzo mental invierte el conductor mientras maneja en la ruta real. Se captura a través del diámetro de las pupilas: cuanto más esfuerzo cognitivo, más se dilatan. El sistema descuenta automáticamente los cambios por luz ambiental.",
+      "instrument": "Pupil Labs Neon (200 Hz, bi-ocular)",
+      "session": "Sesión 2 — Ruta en Vivo",
+      "population": "N=38",
+      "theoretical_base": "Task-Evoked Pupillary Response (TEPR) — Beatty (1982), Kahneman (1973). Teoría de Carga Cognitiva de Sweller (1988, 1994). Modelo de Recursos Múltiples de Wickens (2002, 2008).",
+      "kpis": {
+        "cl_median": {
+          "id": "A1", "name": "Carga Cognitiva Mediana",
+          "unit": "escala 0.0–1.0",
+          "json_key": "cl_median",
+          "L1_label": "Esfuerzo mental promedio",
+          "L2_popup": "El esfuerzo mental típico del conductor durante toda su ruta. Va de 0 (sin esfuerzo) a 1 (saturación total). Un valor de 0.39 significa que el conductor usó el 39% de su capacidad cognitiva disponible. Debajo de 0.50 es un rango saludable y seguro.",
+          "L3_scientific": {
+            "definition": "Mediana del índice cognitivo computado por Pupil Labs Neon a lo largo de todo el recorrido.",
+            "formula": "CL_median = median(CL[toda la ruta])",
+            "interpretation": "El modelo TEPR vincula la dilatación pupilar directamente con la demanda en centros ejecutivos frontales. El sistema Neon ajusta automáticamente el Reflejo Fotomotor Pupilar (PLR) separando la constricción por luz variable de aquella por procesos deliberativos puros."
+          },
+          "thresholds": {
+            "green": {"max": 0.40, "label": "Óptimo"},
+            "yellow": {"min": 0.40, "max": 0.60, "label": "Engagement activo"},
+            "red": {"min": 0.60, "label": "Riesgo de saturación"}
+          },
+          "population_stats": {"median_population": 0.39, "range": "0.24–0.70"}
+        },
+        "cl_max": {
+          "id": "A2", "name": "Carga Cognitiva Máxima (Peak)",
+          "unit": "escala 0.0–1.0",
+          "json_key": "cl_max",
+          "L1_label": "Momento de mayor saturación",
+          "L2_popup": "El instante de máxima exigencia mental durante la ruta. Si alcanza 1.0, el conductor llegó a saturación total al menos por un momento. Esto no siempre es malo (puede ser un semáforo complejo), pero si se mantiene alto por mucho tiempo, es peligroso."
+        },
+        "pct_cl_high": {
+          "id": "A-TIB", "name": "% Tiempo en Sobrecarga (High)",
+          "unit": "%",
+          "json_key": "pct_cl_high",
+          "L1_label": "Tiempo en zona de riesgo",
+          "L2_popup": "¿Qué porcentaje del recorrido total pasó el conductor con carga cognitiva alta (>0.7)? Es la métrica más crítica de seguridad. Un conductor con 10% en High estuvo casi 1 de cada 10 minutos al borde de la saturación cognitiva.",
+          "L3_scientific": {
+            "definition": "Porcentaje del tiempo total del recorrido donde CL > 0.7 (zona High según Pupil Labs).",
+            "bands": {"low": "0.0–0.3 (recursos amplios)", "medium": "0.3–0.7 (engagement activo)", "high": "0.7–1.0 (saturación)"},
+            "clinical_interpretation": "Un conductor con alto % en Medium opera en un régimen de engagement activo con recursos disponibles. Un alto % en High indica saturación sostenida donde estímulos adicionales pueden provocar fallo operacional."
+          },
+          "thresholds": {
+            "green": {"max": 3.0, "label": "Seguro"},
+            "yellow": {"min": 3.0, "max": 7.0, "label": "Vigilar"},
+            "red": {"min": 7.0, "label": "Riesgo alto"}
+          }
+        }
+      }
+    },
+
+    "module_g_cpi": {
+      "module_name": "Desempeño Cognitivo (CPI)",
+      "module_icon": "👁️",
+      "module_description": "El CPI (Conscious Perception Index) estima si el conductor está realmente PROCESANDO lo que ve, o si tiene la 'mirada perdida'. Diferencia entre mirar hacia afuera (vigilancia real) y mirar 'hacia adentro' (ensoñación, distracción mental).",
+      "instrument": "Pupil Labs Neon",
+      "session": "Sesión 2 — Ruta en Vivo",
+      "population": "N=38",
+      "theoretical_base": "Basado en el K-coeficiente y duraciones sacádicas (t>150ms). La interacción esfuerzo-eficacia sigue la curva de Yerkes-Dodson (1908): tanto muy bajo como muy alto esfuerzo degradan el procesamiento perceptivo.",
+      "kpis": {
+        "cpi_median": {
+          "id": "B1", "name": "CPI Mediano",
+          "unit": "escala 0.0–1.0",
+          "json_key": "cpi_median",
+          "L1_label": "Nivel de percepción consciente",
+          "L2_popup": "¿Qué tan CONSCIENTE estaba el conductor de lo que observaba en la ruta? Un CPI mediano bajo no necesariamente es malo: puede indicar procesamiento automático eficiente (el conductor experto que maneja 'en piloto automático' pero sigue alerta). Lo critical es cruzarlo con la Carga Cognitiva."
+        },
+        "pct_cpi_internal": {
+          "id": "B4a", "name": "% Atención Interna",
+          "unit": "%",
+          "json_key": "pct_cpi_internal",
+          "L1_label": "Mirada 'hacia adentro'",
+          "L2_popup": "Porcentaje del tiempo que el conductor tuvo la mirada en modo 'internal' (procesamiento endógeno, ensoñación, o pensamiento no vinculado al entorno vial). Un valor alto no es alarmante por sí solo, pero combinado con alta Carga Cognitiva puede indicar saturación y desconexión del entorno."
+        },
+        "cpi_efficiency": {
+          "id": "B5", "name":"Eficiencia Cognitiva",
+          "unit": "ratio 0.0–1.0",
+          "json_key": "cpi_efficiency",
+          "L1_label": "Rendimiento atencional",
+          "L2_popup": "Mide cuánta percepción consciente logra el conductor por cada unidad de esfuerzo mental invertido. Es la métrica de 'eficiencia': ¿se esfuerza mucho pero percibe poco? ¿O percibe mucho con bajo esfuerzo? El conductor ideal tiene ALTA eficiencia.",
+          "L3_scientific": {
+            "formula": "Eficiencia = CPI / CL",
+            "interpretation": "Valores altos indican que el conductor logra un alto rendimiento perceptivo con bajo costo cognitivo. Valores bajos indican que el esfuerzo no se traduce en vigilancia efectiva."
+          }
+        },
+        "risk_score": {
+          "id": "C1", "name": "Score de Riesgo Cognitivo",
+          "unit": "%",
+          "json_key": "risk_score",
+          "L1_label": "⚠️ Índice de Riesgo",
+          "L2_popup": "Indicador integrado que combina la Carga Cognitiva alta con la Percepción Interna sostenida para crear un puntaje de riesgo operacional. Un conductor con risk_score alto tuvo episodios combinados de alta saturación mental con baja vigilancia del entorno. Este es el indicador más directo de peligrosidad.",
+          "L3_scientific": {
+            "formula": "Agregado porcentual entre CL>0.7 y estadíos Internal persistentes.",
+            "model": "Inspirado en el Modelo GDE - Goals for Driver Education (Hatakka et al., 2002)"
+          },
+          "thresholds": {
+            "green": {"max": 3.0, "label": "Bajo riesgo"},
+            "yellow": {"min": 3.0, "max": 8.0, "label": "Riesgo moderado"},
+            "red": {"min": 8.0, "label": "Riesgo alto"}
+          }
+        }
+      }
+    },
+
+    "module_h_demografico": {
+      "module_name": "Análisis Demográfico-Operacional",
+      "module_icon": "📊",
+      "module_description": "Cruza los datos biométricos con la información de RRHH de VULE (edad, antigüedad, historial de siniestros) para generar indicadores de gestión de flota basados en evidencia neurocientífica, no en opiniones.",
+      "session": "Inter-Sesión (S1 + S2, N=77)",
+      "kpis": {
+        "tsn": {
+          "id": "D-TSN", "name": "Tasa de Siniestralidad Normalizada",
+          "unit": "siniestros/año",
+          "L1_label": "Historial de accidentes ajustado",
+          "L2_popup": "Divide el número de siniestros reportados entre los años de antigüedad del conductor. Un conductor nuevo con 2 accidentes tiene un TSN=2.0, mientras que un veterano con 2 accidentes en 10 años tiene TSN=0.2. Esto normaliza la comparación y es más justo que contar accidentes brutos.",
+          "L3_scientific": {
+            "formula": "TSN = siniestros_total_2025 / antigüedad_empresa_años"
+          }
+        },
+        "sdrc": {
+          "id": "D-SDRC", "name": "Score Demográfico de Riesgo Compuesto",
+          "unit": "score 0–100",
+          "L1_label": "Puntaje integrado de riesgo",
+          "L2_popup": "Combinación ponderada de siniestralidad, experiencia y edad en un solo número. Señala qué conductores acumulan más factores de riesgo. A mayor puntaje, mayor atención requiere ese perfil para la empresa.",
+          "L3_scientific": {
+            "formula": "SDRC = 0.50 × TSN_norm + 0.30 × (1 − RP_norm) + 0.20 × edad_factor",
+            "components": {
+              "TSN_norm": "Tasa de siniestralidad normalizada (0–1)",
+              "RP_norm": "Ratio de experiencia = licencia/edad (0–1)",
+              "edad_factor": "Ponderador etario: <35=0.0, 35-49=0.25, 50-64=0.50, ≥65=0.75"
+            }
+          }
+        },
+        "ber": {
+          "id": "D-BER", "name": "Banda Etaria de Riesgo",
+          "unit": "categórico (3 bandas)",
+          "L1_label": "Segmento de edad",
+          "L2_popup": "Agrupa a los conductores en tres franjas: Joven (26–45), Medio (46–59) y Senior (60–74). Permite evaluar si el riesgo biométrico varía con la edad. Hallazgo clave: los conductores Senior muestran un 71% de reducción en la sobrecarga cognitiva respecto a los más jóvenes, demostrando que la experiencia actúa como factor protector.",
+          "insight": "La habituación cognitiva Senior (71% reducción) valida la inversión en retención de conductores experimentados como estrategia de prevención de accidentes."
+        },
+        "cda": {
+          "id": "D-CDA", "name": "Curva de Decaimiento Atencional",
+          "unit": "ratio",
+          "L1_label": "Fatiga durante la ruta",
+          "L2_popup": "Compara el nivel de esfuerzo mental al INICIO de la ruta con el del FINAL. Un CDA>1.0 significa que el conductor terminó más cargado que cuando empezó (fatiga acumulada). CDA<1.0 significa que se adaptó y terminó más relajado. CDA=1.0 es estable.",
+          "L3_scientific": {
+            "formula": "CDA = CL_último_tercio / CL_primer_tercio",
+            "interpretation": "CDA>1.10 = degradación significativa (>10%). CDA 0.95–1.05 = estable. CDA<0.95 = mejora (habituación positiva)."
+          },
+          "thresholds": {
+            "green": {"max": 1.05, "label": "Estable o mejora"},
+            "yellow": {"min": 1.05, "max": 1.15, "label": "Fatiga leve"},
+            "red": {"min": 1.15, "label": "Fatiga significativa"}
+          }
+        }
+      }
+    }
+  },
+
+  "insights_destacados": [
+    {
+      "id": "INSIGHT-1",
+      "title": "El Factor Protector de la Experiencia",
+      "text": "Los conductores Senior (60–74 años) presentan una reducción del 71% en la carga cognitiva alta respecto a los conductores Jóvenes. Esto demuestra que la experiencia y habituación cognitiva a la ruta actúan como un mecanismo protector natural contra la saturación mental.",
+      "implication_for_vule": "Retener conductores experimentados es una estrategia directa de reducción de riesgos. Capacitar a los más jóvenes con rutas graduales puede acelerar esta habituación.",
+      "source": "Sesión 2, Sección 5.6 (BER)"
+    },
+    {
+      "id": "INSIGHT-2",
+      "title": "Las Tensiones Vienen de Arriba, No de Abajo",
+      "text": "Los conductores muestran mínimo conflicto cognitivo cuando se les pregunta sobre sus propias capacidades (latencia 3.8s), pero máxima fricción cuando se les pregunta sobre Gestión/Liderazgo (8.3s) y Operación de Ruta (10.0s). Las mayores tensiones laborales provienen de factores organizacionales.",
+      "implication_for_vule": "Las intervenciones más efectivas no están en re-capacitar al conductor, sino en revisar la planificación de rutas, los tiempos asignados y los esquemas de liderazgo operacional.",
+      "source": "Sesión 1, Sección 5.2 (IAT), Pilares Operativos"
+    },
+    {
+      "id": "INSIGHT-3",
+      "title": "Zona Ciega de Señalética",
+      "text": "La señal tipo 'Crossing' (paso peatonal) fue la que más tardó en ser reconocida (7.886 ms promedio), casi el doble que las señales mejor automatizadas. Esto sugiere una potencial zona ciega perceptual en situaciones de cruces peatonales.",
+      "implication_for_vule": "Considerar refuerzo de capacitación enfocado en cruces peatonales y zonas escolares, donde la velocidad de reconocimiento es crítica.",
+      "source": "Sesión 1, Sección 5.4 (Saliencia)"
+    }
+  ],
+
+  "glossary": {
+    "GSR": "Respuesta Galvánica de la Piel (Galvanic Skin Response). Mide activación del sistema nervioso simpático a través de la conductancia eléctrica de la piel.",
+    "CL": "Carga Cognitiva (Cognitive Load). Índice 0–1 del esfuerzo mental derivado de la dilatación pupilar.",
+    "CPI": "Conscious Perception Index. Probabilidad de que el sujeto procese conscientemente lo que observa.",
+    "TEPR": "Task-Evoked Pupillary Response. Biomarcador que vincula la dilatación pupilar con demanda cognitiva.",
+    "BER": "Banda Etaria de Riesgo. Segmentación por edad: Joven (26–45), Medio (46–59), Senior (60–74).",
+    "CDA": "Curva de Decaimiento Atencional. Ratio de carga cognitiva entre el último y primer tercio del recorrido.",
+    "TSN": "Tasa de Siniestralidad Normalizada. Siniestros dividido por años de antigüedad.",
+    "SDRC": "Score Demográfico de Riesgo Compuesto. Puntaje integrado 0–100 de riesgo demográfico-operacional.",
+    "AOI": "Área de Interés (Area of Interest). Zona definida en la imagen/escena donde se miden las fijaciones oculares.",
+    "IQR": "Rango Intercuartílico (Q75 − Q25). Medida de dispersión robusta, preferida sobre la desviación estándar en distribuciones asimétricas.",
+    "SCL": "Skin Conductance Level. Componente tónico (basal) de la señal electrodérmica.",
+    "SCR": "Skin Conductance Response. Componente fásico (transitorio) de la señal electrodérmica."
+  }
+}

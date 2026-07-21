@@ -1,0 +1,21 @@
+{
+  "conductor": "David Valdebenito",
+  "terminal": "I10",
+  "driver_id": "I10-17",
+  "demographics": {
+    "age": "62",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": 4.8015,
+    "peak": 6.8383,
+    "volatilidad": 1.1362,
+    "amplitud": 4.5618
+  },
+  "metrics_performance": {
+    "latencia_media_s": 15.3921,
+    "tasa_respuesta": 19.0,
+    "fix_to_click_s": 9.5731,
+    "sal_avg_ms": 4421.6667
+  }
+}

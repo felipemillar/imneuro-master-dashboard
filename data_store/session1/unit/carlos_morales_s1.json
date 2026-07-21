@@ -1,0 +1,21 @@
+{
+  "conductor": "Carlos Morales",
+  "terminal": "I10",
+  "driver_id": "I10-18",
+  "demographics": {
+    "age": "56",
+    "gender": "Male"
+  },
+  "metrics_gsr": {
+    "basal": null,
+    "peak": null,
+    "volatilidad": null,
+    "amplitud": null
+  },
+  "metrics_performance": {
+    "latencia_media_s": 11.4368,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.1116,
+    "sal_avg_ms": 4071.0
+  }
+}

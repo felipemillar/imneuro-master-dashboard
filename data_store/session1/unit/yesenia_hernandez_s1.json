@@ -1,0 +1,21 @@
+{
+  "conductor": "Yesenia Hernandez",
+  "terminal": "I10",
+  "driver_id": "I10-09",
+  "demographics": {
+    "age": "37",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 1.2245,
+    "peak": 3.4286,
+    "volatilidad": 0.3946,
+    "amplitud": 2.691
+  },
+  "metrics_performance": {
+    "latencia_media_s": 7.6488,
+    "tasa_respuesta": 19.0,
+    "fix_to_click_s": 3.7303,
+    "sal_avg_ms": 5980.2222
+  }
+}

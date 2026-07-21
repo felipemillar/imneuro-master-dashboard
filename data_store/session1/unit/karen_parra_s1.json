@@ -1,0 +1,21 @@
+{
+  "conductor": "Karen Parra",
+  "terminal": "I09",
+  "driver_id": "I09-12",
+  "demographics": {
+    "age": "38",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 5.3201,
+    "peak": 11.7085,
+    "volatilidad": 1.334,
+    "amplitud": 8.3201
+  },
+  "metrics_performance": {
+    "latencia_media_s": 7.464,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 4.3599,
+    "sal_avg_ms": 3682.0
+  }
+}

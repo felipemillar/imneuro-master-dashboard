@@ -1,0 +1,21 @@
+{
+  "conductor": "Carla Mora",
+  "terminal": "I09",
+  "driver_id": "I09-16",
+  "demographics": {
+    "age": "31",
+    "gender": "Female"
+  },
+  "metrics_gsr": {
+    "basal": 1.9328,
+    "peak": 2.7542,
+    "volatilidad": 0.8251,
+    "amplitud": 2.754
+  },
+  "metrics_performance": {
+    "latencia_media_s": 5.7151,
+    "tasa_respuesta": 20.0,
+    "fix_to_click_s": 2.8022,
+    "sal_avg_ms": 6430.4444
+  }
+}
