@@ -949,7 +949,7 @@
         plot_bgcolor: '#ffffff',
         paper_bgcolor: '#ffffff'
     };
-    const CFG = { responsive: true, displayModeBar: false };
+    const CFG = { responsive: true, displayModeBar: false, scrollZoom: false, doubleClick: false };
 
     /* ─── Base Canónica de Datos de Vuelo ─── */
     const D = {
@@ -1146,7 +1146,8 @@
         const layout = Object.assign({}, PPL, {
             margin: { l: 55, r: 45, t: 40, b: 50 },
             updatemenus: updatemenus,
-            xaxis: { title: 'Fase Operacional' },
+            xaxis: { title: 'Fase Operacional', fixedrange: true },
+            dragmode: false,
             yaxis: { title: 'Carga Cognitiva (CL 0-1)', gridcolor: '#f1f5f9' },
             showlegend: false,
             shapes: [
@@ -1252,7 +1253,8 @@
             margin: { l: 55, r: 45, t: 40, b: 50 },
             updatemenus: updatemenus,
             barmode: 'stack',
-            xaxis: { tickangle: -35, tickfont: { size: 9.5 } },
+            xaxis: { tickangle: -35, tickfont: { size: 9.5 }, fixedrange: true },
+            dragmode: false,
             yaxis: { title: 'Porcentaje de Atención (%)', range: [0, 105], gridcolor: '#f1f5f9' },
             legend: { orientation: 'h', y: 1.05, x: 0.6, xanchor: 'center', font: { size: 10 } },
             shapes: [
@@ -1286,9 +1288,10 @@
 
         const layout = Object.assign({}, PPL, {
             margin: { l: 55, r: 45, t: 25, b: 50 },
-            xaxis: { tickangle: -35, tickfont: { size: 9.5 } },
-            yaxis: { title: 'Índice CEI', range: [0.5, 2.5], dtick: 0.5, gridcolor: '#f1f5f9' },
-            yaxis2: { title: 'Carga Cognitiva (CL)', overlaying: 'y', side: 'right', range: [0.2, 0.8], showgrid: false, dtick: 0.1 },
+            xaxis: { tickangle: -35, tickfont: { size: 9.5 }, fixedrange: true },
+            dragmode: false,
+            yaxis: { title: 'Índice CEI', range: [0.5, 2.5], dtick: 0.5, gridcolor: '#f1f5f9', fixedrange: true },
+            yaxis2: { title: 'Carga Cognitiva (CL)', overlaying: 'y', side: 'right', range: [0.2, 0.8], showgrid: false, dtick: 0.1, fixedrange: true },
             legend: { orientation: 'h', y: 1.05, x: 0.5, xanchor: 'center', font: { size: 10 } },
             shapes: [
                 { type: 'rect', x0: -0.5, x1: 15.5, y0: 1.5, y1: 2.5, fillcolor: 'rgba(5,150,105,0.06)', line: { width: 0 }, layer: 'below' },
@@ -1355,8 +1358,9 @@
 
         const layout = Object.assign({}, PPL, {
             margin: { l: 160, r: 30, t: 20, b: 45 },
-            xaxis: { title: 'Fase Operacional de Vuelo', side: 'bottom' },
-            yaxis: { tickfont: { size: 10 }, autorange: 'reversed' }
+            xaxis: { title: 'Fase Operacional de Vuelo', side: 'bottom', fixedrange: true },
+            dragmode: false,
+            yaxis: { tickfont: { size: 10 }, autorange: 'reversed', fixedrange: true }
         });
 
         Plotly.newPlot('plotly-chart-6', [trace], layout, CFG);
